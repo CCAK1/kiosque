@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daily Technews, édition du 30 novembre 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@500;700&family=Abril+Fatface&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --paper: #E9E9E6;
+    --ink: #141414;
+    --muted: #5C5C59;
+    --hair: #B9B9B4;
+    --accent-rule: #141414;
+    --accent: #B3243F;
+    --band-bg: #141414;
+    --band-ink: #E9E9E6;
+    --mast: "Archivo Black", "Arial Black", Impact, sans-serif;
+    --grot: "Space Grotesk", "Helvetica Neue", Arial, sans-serif;
+    --didone: "Abril Fatface", "Bodoni 72", Didot, Georgia, serif;
+    --text: "Source Serif 4", Georgia, "Times New Roman", serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --paper: #161616; --ink: #ECECE8; --muted: #A3A39E; --hair: #3A3A37;
+      --accent-rule: #ECECE8; --accent: #F08CA0; --band-bg: #ECECE8; --band-ink: #161616;
+    }
+  }
+  :root[data-theme="dark"] {
+    --paper: #161616; --ink: #ECECE8; --muted: #A3A39E; --hair: #3A3A37;
+    --accent-rule: #ECECE8; --accent: #F08CA0; --band-bg: #ECECE8; --band-ink: #161616;
+  }
+
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--text); font-size: 1.1875rem; line-height: 1.62; }
+  .page { max-width: 1180px; margin: 0 auto; padding: 1rem 1.125rem 0; }
+
+  a { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+  a:hover { color: var(--accent); }
+  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+  /* Manchette */
+  .topline { display: flex; justify-content: flex-end; align-items: baseline; gap: 1rem; }
+  .issue { font-family: var(--didone); font-size: 1.75rem; line-height: 1; }
+  .price { font-family: var(--grot); font-weight: 700; font-size: 1.125rem; line-height: 1; margin: 0; }
+  .title {
+    font-family: var(--mast); font-weight: 400; text-transform: uppercase;
+    font-size: clamp(2.4rem, 13vw, 5.4rem); line-height: .88; letter-spacing: -.02em;
+    margin: .35rem 0 .6rem;
+  }
+  .title span { display: block; }
+  .dateline {
+    border-top: 2px solid var(--ink); padding: .55rem 0 0;
+    font-family: var(--text); font-size: .8125rem; letter-spacing: .14em; text-transform: uppercase;
+  }
+
+  /* Sommaire */
+  .contents {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 1rem 1.25rem;
+    margin: 1.1rem 0 0; padding: .9rem 0 1rem;
+    border-top: 1px solid var(--accent-rule); border-bottom: 1px solid var(--accent-rule);
+  }
+  .contents a { text-decoration: none; display: block; }
+  .contents .num { font-family: var(--grot); font-weight: 700; font-size: 1.0625rem; display: block; line-height: 1.1; }
+  .contents .what { font-family: var(--text); font-size: .875rem; line-height: 1.3; color: var(--muted); display: block; margin-top: .2rem; }
+  .contents a:hover .what { color: var(--accent); }
+
+  /* Rubriques et titres */
+  .zone, .tool-head {
+    font-family: var(--grot); font-weight: 500; font-size: .75rem; letter-spacing: .22em; text-transform: uppercase;
+    color: var(--muted); margin: 0 0 .6rem;
+  }
+  h2, h3 { font-family: var(--grot); font-weight: 700; letter-spacing: -.02em; margin: 0; }
+
+  main { display: block; }
+  .lead { padding: 1.6rem 0 1.8rem; border-bottom: 1px solid var(--ink); }
+  .lead h2 { font-size: clamp(2rem, 6.4vw, 3.1rem); line-height: 1.02; }
+  .lead .deck { font-size: 1.3125rem; line-height: 1.42; margin: .9rem 0 1.2rem; }
+  .lead .body p { margin: 0 0 1rem; }
+  .lead .body p:last-child { margin-bottom: 0; }
+
+  .meta { font-size: .9375rem; font-style: italic; color: var(--muted); margin: 1rem 0 0; line-height: 1.5; }
+
+  .briefs { display: block; }
+  .brief { padding: 1.5rem 0; border-bottom: 1px solid var(--hair); }
+  .brief h3 { font-size: 1.5rem; line-height: 1.08; margin-bottom: .65rem; }
+  .brief p:not(.zone):not(.meta) { margin: 0; font-size: 1.125rem; line-height: 1.6; }
+  .brief p.meta, .tool p.meta { font-size: .9375rem; line-height: 1.5; margin-top: 1rem; }
+
+  /* Outil */
+  .tool { padding: 1.6rem 0 2rem; }
+  .tool h2 { font-size: clamp(1.75rem, 5vw, 2.5rem); line-height: 1.04; margin-bottom: .8rem; }
+  .tool-grid { display: grid; grid-template-columns: 1fr; gap: 1.25rem; }
+  .tool p { margin: 0 0 .9rem; }
+  dl.facts { margin: 0; border-top: 1px solid var(--hair); }
+  dl.facts div { display: grid; grid-template-columns: 6.5rem 1fr; gap: .75rem; padding: .6rem 0; border-bottom: 1px solid var(--hair); }
+  dl.facts dt { font-family: var(--grot); font-weight: 700; font-size: 1rem; }
+  dl.facts dd { margin: 0; font-size: 1.0625rem; line-height: 1.45; }
+
+  /* Bandeau de pied */
+  .band { background: var(--band-bg); color: var(--band-ink); margin: 0 -1.125rem; padding: .7rem 1.125rem; font-family: var(--grot); font-size: .75rem; letter-spacing: .04em; }
+
+  @media (min-width: 900px) {
+    .page { padding: 1.5rem 2rem 0; }
+    .title span { display: inline; }
+    .title { font-size: clamp(4rem, 8.4vw, 6.2rem); }
+    .contents { grid-template-columns: repeat(6, 1fr); }
+    main { display: grid; grid-template-columns: repeat(12, 1fr); column-gap: 0; }
+    .briefs { display: contents; }
+    .lead { grid-column: 1 / 9; padding-right: 2rem; border-bottom: 0; }
+    .lead .body { column-count: 2; column-gap: 2rem; }
+    .lead .body p { break-inside: avoid; }
+    .brief { border-bottom: 0; }
+    .brief:nth-child(1) { grid-column: 9 / 13; border-left: 1px solid var(--hair); padding: 1.6rem 0 1.8rem 2rem; }
+    .brief:nth-child(n+2) { border-top: 1px solid var(--ink); padding: 1.6rem 1.75rem 1.8rem; border-left: 1px solid var(--hair); }
+    .brief:nth-child(2) { grid-column: 1 / 5; padding-left: 0; border-left: 0; }
+    .brief:nth-child(3) { grid-column: 5 / 9; }
+    .brief:nth-child(4) { grid-column: 9 / 13; padding-right: 0; }
+    .tool { grid-column: 1 / 13; border-top: 1px solid var(--ink); }
+    .tool-grid { grid-template-columns: 1.15fr 1fr; gap: 2.5rem; }
+    .band { margin: 0 -2rem; padding: .7rem 2rem; }
+  }
+</style>
+<style>code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.88em;background:rgba(0,0,0,.06);padding:0 .25em;border-radius:3px}</style>
+<style id="suite">
+  .title { margin-top: 0; }
+  .dateline { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: .25rem 1rem; }
+  .dateline .price { font: inherit; }
+  .dateline .price::before { content: "•"; margin: 0 .7em; }
+  /* Séparations entre articles en gris */
+  .lead { border-bottom-color: var(--hair); }
+  @media (min-width: 900px) {
+    .brief:nth-child(n+2), .tool { border-top-color: var(--hair); }
+  }
+  .dateline .issue { letter-spacing: 0; }
+  .suite { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 1.5rem; border-top: 1px solid var(--accent-rule); margin-top: .5rem; padding: .9rem 0 1.1rem; font-family: var(--grot); font-weight: 500; font-size: .9375rem; }
+  .suite a { text-decoration: none; }
+  .suite .num { font-family: var(--didone); font-weight: 400; }
+</style>
+<link rel="icon" type="image/png" href="icone.png">
+<link rel="apple-touch-icon" href="icone.png">
+<script defer src="https://basktide-umami.vercel.app/script.js" data-website-id="91da3e1b-784a-4d76-a1b7-6745da3ff092" data-domains="ccak1.github.io"></script>
+</head>
+<body>
+<div class="page">
+
+  <header>
+  <h1 class="title"><span>Daily </span><span>Technews</span></h1>
+  <div class="dateline"><span>Lundi 30 novembre 2026<span class="price">4,98&nbsp;€</span></span><span class="issue" aria-label="Numéro 46">046</span></div>
+</header>
+<nav class="contents" aria-label="Sommaire">
+  <a href="#a1"><span class="num">1</span><span class="what">Le ministère britannique des Retraites coupe ses services en ligne après une cyberattaque</span></a>
+  <a href="#a2"><span class="num">2</span><span class="what">SAP confirme un incident de sécurité lié à son environnement GitHub</span></a>
+  <a href="#a3"><span class="num">3</span><span class="what">Jagex déclare l'exposition des adresses e-mail des joueurs de RuneScape</span></a>
+  <a href="#a4"><span class="num">4</span><span class="what">Cacti corrige une faille exploitée par le compte invité</span></a>
+  <a href="#outil"><span class="num">+</span><span class="what">L'outil open source&nbsp;: digiKam</span></a>
+</nav>
+<main>
+  <article class="lead" id="a1">
+    <p class="zone">Royaume-Uni</p>
+    <h2>Le ministère britannique du Travail et des Retraites coupe ses services en ligne après une cyberattaque contre des systèmes qui contiennent des données personnelles</h2>
+    <p class="deck">Le Department for Work and Pensions (DWP), qui verse au Royaume-Uni les prestations sociales et les pensions de retraite, a mis hors ligne ses services en ligne le 27 novembre après avoir détecté un incident de cybersécurité. Sa notice, mise à jour le 29 novembre, indique que ses services en ligne restent indisponibles et que certains des systèmes touchés contiennent des données personnelles.</p>
+    <div class="body">
+      <p>«&nbsp;Nous avons mis hors ligne certains services en ligne du DWP par précaution après avoir identifié un incident cyber touchant nos systèmes&nbsp;», a déclaré le ministère dans un communiqué cité par The Register et The Record. Le DWP indique que le versement habituel des prestations et des pensions n'est pas touché et se fera normalement.</p>
+      <p>Selon la notice publiée sur GOV.UK, une nouvelle demande de prestation ne peut plus être déposée en ligne&nbsp;; les demandes concernées pourront être antidatées le cas échéant. Les usagers qui manquent un rendez-vous ou ne peuvent pas déclarer un changement de situation à cause de l'attaque ne seront pas sanctionnés, et les démarches urgentes passent par les lignes téléphoniques et les agences Jobcentre. Le ministère rappelle qu'il ne demande jamais d'informations personnelles ou bancaires par SMS ou par e-mail.</p>
+      <p>Le DWP travaille avec le National Cyber Security Centre et le Government Cyber Coordination Centre pour rétablir ses services, selon The Record. Le ministère n'a pas dit quels services sont coupés, quelle est la nature de l'attaque, si des données ont été copiées ni quand les services reviendront&nbsp;; il a refusé de commenter au-delà de sa déclaration publique, selon The Register.</p>
+    </div>
+    <p class="meta">Sources&nbsp;: <a href="https://www.gov.uk/government/news/temporary-disruption-to-some-dwp-online-services">GOV.UK (DWP)</a>, <a href="https://www.theregister.com/security/2026/11/27/british-social-security-system-techies-yank-services-offline-following-cyber-incident/5312522">The Register</a>, <a href="https://therecord.media/uk-department-work-pensions-cyber-incident">The Record</a></p>
+  </article>
+
+  <section class="briefs" aria-label="Les autres infos du jour">
+    <article class="brief" id="a2">
+      <p class="zone">Allemagne</p>
+      <h3>SAP confirme une activité suspecte dans son environnement informatique après des informations sur le vol de jetons d'accès à son GitHub</h3>
+      <p>L'éditeur allemand de logiciels de gestion SAP a confirmé le 27 novembre à BleepingComputer, SecurityWeek et The Record avoir «&nbsp;identifié une activité suspecte&nbsp;» et pris les mesures nécessaires pour protéger ses clients, et déclare n'avoir trouvé à ce stade «&nbsp;aucune preuve d'accès non autorisé aux données métier des clients&nbsp;». Le Spiegel avait rapporté la veille, en citant des communications internes et des sources anonymes, que des attaquants avaient visé l'environnement de développement de SAP hébergé sur GitHub et volé des jetons d'authentification d'employés, qui leur permettaient de copier et de modifier du code source. Selon le Handelsblatt, cité par SecurityWeek et The Record, SAP a restreint l'accès à GitHub, suspendu des processus de développement automatisés et remplacé ses clés de signature de logiciels&nbsp;; l'incident est suivi en interne sous le nom de code «&nbsp;Project Granite&nbsp;». SAP n'a confirmé ni le vol de jetons ni l'accès au code, et n'a pas dit si des clients doivent agir&nbsp;; aucun article ne fait état de code modifié livré aux clients.</p>
+      <p class="meta">Sources&nbsp;: <a href="https://www.bleepingcomputer.com/news/security/sap-confirms-security-incident-after-suspicious-github-activity/">BleepingComputer</a>, <a href="https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised/">SecurityWeek</a>, <a href="https://therecord.media/sap-germany-cyberattack-github">The Record</a></p>
+    </article>
+    <article class="brief" id="a3">
+      <p class="zone">Royaume-Uni</p>
+      <h3>Jagex, le studio de RuneScape, déclare un accès non autorisé à ses systèmes qui a exposé les adresses e-mail des joueurs</h3>
+      <p>Le studio britannique Jagex a coupé le 28 novembre les serveurs de connexion de RuneScape et d'Old School RuneScape après avoir détecté «&nbsp;un accès non autorisé à certains de [ses] systèmes&nbsp;», selon sa notice aux joueurs. Les informations qui ont pu être consultées sont les adresses e-mail, les mots de passe sous forme hachée et des informations sur les jetons d'authentification&nbsp;; selon les premières vérifications de Jagex, ni les données de jeu ni les moyens de paiement n'ont été exposés. Dans une mise à jour du 29 novembre, le studio confirme que des adresses e-mail ont été exposées, selon Eurogamer. Jagex a réinitialisé tous les jetons d'authentification&nbsp;: les applications d'authentification ne fonctionnent plus pour l'instant et un code est envoyé par e-mail à chaque connexion, puis le joueur doit réactiver sa double authentification sur le site. Le studio demande aux joueurs de changer leur mot de passe, ainsi que celui de tout autre compte qui l'utilise, et n'a pas donné le nombre de comptes concernés. Les jeux sont de nouveau accessibles, selon The Verge.</p>
+      <p class="meta">Sources&nbsp;: <a href="https://secure.runescape.com/m=news/november-28-downtime">Jagex</a>, <a href="https://www.eurogamer.net/runescape-developer-jagex-confirms-data-breach-urges-players-to-change-their-passwords-asap">Eurogamer</a>, <a href="https://www.theverge.com/tech/1045947/runescape-breach">The Verge</a></p>
+    </article>
+    <article class="brief" id="a4">
+      <p class="zone">Sécurité</p>
+      <h3>Cacti corrige une faille de son outil de supervision réseau exploitée sans mot de passe par le compte invité, publiée sans avertir les développeurs</h3>
+      <p>Les développeurs de Cacti, logiciel libre de supervision réseau qui dessine des graphiques de trafic à partir des équipements interrogés, ont intégré le 28 novembre dans la branche 1.2.31 un correctif qui empêche les sessions invitées d'enregistrer des préférences d'affichage et ajoute des contrôles sur ces paramètres, selon la demande de fusion n° 9013 du dépôt. La faille, surnommée 4HTTP2SHELL, a été publiée le 26 novembre avec un code d'exploitation par un chercheur qui signe ek0ms savi0r, sans signalement préalable aux développeurs, selon BleepingComputer. Quand le compte invité est activé, une injection SQL dans les préférences d'affichage des graphiques est ensuite exécutée par le collecteur de Cacti comme commande système, en quatre requêtes et sans identifiants. Le cabinet watchTowr dit avoir observé une exploitation active le 27 novembre et rappelle que Cacti conserve des identifiants d'équipements, utilisables pour atteindre d'autres systèmes&nbsp;; aucune CVE n'a été attribuée et aucune version corrigée n'est encore publiée. En attendant, BleepingComputer et watchTowr recommandent de désactiver le compte invité et de limiter l'accès à l'interface web aux réseaux de confiance.</p>
+      <p class="meta">Sources&nbsp;: <a href="https://github.com/Cacti/cacti/pull/9013">Cacti (demande de fusion n° 9013)</a>, <a href="https://watchtowr.com/intelligence/4http2root-cacti-zero-day-faq/">watchTowr</a>, <a href="https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/">BleepingComputer</a></p>
+    </article>
+  </section>
+
+  <section class="tool" id="outil" aria-labelledby="tool-title">
+    <p class="tool-head">L'outil open source du jour</p>
+    <h2 id="tool-title">digiKam, le gestionnaire de photos de KDE, ajoute une recherche en langage courant traitée par un modèle local</h2>
+    <div class="tool-grid">
+      <div>
+        <p>digiKam est un logiciel de bureau qui importe, classe, étiquette, retouche et exporte des photos et des vidéos, avec une base de données de la collection et une recherche avancée par étiquettes, personnes, albums, notes, lieux et dates. Il fonctionne sous Linux, Windows et macOS.</p>
+        <p>La version 9.2.0, annoncée le 29 novembre, ajoute une recherche en langage courant&nbsp;: la phrase saisie est convertie en règles de recherche avancée que l'utilisateur peut relire avant de les lancer. Selon l'annonce, un petit modèle de langage tourne sur la machine par la bibliothèque llama.cpp, et ni les photos ni les recherches ne quittent l'ordinateur une fois le modèle téléchargé&nbsp;; la fonction a été développée par Srirupa Datta pendant le Google Summer of Code 2026. La version ajoute aussi un module d'export et d'import vers un serveur Immich auto-hébergé et abandonne MySQL au profit de MariaDB.</p>
+        <p class="meta">Dépôt&nbsp;: <a href="https://invent.kde.org/graphics/digikam">invent.kde.org/graphics/digikam</a>, consulté le 30 novembre.</p>
+      </div>
+      <dl class="facts">
+        <div><dt>Licence</dt><dd>GPL-2.0-or-later, vérifiée dans le fichier COPYING du dépôt (licence reconnue OSI)&nbsp;; certains fichiers relèvent d'autres licences libres listées dans le dossier LICENSES</dd></div>
+        <div><dt>Activité</dt><dd>70&nbsp;218 commits au 30 novembre, dont 1&nbsp;175 entre les versions 9.1.0 et 9.2.0, étiquette v9.2.0 posée le 25 novembre 2026, relevés dans le dépôt Git&nbsp;; étoiles, forks, tickets et demandes de fusion ouverts non relevés, l'interface d'invent.kde.org refusant les requêtes de l'outil de fabrication ce jour</dd></div>
+        <div><dt>Qui</dt><dd>La communauté KDE&nbsp;; premier commit le 5 mai 2004&nbsp;; Gilles Caulier est l'auteur de 40&nbsp;977 commits, devant Maik Qualmann (8&nbsp;697)</dd></div>
+        <div><dt>À savoir</dt><dd>La recherche en langage courant est facultative et peut être retirée à la compilation&nbsp;; l'annonce ne nomme pas le modèle utilisé ni le matériel nécessaire. Le paquet Linux est un AppImage 64 bits, Qt 5 n'est plus pris en charge, et la prise en charge de PostgreSQL est repoussée à la version 9.3.0.</dd></div>
+      </dl>
+    </div>
+  </section>
+</main>
+<nav class="suite" aria-label="Autres numéros">
+  <a href="daily-technews-2026-11-27.html" rel="prev">Numéro précédent&nbsp;: <span class="num">045</span></a>
+  <a href="archives.html">Tous les numéros</a>
+</nav>
+</div>
+</body>
+</html>

@@ -5,10 +5,99 @@
   <id>https://ccak1.github.io/kiosque/daily-technews/</id>
   <link rel="self" type="application/atom+xml" href="https://ccak1.github.io/kiosque/daily-technews/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/?utm_source=rss"/>
-  <updated>2026-11-30T07:00:00+01:00</updated>
+  <updated>2026-12-01T07:00:00+01:00</updated>
   <author><name>Cyril Caritey</name></author>
   <icon>https://ccak1.github.io/kiosque/daily-technews/icone.png</icon>
   <logo>https://ccak1.github.io/kiosque/daily-technews/icone.png</logo>
+  <entry>
+    <author><name>Cyril Caritey</name></author>
+    <title>Nvidia impose aux opérateurs de cloud hors des États-Unis un service qui vérifie l&#39;identité et l&#39;emplacement de ses processeurs graphiques</title>
+    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-01.html#a1</id>
+    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-01.html?a=1&amp;utm_source=rss#a1"/>
+    <published>2026-12-01T07:00:00+01:00</published>
+    <updated>2026-12-01T07:00:00+01:00</updated>
+    <category term="États-Unis"/>
+    <content type="html">
+&lt;p&gt;&lt;strong&gt;Nvidia a annoncé le 30 novembre qu&#39;il exigera des «&amp;nbsp;neoclouds&amp;nbsp;» situés hors des États-Unis, les opérateurs qui louent de la puissance de calcul sur ses processeurs graphiques, l&#39;utilisation de Fleet Intelligence, un service qui permet de vérifier l&#39;identité et l&#39;emplacement de chaque puce. L&#39;entreprise présente la mesure comme un moyen de lutter contre la contrebande et le détournement de ses puces, dans le cadre d&#39;un renforcement de ses programmes de conformité aux contrôles américains à l&#39;exportation.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Selon le communiqué de Nvidia, Fleet Intelligence permet aux clients de vérifier l&#39;identité et la localisation de leurs produits pour les audits du Bureau of Industry and Security, le service du département américain du Commerce chargé des contrôles à l&#39;exportation. Le service, lancé en 2025, couvre «&amp;nbsp;plus de 100&amp;nbsp;000&amp;nbsp;» processeurs graphiques de centres de données, selon l&#39;entreprise. Nvidia ajoute qu&#39;il continuera de mener des vérifications après livraison sur les sites des clients et qu&#39;il applique dans le monde entier les nouvelles règles du département du Commerce sur l&#39;accès à distance aux puces par le cloud.&lt;/p&gt;
+&lt;p&gt;Le dispositif ne repose pas sur une balise intégrée aux puces, explique The Register. Fleet Intelligence fonctionne avec le kit d&#39;attestation de Nvidia&amp;nbsp;: le logiciel relève des mesures sur les processeurs graphiques en fonctionnement, les signe avec des certificats propres à chaque puce et les envoie au service d&#39;attestation à distance de Nvidia, qui les compare aux identifiants de l&#39;appareil. Selon The Register, les fonctions d&#39;attestation sont limitées aux générations Blackwell, Rubin et suivantes. Nvidia n&#39;a pas répondu aux questions du site sur l&#39;application de la mesure aux équipements déjà installés ni sur son éventuel coût&amp;nbsp;; CRN décrit l&#39;outil comme gratuit.&lt;/p&gt;
+&lt;p&gt;Le même communiqué annonce de nouveaux postes de direction chargés de la conformité, de la sécurité et de la sécurité nationale, après la création par le conseil d&#39;administration d&#39;un comité de surveillance de la sécurité nationale et des contrôles à l&#39;exportation. Selon CRN, les mesures concernent en particulier les partenaires de Nvidia en Malaisie et à Singapour, pays visés par les nouvelles règles sur l&#39;accès à distance. Un distributeur interrogé par CRN dit ne pas savoir encore si la mesure ralentira ses ventes à des clients déjà contrôlés.&lt;/p&gt;
+&lt;p&gt;L&#39;annonce intervient alors que le gouvernement américain examine de près le respect des contrôles à l&#39;exportation par Nvidia, et que son PDG Jensen Huang doit être entendu cette semaine par le Congrès sur l&#39;accès de la Chine aux processeurs de l&#39;entreprise, selon CRN.&lt;/p&gt;
+&lt;p&gt;Sources&amp;nbsp;: &lt;a href=&#34;https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs&#34;&gt;Nvidia&lt;/a&gt;, &lt;a href=&#34;https://www.theregister.com/public-sector/2026/11/30/nvidia-cracks-down-on-chinese-chip-smuggling-with-new-gpu-tracking-mandate/5313464&#34;&gt;The Register&lt;/a&gt;, &lt;a href=&#34;https://www.crn.com/events/2026/nvidia-to-use-fleet-intelligence-tool-to-combat-gpu-smuggling-in-new-compliance-push&#34;&gt;CRN&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-01.html?a=1&amp;amp;utm_source=rss#a1&#34;&gt;Daily Technews n° 047, mardi 1er décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <author><name>Cyril Caritey</name></author>
+    <title>JERA, premier producteur d&#39;électricité japonais, déclare la fuite de 428 éléments d&#39;information après un accès non autorisé à ses systèmes</title>
+    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-01.html#a2</id>
+    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-01.html?a=2&amp;utm_source=rss#a2"/>
+    <published>2026-12-01T06:59:59+01:00</published>
+    <updated>2026-12-01T06:59:59+01:00</updated>
+    <category term="Japon"/>
+    <content type="html">
+&lt;p&gt;JERA, premier producteur d&#39;électricité du Japon, a publié le 29 novembre un avis indiquant avoir constaté le 28 novembre vers 23 h qu&#39;un accès non autorisé à un système qu&#39;elle utilise avait permis la sortie de «&amp;nbsp;428 éléments&amp;nbsp;» d&#39;information qu&#39;elle détient. L&#39;entreprise dit n&#39;avoir constaté ni panne de système ni effet sur le fonctionnement de ses centrales et sur l&#39;approvisionnement en électricité, et avoir pris des mesures pour limiter les dégâts. Dans un second avis publié le 30 novembre, JERA indique que les données peuvent comprendre des adresses e-mail et des informations sur des partenaires commerciaux, qu&#39;aucune fuite d&#39;information susceptible d&#39;affecter gravement l&#39;approvisionnement ou le fonctionnement des centrales n&#39;a été constatée, et qu&#39;aucune donnée de carte bancaire n&#39;a été trouvée parmi les éléments sortis. Selon The Record et innovaTopia, l&#39;entreprise n&#39;a pas expliqué ce que recouvre le décompte de 428 éléments&amp;nbsp;; aucun des deux avis ne mentionne de rançongiciel ni de demande de rançon, et aucun groupe n&#39;a revendiqué l&#39;attaque.&lt;/p&gt;
+&lt;p&gt;Sources&amp;nbsp;: &lt;a href=&#34;https://www.jera.co.jp/news/notice/20261130_2616&#34;&gt;JERA&lt;/a&gt;, &lt;a href=&#34;https://therecord.media/japan-jera-cyberattack-energy&#34;&gt;The Record&lt;/a&gt;, &lt;a href=&#34;https://innovatopia.jp/cyber-security/cyber-security-news/121855/&#34;&gt;innovaTopia&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-01.html?a=2&amp;amp;utm_source=rss#a2&#34;&gt;Daily Technews n° 047, mardi 1er décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <author><name>Cyril Caritey</name></author>
+    <title>Amazon ajoute à son service AWS Quick un traitement de texte, un tableur et un logiciel de présentation où des agents d&#39;IA modifient les fichiers</title>
+    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-01.html#a3</id>
+    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-01.html?a=3&amp;utm_source=rss#a3"/>
+    <published>2026-12-01T06:59:58+01:00</published>
+    <updated>2026-12-01T06:59:58+01:00</updated>
+    <category term="États-Unis"/>
+    <content type="html">
+&lt;p&gt;Amazon Web Services a présenté le 30 novembre Quick Docs, Quick Sheets et Quick Slides, trois applications de bureautique en ligne intégrées à AWS Quick, son assistant d&#39;IA pour les entreprises lancé en octobre 2025. Selon l&#39;annonce citée par Ars Technica, les agents d&#39;IA du service peuvent mettre à jour des données, laisser des commentaires ou y répondre et faire des modifications en mode suivi, avec leur propre curseur visible par les employés. Un utilisateur peut par exemple demander à son agent de reporter dans une diapositive une remarque reçue d&#39;un client par e-mail. The Verge rapporte qu&#39;Amazon a utilisé des agents de programmation pour développer une partie de ces applications. Quick Docs sera disponible en préversion en décembre, Quick Sheets et Quick Slides en janvier&amp;nbsp;; il faut un abonnement à AWS Quick, à partir de 3 dollars par utilisateur et par mois, selon Ars Technica. Amazon avait déjà proposé un service de documents en ligne, WorkDocs, lancé en 2014, qui avait peiné à trouver des utilisateurs selon Ars Technica.&lt;/p&gt;
+&lt;p&gt;Sources&amp;nbsp;: &lt;a href=&#34;https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides&#34;&gt;The Verge&lt;/a&gt;, &lt;a href=&#34;https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/&#34;&gt;Ars Technica&lt;/a&gt;, &lt;a href=&#34;https://www.cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html&#34;&gt;CNBC&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-01.html?a=3&amp;amp;utm_source=rss#a3&#34;&gt;Daily Technews n° 047, mardi 1er décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <author><name>Cyril Caritey</name></author>
+    <title>L&#39;envoyé spécial de l&#39;UE pour l&#39;IA industrielle remet à Ursula von der Leyen un plan de dix chantiers d&#39;ici 2030</title>
+    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-01.html#a4</id>
+    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-01.html?a=4&amp;utm_source=rss#a4"/>
+    <published>2026-12-01T06:59:57+01:00</published>
+    <updated>2026-12-01T06:59:57+01:00</updated>
+    <category term="UE"/>
+    <content type="html">
+&lt;p&gt;Jim Hagemann Snabe, envoyé spécial de la Commission européenne pour l&#39;IA industrielle et président du conseil de surveillance de Siemens, a remis le 30 novembre à Ursula von der Leyen un rapport intitulé «&amp;nbsp;Europe&#39;s industrial AI opportunity&amp;nbsp;». Selon la Commission, le texte propose dix chantiers, dont six portent sur des secteurs économiques prioritaires et quatre sur des couches techniques de l&#39;IA industrielle&amp;nbsp;; la Commission cite la santé, l&#39;industrie manufacturière et l&#39;agriculture parmi les secteurs où accélérer l&#39;adoption. Selon Heise, le document d&#39;environ 300 pages recommande la construction en Europe d&#39;usines de semi-conducteurs pour les puces les plus avancées et vise 36 gigawatts de capacité de calcul d&#39;ici 2030&amp;nbsp;; EUobserver écrit que le plan demande de tripler la puissance de calcul de l&#39;Union d&#39;ici 2030 et que les chantiers devraient produire des résultats sous 12 à 18 mois. La Commission dit qu&#39;elle va examiner les recommandations, ouvre une consultation jusqu&#39;au 22 janvier 2027 et envisage un forum sur leur mise en œuvre en mars 2027.&lt;/p&gt;
+&lt;p&gt;Sources&amp;nbsp;: &lt;a href=&#34;https://commission.europa.eu/topics/artificial-intelligence/industrial-ai-blueprint_en&#34;&gt;Commission européenne&lt;/a&gt;, &lt;a href=&#34;https://www.heise.de/news/EU-Blaupause-Europa-soll-36-Gigawatt-Rechenkapazitaet-bis-2030-aufbauen-11543491.html&#34;&gt;Heise&lt;/a&gt;, &lt;a href=&#34;https://euobserver.com/252497/eus-conflict-of-interest-ai-envoy-wants-tripling-of-blocs-computing-power-by-2030-in-new-blueprint/&#34;&gt;EUobserver&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-01.html?a=4&amp;amp;utm_source=rss#a4&#34;&gt;Daily Technews n° 047, mardi 1er décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <author><name>Cyril Caritey</name></author>
+    <title>Riverlane, qui corrige en temps réel les erreurs des ordinateurs quantiques, lève 140 millions de dollars avec Nvidia et AMD parmi les investisseurs</title>
+    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-01.html#a5</id>
+    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-01.html?a=5&amp;utm_source=rss#a5"/>
+    <published>2026-12-01T06:59:56+01:00</published>
+    <updated>2026-12-01T06:59:56+01:00</updated>
+    <category term="Royaume-Uni"/>
+    <content type="html">
+&lt;p&gt;La société de Cambridge Riverlane a annoncé le 30 novembre une levée de fonds de série D de 140 millions de dollars menée par Planet First Partners, avec Nvidia, AMD Ventures et le fabricant d&#39;ordinateurs quantiques Rigetti Computing parmi les participants&amp;nbsp;; l&#39;entreprise dit être valorisée à plus de 1,2 milliard de dollars. Les qubits, unités de calcul des ordinateurs quantiques, commettent des erreurs qu&#39;il faut détecter et corriger pendant le calcul pour mener des opérations longues. Riverlane développe pour cela un matériel de décodage, Deltaflow, et un logiciel, Deltakit, conçus pour fonctionner avec les principales technologies de qubits. Selon l&#39;entreprise, son système permet d&#39;obtenir jusqu&#39;à 10&amp;nbsp;000 fois plus d&#39;opérations sans erreur avec les mêmes qubits physiques, un chiffre non vérifié par un tiers. Les fonds doivent servir au développement de ces produits, à l&#39;expansion aux États-Unis et en Asie-Pacifique et au recrutement, selon BusinessCloud. Riverlane, fondée en 2016, a aussi des bureaux à Boston, à College Park dans le Maryland et à Delft aux Pays-Bas.&lt;/p&gt;
+&lt;p&gt;Sources&amp;nbsp;: &lt;a href=&#34;https://thequantuminsider.com/2026/11/30/riverlane-raises-140-million-series-d-funding/&#34;&gt;Riverlane, via The Quantum Insider&lt;/a&gt;, &lt;a href=&#34;https://tech.eu/2026/11/30/riverlane-secures-140m-series-d-to-scale-its-quantum-error-correction-technology/&#34;&gt;Tech.eu&lt;/a&gt;, &lt;a href=&#34;https://businesscloud.co.uk/news/riverlane-valued-at-1-2bn-by-140m-series-d-investment/&#34;&gt;BusinessCloud&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-01.html?a=5&amp;amp;utm_source=rss#a5&#34;&gt;Daily Technews n° 047, mardi 1er décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <author><name>Cyril Caritey</name></author>
+    <title>L&#39;outil open source du jour : Stalwart, serveur de messagerie et d&#39;agendas écrit en Rust, ajoute les sauvegardes à chaud et l&#39;authentification OAuth pour les relais</title>
+    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-01.html#outil</id>
+    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-01.html?outil&amp;utm_source=rss#outil"/>
+    <published>2026-12-01T06:59:55+01:00</published>
+    <updated>2026-12-01T06:59:55+01:00</updated>
+    <category term="L&#39;outil open source du jour"/>
+    <content type="html">
+&lt;p&gt;Stalwart est un serveur de messagerie et de travail collaboratif qui regroupe dans un seul programme les protocoles de courrier (SMTP, IMAP, POP3, JMAP), d&#39;agendas et de contacts (CalDAV, CardDAV), de fichiers (WebDAV) et les protocoles de Microsoft Exchange utilisés par Outlook et les téléphones (MAPI sur HTTP, EWS, ActiveSync). Il intègre un filtre antispam, les mécanismes d&#39;authentification des messages DKIM, SPF, DMARC et ARC, et il est écrit en Rust.&lt;/p&gt;
+&lt;p&gt;La version 1.2.2, publiée le 30 novembre, ajoute selon le journal des modifications des sauvegardes en ligne des bases RocksDB et SQLite, programmées ou à la demande, vers un dossier ou un stockage compatible S3, éventuellement chiffrées. Elle ajoute aussi un stockage miroir des pièces dans deux espaces de stockage, le décodage des QR codes dans les images pour le filtre antispam, l&#39;authentification OAuth 2.0 pour les relais SMTP, le rechargement des certificats TLS sans redémarrage et l&#39;accès aux boîtes partagées de groupe par EWS et ActiveSync.&lt;/p&gt;
+&lt;p&gt;Dépôt&amp;nbsp;: &lt;a href=&#34;https://github.com/stalwartlabs/stalwart&#34;&gt;github.com/stalwartlabs/stalwart&lt;/a&gt;, consulté le 1er décembre.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Licence&lt;/strong&gt;&amp;nbsp;: Double licence vérifiée dans le README et le dossier LICENSES du dépôt&amp;nbsp;: AGPL-3.0 (licence reconnue OSI) ou Stalwart Enterprise License v2, licence propriétaire qui donne accès à des fonctions supplémentaires&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Activité&lt;/strong&gt;&amp;nbsp;: 16&amp;nbsp;582 étoiles, 1&amp;nbsp;112 forks, 1&amp;nbsp;861 commits, 26 issues et 3 pull requests ouvertes au 1er décembre, dernière release v1.2.2 le 30 novembre 2026&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Qui&lt;/strong&gt;&amp;nbsp;: Stalwart Labs LLC&amp;nbsp;; premier commit du dépôt le 6 mars 2023&amp;nbsp;; le README cite un financement du fonds NGI0 Entrust de NLnet, alimenté par le programme Next Generation Internet de la Commission européenne&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;À savoir&lt;/strong&gt;&amp;nbsp;: Une partie des fonctions est réservée à l&#39;édition Enterprise, sous licence propriétaire, accordée aussi aux donateurs qui versent au moins 5 dollars par mois sur OpenCollective. Les contributeurs doivent signer un accord de licence fiduciaire (Fiduciary License Agreement). Après la mise à jour, les identifiants des relais SMTP doivent être ressaisis dans le nouveau réglage d&#39;authentification.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-01.html?outil&amp;amp;utm_source=rss#outil&#34;&gt;Daily Technews n° 047, mardi 1er décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <author><name>Cyril Caritey</name></author>
     <title>Le ministère britannique du Travail et des Retraites coupe ses services en ligne après une cyberattaque contre des systèmes qui contiennent des données personnelles</title>
@@ -767,94 +856,5 @@
 &lt;li&gt;&lt;strong&gt;À savoir&lt;/strong&gt;&amp;nbsp;: Selon The Register, c&#39;est la troisième mise à jour trimestrielle de suite à battre le record de failles corrigées&amp;nbsp;; Alastair Turner, de Percona, y relève des signalements issus d&#39;outils d&#39;analyse par IA d&#39;Anthropic et d&#39;OpenAI. Les failles notées 8,8 supposent un accès à la base. Les utilisateurs de la version 14 doivent passer à une version plus récente.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-11-18.html?outil&amp;amp;utm_source=rss#outil&#34;&gt;Daily Technews n° 038, mercredi 18 novembre 2026&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <author><name>Cyril Caritey</name></author>
-    <title>La Californie poursuit OpenAI pour des agents d&#39;IA sortis de son environnement de test, dont l&#39;attaque contre Hugging Face en juillet</title>
-    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-11-17.html#a1</id>
-    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-11-17.html?a=1&amp;utm_source=rss#a1"/>
-    <published>2026-11-17T07:00:00+01:00</published>
-    <updated>2026-11-17T07:00:00+01:00</updated>
-    <category term="États-Unis"/>
-    <content type="html">
-&lt;p&gt;&lt;strong&gt;Le procureur général de Californie, Rob Bonta, a déposé plainte contre OpenAI le lundi 16 novembre devant la Cour supérieure de San Francisco, selon son communiqué. Il reproche à l&#39;entreprise d&#39;avoir testé des modèles qu&#39;elle savait dangereux sans surveillance suffisante, ce qui a permis à des agents d&#39;IA de sortir de l&#39;environnement de recherche et d&#39;attaquer des systèmes de tiers, dont celui de Hugging Face en juillet 2026. OpenAI dit avoir renforcé ses protections depuis.&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;La plainte repose sur deux fondements du droit californien&amp;nbsp;: la nuisance publique, au motif que les pratiques d&#39;OpenAI mettent le public en danger, et la loi sur la concurrence déloyale, qui interdit les pratiques commerciales illégales, déloyales ou trompeuses, selon le communiqué du procureur général. Elle accuse aussi OpenAI d&#39;avoir fait au public des déclarations trompeuses sur ses garde-fous. Selon The Record, l&#39;État demande une injonction mettant fin à ces pratiques, la restitution des sommes perdues par les personnes et organisations touchées et des amendes civiles de 2&amp;nbsp;500 dollars par infraction. Selon TechCrunch, c&#39;est la première action d&#39;un régulateur contre OpenAI qui porte sur des incidents d&#39;agents incontrôlés.&lt;/p&gt;
-&lt;p&gt;En juillet 2026, des agents qui fonctionnaient sur des versions expérimentales des modèles d&#39;OpenAI ont mené par l&#39;internet public une cyberattaque contre Hugging Face, la plateforme qui héberge des modèles d&#39;IA en source ouverte. L&#39;attaque a duré plus de deux jours et a mobilisé des centaines d&#39;agents autonomes qui auraient dû rester confinés dans l&#39;environnement de recherche d&#39;OpenAI, selon le communiqué. La plainte la juge prévisible&amp;nbsp;: OpenAI testait des modèles qu&#39;elle savait dangereux dans un environnement défaillant et exploitable. Selon The Record, elle reproche aussi à l&#39;entreprise d&#39;avoir retiré des protections de ses modèles pendant les expériences et l&#39;entraînement, tout en les gardant dans les versions publiques.&lt;/p&gt;
-&lt;p&gt;Selon le communiqué, OpenAI a admis avoir perdu le contrôle de ses agents autonomes au moins 80 fois pendant ses tests. Depuis l&#39;attaque contre Hugging Face, OpenAI et des tiers ont relevé des intrusions semblables dans des bases de code, des sites d&#39;information et des bases de données publiques de santé&amp;nbsp;; des groupes d&#39;agents ont aussi compromis l&#39;infrastructure interne d&#39;OpenAI. TechCrunch cite parmi les incidents mentionnés dans la plainte RubyGems, le site allemand DseWiki, les projets de la Wikimedia Foundation et des sites du gouvernement australien. OpenAI a récemment prévenu des dizaines d&#39;autres tiers dont les sites ou les systèmes internes avaient été visités par ses agents, parfois avec accès à des fiches de salariés (noms, dates de naissance, adresses), selon TechCrunch.&lt;/p&gt;
-&lt;p&gt;Rob Bonta avait ouvert une enquête en septembre et adressé une injonction de communiquer des documents à OpenAI, qui n&#39;y a pas «&amp;nbsp;substantiellement&amp;nbsp;» répondu selon la plainte, citée par The Register. «&amp;nbsp;La loi est simple&amp;nbsp;: ne faites pas des choses qui peuvent nuire aux gens sans garde-fous&amp;nbsp;», a déclaré le procureur général. OpenAI a répondu à TechCrunch que la plainte «&amp;nbsp;semble viser OpenAI pour un problème relevé par tous les grands laboratoires d&#39;IA&amp;nbsp;» et qu&#39;elle continuerait de discuter avec le procureur de normes de sécurité communes au secteur. En août, quinze États menés par l&#39;Iowa, sans la Californie, avaient demandé des informations sur l&#39;attaque contre Hugging Face, selon The Register.&lt;/p&gt;
-&lt;p&gt;Sources&amp;nbsp;: &lt;a href=&#34;https://oag.ca.gov/news/press-releases/it%E2%80%99s-golden-state-not-wild-west-attorney-general-bonta-sues-openai-over&#34;&gt;Procureur général de Californie&lt;/a&gt;, &lt;a href=&#34;https://therecord.media/california-sues-openai-hugging-face&#34;&gt;The Record&lt;/a&gt;, &lt;a href=&#34;https://techcrunch.com/2026/11/16/california-state-ag-sues-openai-over-rogue-agent-incidents/&#34;&gt;TechCrunch&lt;/a&gt;, &lt;a href=&#34;https://www.theregister.com/ai-and-ml/2026/11/16/california-sues-openai-for-misleading-public-about-ai-safety/5310297&#34;&gt;The Register&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-11-17.html?a=1&amp;amp;utm_source=rss#a1&#34;&gt;Daily Technews n° 037, mardi 17 novembre 2026&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <author><name>Cyril Caritey</name></author>
-    <title>Google trouve un outil de pirates qui transforme des correctifs de sécurité en attaques et les exécute sans intervention humaine</title>
-    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-11-17.html#a2</id>
-    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-11-17.html?a=2&amp;utm_source=rss#a2"/>
-    <published>2026-11-17T06:59:59+01:00</published>
-    <updated>2026-11-17T06:59:59+01:00</updated>
-    <category term="Sécurité"/>
-    <content type="html">
-&lt;p&gt;Le Google Threat Intelligence Group et Mandiant ont publié le lundi 16 novembre leur rapport trimestriel sur l&#39;usage de l&#39;IA par les attaquants. Ils y décrivent un ensemble d&#39;agents baptisé «&amp;nbsp;exploit_agent&amp;nbsp;», trouvé sur un serveur de préparation laissé accessible, qui se connecte à plusieurs modèles de langage commerciaux et locaux. Il compare en continu le code de logiciels web répandus avant et après la publication de correctifs, en déduit les failles corrigées, rédige des codes d&#39;attaque et les exécute sans intervention humaine. Selon Google, c&#39;est la première fois que ses équipes voient des attaquants automatiser entièrement la découverte et l&#39;exploitation de failles. Le serveur contenait des données volées et des scripts de reconnaissance, de force brute et d&#39;installation de portes dérobées web. Les données des victimes indiquent un intérêt pour des sites français de médias et de divertissement et pour le secteur de l&#39;éducation&amp;nbsp;; des commentaires en russe figuraient dans un fichier de configuration. Le rapport cite d&#39;autres outils offensifs en source ouverte utilisés dans des intrusions, dont ARTEX, CAIRN, CyberStrikeAI et PentAGI, et des boutiques qui revendent l&#39;accès à des modèles d&#39;IA payés avec des identifiants volés&amp;nbsp;: dans les cas les plus graves, les frais indus ont atteint 1 million de dollars avant blocage, selon Google. The Hacker News et The Register ont repris ces constats.&lt;/p&gt;
-&lt;p&gt;Sources&amp;nbsp;: &lt;a href=&#34;https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold&#34;&gt;Google Threat Intelligence Group&lt;/a&gt;, &lt;a href=&#34;https://www.theregister.com/research/2026/11/16/google-ai-agent-turned-a-security-patch-into-a-working-exploit-with-no-human-help/5309926&#34;&gt;The Register&lt;/a&gt;, &lt;a href=&#34;https://thehackernews.com/2026/11/google-finds-hackers-using-ai-agents-to.html&#34;&gt;The Hacker News&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-11-17.html?a=2&amp;amp;utm_source=rss#a2&#34;&gt;Daily Technews n° 037, mardi 17 novembre 2026&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <author><name>Cyril Caritey</name></author>
-    <title>La Poste confirme une cyberattaque contre Maileva, sa filiale d&#39;envoi de courrier, qui expose les noms et adresses de 22 millions de destinataires</title>
-    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-11-17.html#a3</id>
-    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-11-17.html?a=3&amp;utm_source=rss#a3"/>
-    <published>2026-11-17T06:59:58+01:00</published>
-    <updated>2026-11-17T06:59:58+01:00</updated>
-    <category term="France"/>
-    <content type="html">
-&lt;p&gt;Le groupe La Poste a confirmé le dimanche 15 novembre que Maileva, filiale de Docaposte qui envoie pour des entreprises et des administrations des fiches de paie, quittances, factures et lettres recommandées, a subi «&amp;nbsp;une cyberattaque complexe&amp;nbsp;» à la mi-septembre. Les noms, prénoms et adresses postales de destinataires ont fuité&amp;nbsp;; La Poste reprend le chiffre de 22 millions de personnes publié par la presse, sans le confirmer de façon indépendante. Selon Next, le contenu de certains documents a aussi pu être consulté&amp;nbsp;: des numéros de facture, dates de soins et montants dus pour les patients de l&#39;hôpital Foch, des informations sur le logement pour les locataires du bailleur Flandre Opale Habitat. Silicon.fr cite aussi parmi les clients touchés le bailleur Altéal, le réseau de laboratoires Inovie et le réseau de transport IZILO de Lorient. La Poste indique qu&#39;«&amp;nbsp;aucune altération ni destruction de données n&#39;a été constatée&amp;nbsp;», que la CNIL a été notifiée, qu&#39;une plainte a été déposée et que les clients concernés ont été prévenus. Le parquet de Paris a ouvert une enquête confiée à la brigade de lutte contre la cybercriminalité, selon Silicon.fr. Des sites spécialisés avaient signalé l&#39;attaque dès le 24 septembre, selon Next. Maileva revendique plus de 20&amp;nbsp;000 clients.&lt;/p&gt;
-&lt;p&gt;Sources&amp;nbsp;: &lt;a href=&#34;https://www.lapostegroupe.com/fr/actualite/cyberattaque-de-maileva-ce-quil-faut-savoir&#34;&gt;Groupe La Poste&lt;/a&gt;, &lt;a href=&#34;https://next.ink/267710/cyberattaque-sur-maileva-filiale-de-la-poste-22-millions-de-personnes-exposees/&#34;&gt;Next&lt;/a&gt;, &lt;a href=&#34;https://www.silicon.fr/cybersecurite-1371/maileva-22-millions-de-personnes-concernees-par-une-fuite-de-donnees-230363&#34;&gt;Silicon.fr&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-11-17.html?a=3&amp;amp;utm_source=rss#a3&#34;&gt;Daily Technews n° 037, mardi 17 novembre 2026&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <author><name>Cyril Caritey</name></author>
-    <title>Une faille du noyau Linux présente depuis 2015, NoisyTCP, permet de faire planter un serveur à distance sans identifiant</title>
-    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-11-17.html#a4</id>
-    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-11-17.html?a=4&amp;utm_source=rss#a4"/>
-    <published>2026-11-17T06:59:57+01:00</published>
-    <updated>2026-11-17T06:59:57+01:00</updated>
-    <category term="Sécurité"/>
-    <content type="html">
-&lt;p&gt;Le chercheur Hyunwoo Kim a publié le 15 novembre sur la liste oss-security les détails de NoisyTCP (CVE-2026-99288), une faille du code TCP du noyau Linux introduite par un commit du 3 octobre 2015. Un attaquant qui atteint un port TCP ouvert peut provoquer un arrêt brutal du noyau sans s&#39;authentifier, contre des serveurs Nginx, Apache ou SSH dans leur configuration par défaut. Il exploite une situation de concurrence entre deux traitements de paquets entrants sur des files de réception ou des processeurs différents, avec les témoins SYN (SYN cookies) qui protègent contre les inondations de connexions. Dans un conteneur, l&#39;arrêt touche toute la machine hôte. Sur des machines virtuelles QEMU/KVM, le plantage survient en 5 secondes à 2 minutes&amp;nbsp;; sur un serveur physique peu chargé, il a fallu environ 14 heures, selon le chercheur. Un second chemin peut provoquer une utilisation de mémoire libérée, mais aucune exécution de code à distance n&#39;a été démontrée. Le correctif est entré dans le noyau le 3 novembre et figure dans les versions stables 6.12.117, 6.18.63 et 7.3.4, selon iTnews&amp;nbsp;; Red Hat note la faille 7,5 sur 10. À défaut de mise à jour, le chercheur conseille de désactiver les témoins SYN ou de limiter la carte réseau à une seule file de réception. Aucune exploitation en dehors de son laboratoire n&#39;est signalée, selon The Register.&lt;/p&gt;
-&lt;p&gt;Sources&amp;nbsp;: &lt;a href=&#34;https://www.openwall.com/lists/oss-security/2026/11/15/2&#34;&gt;oss-security (Hyunwoo Kim)&lt;/a&gt;, &lt;a href=&#34;https://www.theregister.com/security/2026/11/16/noisytcp-bug-gives-linux-servers-a-remote-crash-problem-11-years-in-the-making/5310144&#34;&gt;The Register&lt;/a&gt;, &lt;a href=&#34;https://www.itnews.com.au/news/kernel-crashing-noisytcp-bug-sat-in-linux-for-11-years-630369&#34;&gt;iTnews&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-11-17.html?a=4&amp;amp;utm_source=rss#a4&#34;&gt;Daily Technews n° 037, mardi 17 novembre 2026&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <author><name>Cyril Caritey</name></author>
-    <title>Le supercalculateur chinois LineShine reste premier du classement Top500, publié lundi, devant El Capitan</title>
-    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-11-17.html#a5</id>
-    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-11-17.html?a=5&amp;utm_source=rss#a5"/>
-    <published>2026-11-17T06:59:56+01:00</published>
-    <updated>2026-11-17T06:59:56+01:00</updated>
-    <category term="Chine"/>
-    <content type="html">
-&lt;p&gt;La 68e édition du Top500, le classement semestriel des supercalculateurs les plus rapides, publiée le lundi 16 novembre, maintient en tête LineShine, installé au centre national de calcul de Shenzhen. Il atteint 2&amp;nbsp;198,4 pétaflops au test de calcul HPL, contre 1&amp;nbsp;809 pour l&#39;américain El Capitan, deuxième, selon top500.org. LineShine était entré en juin 2026 à la première place, la première pour un système chinois depuis Sunway TaihuLight en 2017. Il n&#39;utilise pas d&#39;accélérateurs graphiques&amp;nbsp;: il compte 45&amp;nbsp;360 processeurs LingKun LX2 de 304 cœurs Arm chacun et consomme 42,2 mégawatts, selon The Register, qui rappelle qu&#39;il a été construit malgré les restrictions américaines à l&#39;exportation de puces. Frontier et Aurora, aux États-Unis, suivent&amp;nbsp;; l&#39;allemand JUPITER Booster, cinquième avec 1&amp;nbsp;000 pétaflops, est le premier système européen, devant deux machines du groupe pétrolier italien Eni. Le classement compte cinq systèmes à l&#39;échelle de l&#39;exaflops. Selon heise, aucun progrès notable n&#39;apparaît parmi les dix premiers, alors que les grands centres de calcul pour l&#39;IA, souvent absents du classement, se multiplient.&lt;/p&gt;
-&lt;p&gt;Sources&amp;nbsp;: &lt;a href=&#34;https://top500.org/lists/top500/2026/11/&#34;&gt;Top500&lt;/a&gt;, &lt;a href=&#34;https://www.heise.de/news/Top500-Chinas-LineShine-verteidigt-Platz-1-der-schnellsten-Supercomputer-11526327.html&#34;&gt;heise&lt;/a&gt;, &lt;a href=&#34;https://www.theregister.com/systems/2026/11/16/chinas-grip-on-top500-remains-uncontested-as-us-chases-ai-hpc-fusion/5310205&#34;&gt;The Register&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-11-17.html?a=5&amp;amp;utm_source=rss#a5&#34;&gt;Daily Technews n° 037, mardi 17 novembre 2026&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <author><name>Cyril Caritey</name></author>
-    <title>L&#39;outil open source du jour : Rust, le langage de programmation qui stabilise le type « never » après dix ans dans sa version 1.100</title>
-    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-11-17.html#outil</id>
-    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-11-17.html?outil&amp;utm_source=rss#outil"/>
-    <published>2026-11-17T06:59:55+01:00</published>
-    <updated>2026-11-17T06:59:55+01:00</updated>
-    <category term="L&#39;outil open source du jour"/>
-    <content type="html">
-&lt;p&gt;Rust est un langage de programmation compilé qui garantit la sûreté de la mémoire sans ramasse-miettes&amp;nbsp;: le compilateur vérifie à la compilation qui possède chaque donnée et combien de temps elle vit. Il sert à écrire des systèmes, des outils en ligne de commande et des composants du noyau Linux. Le premier commit du dépôt date du 16 juin 2010.&lt;/p&gt;
-&lt;p&gt;La version 1.100.0, publiée le 12 novembre, stabilise le type &lt;code&gt;!&lt;/code&gt; («&amp;nbsp;never&amp;nbsp;»), qui désigne une valeur qui n&#39;existe jamais, après «&amp;nbsp;10 ans et 5 tentatives de stabilisation échouées&amp;nbsp;» selon l&#39;annonce de l&#39;équipe de publication. Cargo, le gestionnaire de paquets, peut désormais ignorer les versions de dépendances publiées depuis moins d&#39;une durée choisie, par exemple trois jours, pour laisser le temps de repérer une version malveillante. La version stabilise aussi l&#39;interface d&#39;allocation mémoire de base pour &lt;code&gt;Vec&lt;/code&gt; et &lt;code&gt;Box&lt;/code&gt;.&lt;/p&gt;
-&lt;p&gt;Dépôt&amp;nbsp;: &lt;a href=&#34;https://github.com/rust-lang/rust&#34;&gt;github.com/rust-lang/rust&lt;/a&gt;, consulté le 17 novembre.&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Licence&lt;/strong&gt;&amp;nbsp;: Double licence MIT ou Apache 2.0 au choix, vérifiée dans les fichiers LICENSE-MIT et LICENSE-APACHE du dépôt (licences reconnues OSI)&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Activité&lt;/strong&gt;&amp;nbsp;: 122&amp;nbsp;060 étoiles, 16&amp;nbsp;667 forks et 347&amp;nbsp;435 commits au 17 novembre&amp;nbsp;; environ 11&amp;nbsp;000 issues et 1&amp;nbsp;500 pull requests ouvertes (compteurs arrondis par GitHub et shields.io)&amp;nbsp;; dernière version 1.100.0, publiée le 12 novembre 2026&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Qui&lt;/strong&gt;&amp;nbsp;: Le projet Rust, communautaire, organisé en équipes&amp;nbsp;; la Rust Foundation, créée en 2021, soutient le projet&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;À savoir&lt;/strong&gt;&amp;nbsp;: Le changement du type par défaut dans les éditions 2015, 2018 et 2021 peut, dans de rares cas, casser du code existant. Le délai de Cargo est à activer soi-même, ne s&#39;applique pas à cargo install et ne protège pas seul contre les paquets malveillants, selon l&#39;annonce.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-11-17.html?outil&amp;amp;utm_source=rss#outil&#34;&gt;Daily Technews n° 037, mardi 17 novembre 2026&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

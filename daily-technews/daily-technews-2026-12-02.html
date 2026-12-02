@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daily Technews, édition du 2 décembre 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@500;700&family=Abril+Fatface&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --paper: #E9E9E6;
+    --ink: #141414;
+    --muted: #5C5C59;
+    --hair: #B9B9B4;
+    --accent-rule: #141414;
+    --accent: #B3243F;
+    --band-bg: #141414;
+    --band-ink: #E9E9E6;
+    --mast: "Archivo Black", "Arial Black", Impact, sans-serif;
+    --grot: "Space Grotesk", "Helvetica Neue", Arial, sans-serif;
+    --didone: "Abril Fatface", "Bodoni 72", Didot, Georgia, serif;
+    --text: "Source Serif 4", Georgia, "Times New Roman", serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --paper: #161616; --ink: #ECECE8; --muted: #A3A39E; --hair: #3A3A37;
+      --accent-rule: #ECECE8; --accent: #F08CA0; --band-bg: #ECECE8; --band-ink: #161616;
+    }
+  }
+  :root[data-theme="dark"] {
+    --paper: #161616; --ink: #ECECE8; --muted: #A3A39E; --hair: #3A3A37;
+    --accent-rule: #ECECE8; --accent: #F08CA0; --band-bg: #ECECE8; --band-ink: #161616;
+  }
+
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--text); font-size: 1.1875rem; line-height: 1.62; }
+  .page { max-width: 1180px; margin: 0 auto; padding: 1rem 1.125rem 0; }
+
+  a { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+  a:hover { color: var(--accent); }
+  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+  /* Manchette */
+  .topline { display: flex; justify-content: flex-end; align-items: baseline; gap: 1rem; }
+  .issue { font-family: var(--didone); font-size: 1.75rem; line-height: 1; }
+  .price { font-family: var(--grot); font-weight: 700; font-size: 1.125rem; line-height: 1; margin: 0; }
+  .title {
+    font-family: var(--mast); font-weight: 400; text-transform: uppercase;
+    font-size: clamp(2.4rem, 13vw, 5.4rem); line-height: .88; letter-spacing: -.02em;
+    margin: .35rem 0 .6rem;
+  }
+  .title span { display: block; }
+  .dateline {
+    border-top: 2px solid var(--ink); padding: .55rem 0 0;
+    font-family: var(--text); font-size: .8125rem; letter-spacing: .14em; text-transform: uppercase;
+  }
+
+  /* Sommaire */
+  .contents {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 1rem 1.25rem;
+    margin: 1.1rem 0 0; padding: .9rem 0 1rem;
+    border-top: 1px solid var(--accent-rule); border-bottom: 1px solid var(--accent-rule);
+  }
+  .contents a { text-decoration: none; display: block; }
+  .contents .num { font-family: var(--grot); font-weight: 700; font-size: 1.0625rem; display: block; line-height: 1.1; }
+  .contents .what { font-family: var(--text); font-size: .875rem; line-height: 1.3; color: var(--muted); display: block; margin-top: .2rem; }
+  .contents a:hover .what { color: var(--accent); }
+
+  /* Rubriques et titres */
+  .zone, .tool-head {
+    font-family: var(--grot); font-weight: 500; font-size: .75rem; letter-spacing: .22em; text-transform: uppercase;
+    color: var(--muted); margin: 0 0 .6rem;
+  }
+  h2, h3 { font-family: var(--grot); font-weight: 700; letter-spacing: -.02em; margin: 0; }
+
+  main { display: block; }
+  .lead { padding: 1.6rem 0 1.8rem; border-bottom: 1px solid var(--ink); }
+  .lead h2 { font-size: clamp(2rem, 6.4vw, 3.1rem); line-height: 1.02; }
+  .lead .deck { font-size: 1.3125rem; line-height: 1.42; margin: .9rem 0 1.2rem; }
+  .lead .body p { margin: 0 0 1rem; }
+  .lead .body p:last-child { margin-bottom: 0; }
+
+  .meta { font-size: .9375rem; font-style: italic; color: var(--muted); margin: 1rem 0 0; line-height: 1.5; }
+
+  .briefs { display: block; }
+  .brief { padding: 1.5rem 0; border-bottom: 1px solid var(--hair); }
+  .brief h3 { font-size: 1.5rem; line-height: 1.08; margin-bottom: .65rem; }
+  .brief p:not(.zone):not(.meta) { margin: 0; font-size: 1.125rem; line-height: 1.6; }
+  .brief p.meta, .tool p.meta { font-size: .9375rem; line-height: 1.5; margin-top: 1rem; }
+
+  /* Outil */
+  .tool { padding: 1.6rem 0 2rem; }
+  .tool h2 { font-size: clamp(1.75rem, 5vw, 2.5rem); line-height: 1.04; margin-bottom: .8rem; }
+  .tool-grid { display: grid; grid-template-columns: 1fr; gap: 1.25rem; }
+  .tool p { margin: 0 0 .9rem; }
+  dl.facts { margin: 0; border-top: 1px solid var(--hair); }
+  dl.facts div { display: grid; grid-template-columns: 6.5rem 1fr; gap: .75rem; padding: .6rem 0; border-bottom: 1px solid var(--hair); }
+  dl.facts dt { font-family: var(--grot); font-weight: 700; font-size: 1rem; }
+  dl.facts dd { margin: 0; font-size: 1.0625rem; line-height: 1.45; }
+
+  /* Bandeau de pied */
+  .band { background: var(--band-bg); color: var(--band-ink); margin: 0 -1.125rem; padding: .7rem 1.125rem; font-family: var(--grot); font-size: .75rem; letter-spacing: .04em; }
+
+  @media (min-width: 900px) {
+    .page { padding: 1.5rem 2rem 0; }
+    .title span { display: inline; }
+    .title { font-size: clamp(4rem, 8.4vw, 6.2rem); }
+    .contents { grid-template-columns: repeat(6, 1fr); }
+    main { display: grid; grid-template-columns: repeat(12, 1fr); column-gap: 0; }
+    .briefs { display: contents; }
+    .lead { grid-column: 1 / 9; padding-right: 2rem; border-bottom: 0; }
+    .lead .body { column-count: 2; column-gap: 2rem; }
+    .lead .body p { break-inside: avoid; }
+    .brief { border-bottom: 0; }
+    .brief:nth-child(1) { grid-column: 9 / 13; border-left: 1px solid var(--hair); padding: 1.6rem 0 1.8rem 2rem; }
+    .brief:nth-child(n+2) { border-top: 1px solid var(--ink); padding: 1.6rem 1.75rem 1.8rem; border-left: 1px solid var(--hair); }
+    .brief:nth-child(2) { grid-column: 1 / 5; padding-left: 0; border-left: 0; }
+    .brief:nth-child(3) { grid-column: 5 / 9; }
+    .brief:nth-child(4) { grid-column: 9 / 13; padding-right: 0; }
+    .tool { grid-column: 1 / 13; border-top: 1px solid var(--ink); }
+    .tool-grid { grid-template-columns: 1.15fr 1fr; gap: 2.5rem; }
+    .band { margin: 0 -2rem; padding: .7rem 2rem; }
+  }
+</style>
+<style>code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.88em;background:rgba(0,0,0,.06);padding:0 .25em;border-radius:3px}</style>
+<style id="suite">
+  .title { margin-top: 0; }
+  .dateline { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: .25rem 1rem; }
+  .dateline .price { font: inherit; }
+  .dateline .price::before { content: "•"; margin: 0 .7em; }
+  /* Séparations entre articles en gris */
+  .lead { border-bottom-color: var(--hair); }
+  @media (min-width: 900px) {
+    .brief:nth-child(n+2), .tool { border-top-color: var(--hair); }
+  }
+  .dateline .issue { letter-spacing: 0; }
+  .suite { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 1.5rem; border-top: 1px solid var(--accent-rule); margin-top: .5rem; padding: .9rem 0 1.1rem; font-family: var(--grot); font-weight: 500; font-size: .9375rem; }
+  .suite a { text-decoration: none; }
+  .suite .num { font-family: var(--didone); font-weight: 400; }
+</style>
+<link rel="icon" type="image/png" href="icone.png">
+<link rel="apple-touch-icon" href="icone.png">
+<script defer src="https://basktide-umami.vercel.app/script.js" data-website-id="91da3e1b-784a-4d76-a1b7-6745da3ff092" data-domains="ccak1.github.io"></script>
+</head>
+<body>
+<div class="page">
+
+  <header>
+  <h1 class="title"><span>Daily </span><span>Technews</span></h1>
+  <div class="dateline"><span>Mercredi 2 décembre 2026<span class="price">2,61&nbsp;€</span></span><span class="issue" aria-label="Numéro 48">048</span></div>
+</header>
+<nav class="contents" aria-label="Sommaire">
+  <a href="#a1"><span class="num">1</span><span class="what">Amazon publie Ergo, son premier modèle à poids ouverts</span></a>
+  <a href="#a2"><span class="num">2</span><span class="what">Le Canada attribue à des outils d'IA une intrusion dans son système de permis d'exportation</span></a>
+  <a href="#a3"><span class="num">3</span><span class="what">Raspberry Pi reconstruit chaque jour les images de son système</span></a>
+  <a href="#a4"><span class="num">4</span><span class="what">La Chine soumet à licence l'exportation de robots à pattes</span></a>
+  <a href="#a5"><span class="num">5</span><span class="what">Quandela lève 130 millions d'euros pour ses ordinateurs quantiques à photons</span></a>
+  <a href="#outil"><span class="num">+</span><span class="what">L'outil open source&nbsp;: Cinnamon</span></a>
+</nav>
+<main>
+  <article class="lead" id="a1">
+    <p class="zone">États-Unis</p>
+    <h2>Amazon publie Ergo, son premier modèle de langage à poids ouverts, conçu pour la programmation et les agents d'IA</h2>
+    <p class="deck">Amazon a mis en ligne le 1er décembre Ergo-1.0, le premier modèle d'IA développé en interne dont il rend les poids téléchargeables. Le modèle, destiné à la programmation et aux agents qui enchaînent des tâches longues, est proposé sur le service Amazon Bedrock et sur Hugging Face, sous une licence rédigée par Amazon.</p>
+    <div class="body">
+      <p>Selon la fiche technique publiée par AWS, Ergo-1.0 est un modèle à mélange d'experts de 1&nbsp;100 milliards de paramètres, dont 55 milliards sont activés pour chaque token. Il accepte un contexte de 1 million de tokens et produit jusqu'à 131&nbsp;072 tokens en sortie. Il traite uniquement du texte et ses connaissances s'arrêtent en mai 2026. La fiche indique qu'il fonctionne avec les outils de programmation Claude Code (par l'intermédiaire d'un proxy LiteLLM), Codex, Kiro et OpenCode.</p>
+      <p>Sur Bedrock, AWS annonce plus de 400 tokens produits par seconde et un tarif de 1 dollar par million de tokens en entrée et de 3 dollars par million en sortie. Le modèle n'est accessible que par un routage des requêtes entre plusieurs régions d'AWS, aux États-Unis ou dans le monde, et pas dans une région unique. Selon TechCrunch, il est optimisé pour les puces Trainium3 d'Amazon, ce qui peut compliquer au départ son exécution sur d'autres matériels&nbsp;; Ron Diamant, vice-président d'AWS chargé de Trainium, cite un mode «&nbsp;turbo&nbsp;» à environ 2&nbsp;200 tokens par seconde. Ces chiffres sont fournis par l'entreprise et n'ont pas été vérifiés par un tiers.</p>
+      <p>La licence Amazon Ergo-1.0 Open-Weights, détaillée par The Register, impose aux entreprises qui revendent l'accès au modèle sous forme de service et dont le chiffre d'affaires dépasse 20 millions de dollars sur douze mois consécutifs de signer un accord séparé avec Amazon. Elle interdit aussi de chercher à reconstituer les données d'entraînement. Il ne s'agit pas d'une licence open source reconnue par l'OSI.</p>
+      <p>Peter DeSantis, vice-président senior d'Amazon, affirme selon The Register qu'Ergo termine les tâches 50&nbsp;% plus vite que le modèle Kimi K3.1 Pro, pour un coût inférieur de 10&nbsp;%. L'indice d'Artificial Analysis, organisme de mesure indépendant, lui attribue 38 points contre 47 pour Kimi K3.1 Pro, selon le même article. Ergo succède à la famille de modèles Nova, dont la dernière version date d'environ un an, et sort d'une réorganisation qui a réuni sous la direction de Peter DeSantis les équipes chargées des modèles, des puces et du calcul quantique, selon TechCrunch et The Register.</p>
+    </div>
+    <p class="meta">Sources&nbsp;: <a href="https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html">AWS (fiche du modèle)</a>, <a href="https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/">TechCrunch</a>, <a href="https://www.theregister.com/ai-and-ml/2026/12/02/amazon-is-back-in-the-llm-race-with-open-weights-ergo/5313855">The Register</a></p>
+  </article>
+
+  <section class="briefs" aria-label="Les autres infos du jour">
+    <article class="brief" id="a2">
+      <p class="zone">Canada</p>
+      <h3>Le Canada attribue à des attaquants équipés d'outils d'IA une intrusion dans son système de permis d'exportation</h3>
+      <p>Affaires mondiales Canada a détecté le 25 novembre une intrusion dans NEXCOL, le système en ligne où les exportateurs déposent leurs demandes de licences et de certificats d'exportation et suivent leurs dossiers, selon une déclaration de la ministre des Affaires étrangères, Anita Anand, datée du 30 novembre. Le service a été coupé, puis entièrement rétabli le 28 novembre. Selon la déclaration, l'activité non autorisée, découverte en même temps que d'autres intrusions dans les réseaux du gouvernement fédéral, semble être le fait d'acteurs malveillants qui utilisent des outils dotés d'IA. Le gouvernement ne dit pas si des données ont été consultées ou volées&nbsp;; la ministre a demandé à ses services de contacter les utilisateurs concernés, et l'enquête se poursuit avec le Centre canadien pour la cybersécurité. Selon BleepingComputer, le gouvernement n'exclut pas de couper d'autres services en ligne le temps d'appliquer des correctifs. The Register précise que NEXCOL traite notamment les permis d'importation d'armes à feu et les certificats pour les biens militaires, et rappelle que le gouvernement britannique a attribué le 1er décembre à des pirates assistés par l'IA l'attaque contre son ministère du Travail et des Retraites&nbsp;; aucun des deux gouvernements n'a nommé les outils utilisés.</p>
+      <p class="meta">Sources&nbsp;: <a href="https://www.canada.ca/en/global-affairs/news/2026/11/statement-by-minister-of-foreign-affairs-on-cyber-security-breach.html">Affaires mondiales Canada</a>, <a href="https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/">BleepingComputer</a>, <a href="https://www.theregister.com/security/2026/12/01/canada-joins-uk-european-commission-fesses-up-to-being-pwned-by-ai-enabled-attackers/5313677">The Register</a></p>
+    </article>
+    <article class="brief" id="a3">
+      <p class="zone">Royaume-Uni</p>
+      <h3>Raspberry Pi reconstruit chaque jour les images de son système d'exploitation et retire les navigateurs de l'image standard</h3>
+      <p>Raspberry Pi a annoncé le 30 novembre que les images de Raspberry Pi OS proposées au téléchargement seront désormais reconstruites chaque jour, avec les correctifs publiés dans les deux jours précédents, au lieu de rester inchangées pendant plusieurs mois entre deux versions. Simon Long, responsable de l'environnement de bureau chez Raspberry Pi, justifie le changement par les outils d'IA, qui facilitent selon lui la découverte et l'exploitation des failles&nbsp;: «&nbsp;des dizaines de nouveaux problèmes sont découverts chaque jour&nbsp;», écrit-il, et une image téléchargée plusieurs mois plus tôt peut contenir des failles connues. L'image standard n'inclut plus Chromium ni Firefox, les navigateurs étant selon lui la source de la plupart des failles découvertes&nbsp;; l'assistant du premier démarrage propose d'en installer un, et un utilitaire le propose aussi quand l'utilisateur ouvre un lien sans navigateur installé. L'image complète garde les deux navigateurs, et les navigateurs déjà installés ne sont pas supprimés, précisent The Register et Heise. Le numéro de version disparaît de l'écran de démarrage au profit d'une page «&nbsp;À propos&nbsp;» qui indique la date de téléchargement de l'image et celle de la dernière mise à jour. Les premières constructions quotidiennes étaient prévues dans la nuit du 1er décembre, selon une réponse de l'équipe aux commentaires.</p>
+      <p class="meta">Sources&nbsp;: <a href="https://www.raspberrypi.com/news/a-new-approach-to-raspberry-pi-os-releases/">Raspberry Pi</a>, <a href="https://www.theregister.com/security/2026/12/01/raspberry-pi-moves-to-daily-os-images-in-the-name-of-security/5313625">The Register</a>, <a href="https://www.heise.de/news/Raspberry-Pi-OS-taeglich-frische-Downloads-fuer-hoehere-Sicherheit-11543407.html">Heise</a></p>
+    </article>
+    <article class="brief" id="a4">
+      <p class="zone">Chine</p>
+      <h3>La Chine soumet à licence l'exportation de robots à pattes, de leurs articulations et de leurs logiciels à partir du 29 décembre</h3>
+      <p>Le ministère chinois du Commerce et l'Administration générale des douanes ont publié le 30 novembre l'annonce n° 63, qui ajoute à la liste des biens à double usage, civil et militaire, certains robots à pattes et leurs technologies. À partir du 29 décembre, une licence d'exportation sera exigée pour un robot à pattes qui remplit un seul de ces critères&nbsp;: au moins 80 kg avec batterie, fonctionnement stable à 55 °C ou plus ou à -30 °C ou moins, liaison radio ou satellite, vitesse de 20 km/h, autonomie de 15 km, saut de 60 cm ou franchissement de 30 cm&nbsp;; les robots à roues et pattes ont des seuils plus élevés. Les robots à une ou deux jambes sont exclus, sauf s'ils peuvent être assemblés en un robot contrôlé. Le texte couvre aussi les articulations de plus de 200 N·m de couple, les systèmes d'exploitation, de simulation et d'entraînement de modèles pour tous les robots à pattes, ainsi que les techniques de mains articulées, de perception, de navigation et de coordination de plusieurs robots. Le ministère invoque la sécurité nationale&nbsp;; selon The Next Web, un porte-parole a déclaré que ces produits peuvent servir dans le domaine militaire. Selon l'Associated Press, le fabricant Unitree réalise plus de 40&nbsp;% de ses ventes à l'étranger et n'a pas commenté, tandis qu'UBTech dit ne pas être touché directement. La mesure suit l'interdiction par la FCC américaine, en juillet, des importations de nouveaux modèles de robots humanoïdes et quadrupèdes fabriqués à l'étranger.</p>
+      <p class="meta">Sources&nbsp;: <a href="https://www.mofcom.gov.cn/zcfb/zc/art/2026/art_3dac0e436e0540468103d3b43ce2c6c6.html">Ministère chinois du Commerce</a>, <a href="https://www.bnnbloomberg.ca/business/technology/2026/12/01/what-to-know-as-china-tightens-export-controls-on-advanced-robots-citing-national-security/">Associated Press, via BNN Bloomberg</a>, <a href="https://thenextweb.com/news/china-robot-export-controls-legged-robots-joints-software">The Next Web</a>, <a href="https://technode.com/2026/12/01/china-introduces-export-controls-on-certain-robots-and-related-technology/">TechNode</a></p>
+    </article>
+    <article class="brief" id="a5">
+      <p class="zone">France</p>
+      <h3>Quandela, qui construit des ordinateurs quantiques à photons, lève 130 millions d'euros pour produire ses composants à grande échelle</h3>
+      <p>La société française Quandela a annoncé le 1er décembre une levée de 130 millions d'euros. Fondée en 2017 à partir du Centre de nanosciences et de nanotechnologies (C2N) de Paris-Saclay, elle porte l'information quantique sur des photons, particules de lumière, plutôt que sur des circuits supraconducteurs ou des ions piégés&nbsp;: des composants semi-conducteurs émettent les photons à la demande, et ces photons relient entre eux des «&nbsp;cœurs quantiques&nbsp;» identiques placés dans des cryostats, ce qui permet d'augmenter la capacité en ajoutant des unités. Les fonds doivent servir à passer de quelques milliers à plusieurs millions de composants produits par an, avec une nouvelle salle blanche à Munich et le triplement de la ligne de semi-conducteurs de Paris-Saclay. L'entreprise vise des prototypes avec correction d'erreurs en 2028 et des machines tolérantes aux fautes en 2029. Elle dit avoir livré cinq ordinateurs quantiques, dont Lucy au centre de calcul du CEA et Belenos sur la plateforme d'OVHcloud, et revendique selon Le Monde Informatique plusieurs dizaines de millions d'euros de chiffre d'affaires cumulé, chiffre non vérifié par un tiers. Les nouveaux investisseurs sont Equans, Habert Dassault Finance, ALC Capital, Firgun Ventures, King William Street et 574 Invest, aux côtés de Bpifrance, du fonds du Conseil européen de l'innovation, de Crédit Mutuel Innovation et d'Omnes Capital. Selon Tech.eu, Quandela a levé environ 200 millions d'euros depuis sa création.</p>
+      <p class="meta">Sources&nbsp;: <a href="https://www.quandela.com/about-us/newsroom/quandela-raises-130m-fault-tolerant-quantum-computing/">Quandela</a>, <a href="https://tech.eu/2026/12/01/french-quantum-computing-company-quandela-raises-eur130m/">Tech.eu</a>, <a href="https://www.lemondeinformatique.fr/infrastructure-cloud/quandela-leve-130-m-pour-industrialiser-le-quantique">Le Monde Informatique</a></p>
+    </article>
+  </section>
+
+  <section class="tool" id="outil" aria-labelledby="tool-title">
+    <p class="tool-head">L'outil open source du jour</p>
+    <h2 id="tool-title">Cinnamon, l'environnement de bureau de Linux Mint, prend en charge complètement Wayland dans la version bêta de Mint 27</h2>
+    <div class="tool-grid">
+      <div>
+        <p>Cinnamon est l'environnement de bureau développé par l'équipe de Linux Mint depuis 2011, à partir d'une copie de GNOME Shell&nbsp;: il fournit le panneau, le menu, la gestion des fenêtres, l'écran de verrouillage et les réglages du système. Il est écrit en JavaScript et en C, avec des modules de réglages en Python.</p>
+        <p>La version bêta de Linux Mint 27 «&nbsp;Adrien&nbsp;», publiée le 27 novembre et basée sur Ubuntu 26.04 avec le noyau Linux 7.0, intègre Cinnamon 6.8. Selon les notes de version, la session Wayland, le protocole d'affichage qui remplace X11, y est «&nbsp;entièrement prise en charge&nbsp;», avec l'accélération 3D, la mise à l'échelle fractionnaire et les gestes au pavé tactile. Cette version réécrit aussi l'écran de veille et de verrouillage, ajoute un outil de capture d'écran et un fond d'écran différent par moniteur. Selon The Register, X.org reste la session par défaut et l'édition Cinnamon est la seule de Mint 27 dont la session Wayland fonctionne.</p>
+        <p class="meta">Dépôt&nbsp;: <a href="https://github.com/linuxmint/cinnamon">github.com/linuxmint/cinnamon</a>, consulté le 2 décembre.</p>
+      </div>
+      <dl class="facts">
+        <div><dt>Licence</dt><dd>GPL-2.0, vérifiée dans le fichier COPYING du dépôt, licence reconnue OSI</dd></div>
+        <div><dt>Activité</dt><dd>5&nbsp;658 étoiles, 942 forks, 9&nbsp;675 commits, 809 issues et 38 pull requests ouvertes au 2 décembre, dernière version étiquetée 6.8.4 le 20 novembre 2026</dd></div>
+        <div><dt>Qui</dt><dd>L'équipe du projet Linux Mint, qui fixe les priorités de développement&nbsp;; premier commit du dépôt le 11 décembre 2011</dd></div>
+        <div><dt>À savoir</dt><dd>Linux Mint 27 est en version bêta, que l'annonce du 27 novembre dit susceptible de contenir des bogues critiques. Le projet publie ses versions sous forme d'étiquettes Git, sans page de releases sur GitHub. Le dépôt compte 809 issues ouvertes.</dd></div>
+      </dl>
+    </div>
+  </section>
+</main>
+<nav class="suite" aria-label="Autres numéros">
+  <a href="daily-technews-2026-12-01.html" rel="prev">Numéro précédent&nbsp;: <span class="num">047</span></a>
+  <a href="archives.html">Tous les numéros</a>
+</nav>
+</div>
+</body>
+</html>

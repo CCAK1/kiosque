@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daily Technews, édition du 3 décembre 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@500;700&family=Abril+Fatface&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --paper: #E9E9E6;
+    --ink: #141414;
+    --muted: #5C5C59;
+    --hair: #B9B9B4;
+    --accent-rule: #141414;
+    --accent: #B3243F;
+    --band-bg: #141414;
+    --band-ink: #E9E9E6;
+    --mast: "Archivo Black", "Arial Black", Impact, sans-serif;
+    --grot: "Space Grotesk", "Helvetica Neue", Arial, sans-serif;
+    --didone: "Abril Fatface", "Bodoni 72", Didot, Georgia, serif;
+    --text: "Source Serif 4", Georgia, "Times New Roman", serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --paper: #161616; --ink: #ECECE8; --muted: #A3A39E; --hair: #3A3A37;
+      --accent-rule: #ECECE8; --accent: #F08CA0; --band-bg: #ECECE8; --band-ink: #161616;
+    }
+  }
+  :root[data-theme="dark"] {
+    --paper: #161616; --ink: #ECECE8; --muted: #A3A39E; --hair: #3A3A37;
+    --accent-rule: #ECECE8; --accent: #F08CA0; --band-bg: #ECECE8; --band-ink: #161616;
+  }
+
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--text); font-size: 1.1875rem; line-height: 1.62; }
+  .page { max-width: 1180px; margin: 0 auto; padding: 1rem 1.125rem 0; }
+
+  a { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+  a:hover { color: var(--accent); }
+  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+  /* Manchette */
+  .topline { display: flex; justify-content: flex-end; align-items: baseline; gap: 1rem; }
+  .issue { font-family: var(--didone); font-size: 1.75rem; line-height: 1; }
+  .price { font-family: var(--grot); font-weight: 700; font-size: 1.125rem; line-height: 1; margin: 0; }
+  .title {
+    font-family: var(--mast); font-weight: 400; text-transform: uppercase;
+    font-size: clamp(2.4rem, 13vw, 5.4rem); line-height: .88; letter-spacing: -.02em;
+    margin: .35rem 0 .6rem;
+  }
+  .title span { display: block; }
+  .dateline {
+    border-top: 2px solid var(--ink); padding: .55rem 0 0;
+    font-family: var(--text); font-size: .8125rem; letter-spacing: .14em; text-transform: uppercase;
+  }
+
+  /* Sommaire */
+  .contents {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 1rem 1.25rem;
+    margin: 1.1rem 0 0; padding: .9rem 0 1rem;
+    border-top: 1px solid var(--accent-rule); border-bottom: 1px solid var(--accent-rule);
+  }
+  .contents a { text-decoration: none; display: block; }
+  .contents .num { font-family: var(--grot); font-weight: 700; font-size: 1.0625rem; display: block; line-height: 1.1; }
+  .contents .what { font-family: var(--text); font-size: .875rem; line-height: 1.3; color: var(--muted); display: block; margin-top: .2rem; }
+  .contents a:hover .what { color: var(--accent); }
+
+  /* Rubriques et titres */
+  .zone, .tool-head {
+    font-family: var(--grot); font-weight: 500; font-size: .75rem; letter-spacing: .22em; text-transform: uppercase;
+    color: var(--muted); margin: 0 0 .6rem;
+  }
+  h2, h3 { font-family: var(--grot); font-weight: 700; letter-spacing: -.02em; margin: 0; }
+
+  main { display: block; }
+  .lead { padding: 1.6rem 0 1.8rem; border-bottom: 1px solid var(--ink); }
+  .lead h2 { font-size: clamp(2rem, 6.4vw, 3.1rem); line-height: 1.02; }
+  .lead .deck { font-size: 1.3125rem; line-height: 1.42; margin: .9rem 0 1.2rem; }
+  .lead .body p { margin: 0 0 1rem; }
+  .lead .body p:last-child { margin-bottom: 0; }
+
+  .meta { font-size: .9375rem; font-style: italic; color: var(--muted); margin: 1rem 0 0; line-height: 1.5; }
+
+  .briefs { display: block; }
+  .brief { padding: 1.5rem 0; border-bottom: 1px solid var(--hair); }
+  .brief h3 { font-size: 1.5rem; line-height: 1.08; margin-bottom: .65rem; }
+  .brief p:not(.zone):not(.meta) { margin: 0; font-size: 1.125rem; line-height: 1.6; }
+  .brief p.meta, .tool p.meta { font-size: .9375rem; line-height: 1.5; margin-top: 1rem; }
+
+  /* Outil */
+  .tool { padding: 1.6rem 0 2rem; }
+  .tool h2 { font-size: clamp(1.75rem, 5vw, 2.5rem); line-height: 1.04; margin-bottom: .8rem; }
+  .tool-grid { display: grid; grid-template-columns: 1fr; gap: 1.25rem; }
+  .tool p { margin: 0 0 .9rem; }
+  dl.facts { margin: 0; border-top: 1px solid var(--hair); }
+  dl.facts div { display: grid; grid-template-columns: 6.5rem 1fr; gap: .75rem; padding: .6rem 0; border-bottom: 1px solid var(--hair); }
+  dl.facts dt { font-family: var(--grot); font-weight: 700; font-size: 1rem; }
+  dl.facts dd { margin: 0; font-size: 1.0625rem; line-height: 1.45; }
+
+  /* Bandeau de pied */
+  .band { background: var(--band-bg); color: var(--band-ink); margin: 0 -1.125rem; padding: .7rem 1.125rem; font-family: var(--grot); font-size: .75rem; letter-spacing: .04em; }
+
+  @media (min-width: 900px) {
+    .page { padding: 1.5rem 2rem 0; }
+    .title span { display: inline; }
+    .title { font-size: clamp(4rem, 8.4vw, 6.2rem); }
+    .contents { grid-template-columns: repeat(6, 1fr); }
+    main { display: grid; grid-template-columns: repeat(12, 1fr); column-gap: 0; }
+    .briefs { display: contents; }
+    .lead { grid-column: 1 / 9; padding-right: 2rem; border-bottom: 0; }
+    .lead .body { column-count: 2; column-gap: 2rem; }
+    .lead .body p { break-inside: avoid; }
+    .brief { border-bottom: 0; }
+    .brief:nth-child(1) { grid-column: 9 / 13; border-left: 1px solid var(--hair); padding: 1.6rem 0 1.8rem 2rem; }
+    .brief:nth-child(n+2) { border-top: 1px solid var(--ink); padding: 1.6rem 1.75rem 1.8rem; border-left: 1px solid var(--hair); }
+    .brief:nth-child(2) { grid-column: 1 / 5; padding-left: 0; border-left: 0; }
+    .brief:nth-child(3) { grid-column: 5 / 9; }
+    .brief:nth-child(4) { grid-column: 9 / 13; padding-right: 0; }
+    .tool { grid-column: 1 / 13; border-top: 1px solid var(--ink); }
+    .tool-grid { grid-template-columns: 1.15fr 1fr; gap: 2.5rem; }
+    .band { margin: 0 -2rem; padding: .7rem 2rem; }
+  }
+</style>
+<style>code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.88em;background:rgba(0,0,0,.06);padding:0 .25em;border-radius:3px}</style>
+<style id="suite">
+  .title { margin-top: 0; }
+  .dateline { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: .25rem 1rem; }
+  .dateline .price { font: inherit; }
+  .dateline .price::before { content: "•"; margin: 0 .7em; }
+  /* Séparations entre articles en gris */
+  .lead { border-bottom-color: var(--hair); }
+  @media (min-width: 900px) {
+    .brief:nth-child(n+2), .tool { border-top-color: var(--hair); }
+  }
+  .dateline .issue { letter-spacing: 0; }
+  .suite { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 1.5rem; border-top: 1px solid var(--accent-rule); margin-top: .5rem; padding: .9rem 0 1.1rem; font-family: var(--grot); font-weight: 500; font-size: .9375rem; }
+  .suite a { text-decoration: none; }
+  .suite .num { font-family: var(--didone); font-weight: 400; }
+</style>
+<link rel="icon" type="image/png" href="icone.png">
+<link rel="apple-touch-icon" href="icone.png">
+<script defer src="https://basktide-umami.vercel.app/script.js" data-website-id="91da3e1b-784a-4d76-a1b7-6745da3ff092" data-domains="ccak1.github.io"></script>
+</head>
+<body>
+<div class="page">
+
+  <header>
+  <h1 class="title"><span>Daily </span><span>Technews</span></h1>
+  <div class="dateline"><span>Jeudi 3 décembre 2026<span class="price">4,01&nbsp;€</span></span><span class="issue" aria-label="Numéro 49">049</span></div>
+</header>
+<nav class="contents" aria-label="Sommaire">
+  <a href="#a1"><span class="num">1</span><span class="what">Perplexity décrit l'attaque d'un agent d'IA autonome contre ses serveurs</span></a>
+  <a href="#a2"><span class="num">2</span><span class="what">AWS installe les modèles Claude dans les centres de données de ses clients</span></a>
+  <a href="#a3"><span class="num">3</span><span class="what">L'UE interdit les applications d'IA qui déshabillent sans consentement</span></a>
+  <a href="#a4"><span class="num">4</span><span class="what">La BRED coupe sa banque en ligne après une fuite de données</span></a>
+  <a href="#a5"><span class="num">5</span><span class="what">Foxconn confirme une attaque après une demande de rançon de 15 millions de dollars</span></a>
+  <a href="#outil"><span class="num">+</span><span class="what">L'outil open source&nbsp;: DeepInfer</span></a>
+</nav>
+<main>
+  <article class="lead" id="a1">
+    <p class="zone">États-Unis</p>
+    <h2>Perplexity décrit l'attaque d'un agent d'IA autonome qui a cherché pendant deux semaines des accès aux modèles d'Amazon Bedrock</h2>
+    <p class="deck">Perplexity, qui exploite un moteur de recherche fondé sur l'IA, a publié le 2 décembre le rapport d'une attaque menée contre ses services entre le 24 octobre et le 8 novembre par un agent d'IA autonome. L'attaquant cherchait des identifiants donnant accès à deux modèles d'IA récents proposés par le service Amazon Bedrock. Selon l'entreprise, ses protections ont bloqué l'attaque, et le serveur de l'attaquant, laissé ouvert, a révélé deux autres cibles.</p>
+    <div class="body">
+      <p>Selon le rapport, l'attaquant a créé plus de 40 comptes avec des adresses e-mail jetables et utilisé environ 290 adresses de proxy. Le 2 novembre, Computer, la plateforme d'agents d'IA de Perplexity, a repéré dans les journaux de l'application des balayages qui visaient les fonctions chargées de récupérer des pages externes. Au pic de ce jour-là, l'agent a envoyé environ 48&nbsp;000 requêtes en 13 minutes sur 28&nbsp;000 adresses d'API devinées, à plus de 200 requêtes par seconde. Il a tenté de joindre le service de métadonnées du cloud et des systèmes internes en détournant ces fonctions, de lister des fichiers de stockage, d'élever ses droits et d'atteindre les données d'autres clients.</p>
+      <p>Perplexity écrit que la validation des adresses sortantes a bloqué ces tentatives, que les 3&nbsp;681 recherches de fichiers de stockage ont échoué et qu'aucun service interne, aucune donnée client privée ni aucun secret de la plateforme n'a été atteint. Le dernier compte jetable a été créé le 6 novembre et les sondages ont cessé entre le 6 et le 8 novembre. Ces constats sont ceux de l'entreprise et n'ont pas été vérifiés par un tiers.</p>
+      <p>Des requêtes renvoyaient vers un serveur de l'attaquant qui exposait 207 ports ouverts, dont 29 donnaient accès sans authentification à plus de 10&nbsp;000 fichiers&nbsp;: scripts, journaux et espaces de travail. Ces fichiers montrent que l'attaquant utilisait Cairn, un outil open source de test d'intrusion qui coordonne des agents d'IA à partir d'un objectif fixé par un opérateur. La consigne visait à obtenir une paire de clés AWS ou un jeton d'accès à Bedrock. Selon BleepingComputer, Cairn avait déjà servi à des attaquants pour trouver et exploiter une faille inconnue sur un serveur.</p>
+      <p>Le serveur montrait aussi deux campagnes en cours contre des entreprises que Perplexity ne nomme pas, prévenues le 4 novembre. Dans la première, l'agent a trouvé un identifiant dans un historique Git supprimé, pris le contrôle d'un espace de travail et obtenu des identifiants AWS temporaires sans droits sur Bedrock&nbsp;; il y a créé seul 276 tâches en 19,5 heures, jusqu'à 14 en parallèle. Dans la seconde, il a obtenu un accès durable à un environnement de démonstration, mais ses tentatives d'accès à Bedrock ont été rejetées. Perplexity précise que ces constats reposent sur les propres comptes rendus de l'agent, qui peuvent exagérer l'ampleur des intrusions. Selon TechCrunch, Cairn est comparable à Artex, l'outil d'intrusion piloté par IA utilisé dans plusieurs attaques ces dernières semaines.</p>
+    </div>
+    <p class="meta">Sources&nbsp;: <a href="https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker">Perplexity</a>, <a href="https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/">BleepingComputer</a>, <a href="https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/">TechCrunch</a></p>
+  </article>
+
+  <section class="briefs" aria-label="Les autres infos du jour">
+    <article class="brief" id="a2">
+      <p class="zone">États-Unis</p>
+      <h3>AWS installe les modèles Claude d'Anthropic dans les centres de données de ses clients, sans que les requêtes en sortent</h3>
+      <p>Amazon Web Services et Anthropic ont annoncé le 2 décembre, lors de la conférence re:Invent à Las Vegas, que les entreprises peuvent faire tourner les modèles Claude dans leur propre centre de données par l'intermédiaire d'AWS AI Factories. Ce service, lancé il y a un an, installe chez le client du matériel construit et exploité par AWS&nbsp;: puces Trainium d'Amazon ou processeurs graphiques Nvidia, réseau et stockage. Le client fournit la place, l'électricité et le refroidissement. Selon Anthropic, Claude y est servi par le service Amazon Bedrock et les calculs se font entièrement sur cette infrastructure, de sorte que les requêtes et les réponses restent sur place. Les modèles Opus, Sonnet et Haiku sont proposés, l'accès à Claude Fable dépend du pays. Selon The Register, l'isolement repose sur la version 7 de Nitro, le matériel maison d'AWS qui sépare les charges de travail, et TechCrunch rapporte que ni AWS ni Anthropic ne peuvent lire les requêtes ni les réponses. Aucun prix ni calendrier n'a été publié&nbsp;; l'offre est ouverte dans des zones géographiques approuvées, sur demande. Les deux sociétés ont aussi annoncé Claude Managed Agents sur Bedrock, en aperçu public, pour exécuter des agents Claude dans l'infrastructure AWS des clients. Amazon est actionnaire d'Anthropic.</p>
+      <p class="meta">Sources&nbsp;: <a href="https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories">Anthropic</a>, <a href="https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/">TechCrunch</a>, <a href="https://www.theregister.com/ai-and-ml/2026/12/02/aws-will-let-you-run-claude-on-prem-so-you-dont-have-to-trust-anthropic-with-your-data/5314063">The Register</a></p>
+    </article>
+    <article class="brief" id="a3">
+      <p class="zone">UE</p>
+      <h3>L'Union européenne interdit depuis le 2 décembre les applications d'IA qui déshabillent des personnes sans leur consentement</h3>
+      <p>Deux dispositions du règlement européen sur l'IA, modifié par l'omnibus numérique, s'appliquent depuis le 2 décembre. La première interdit de mettre sur le marché européen les systèmes d'IA qui produisent des contenus pédocriminels ou des images, vidéos et sons montrant les parties intimes ou une activité sexuelle d'une personne identifiable sans son consentement, sauf s'ils sont équipés de protections techniques suffisantes&nbsp;; l'interdiction vise aussi les utilisateurs professionnels qui s'en servent à cette fin. Le Parlement européen avait adopté le texte le 16 juin par 423 voix contre 57 et 174 abstentions. Selon Heise, les amendes peuvent atteindre 7&nbsp;% du chiffre d'affaires mondial, et neuf des dix sites de ce type les plus fréquentés restaient accessibles sans protection efficace, d'après une analyse de l'organisation Agora Digitale Transformation&nbsp;; l'Autriche, la Belgique et la Croatie n'ont pas encore désigné d'autorité de contrôle. La seconde disposition met fin au délai accordé aux systèmes d'IA générative commercialisés avant le 2 août 2026&nbsp;: leurs textes, images, sons et vidéos doivent désormais porter un marquage lisible par une machine. Next rappelle que les textes d'intérêt public relus par un humain et publiés sous une responsabilité éditoriale en sont exemptés.</p>
+      <p class="meta">Sources&nbsp;: <a href="https://www.europarl.europa.eu/news/en/press-room/20260611IPR45207/ai-act-ep-approves-simplification-measures-and-nudifier-app-ban">Parlement européen</a>, <a href="https://www.heise.de/news/EU-Verbot-von-KI-Nacktbild-Apps-greift-nur-lueckenhaft-11546809.html">Heise</a>, <a href="https://next.ink/237971/les-contenus-generes-par-ia-devront-etre-tatoues-sauf-sils-sont-verifies-par-un-humain/">Next</a></p>
+    </article>
+    <article class="brief" id="a4">
+      <p class="zone">France</p>
+      <h3>La BRED coupe sa banque en ligne et son application après une attaque informatique suivie d'une fuite de données</h3>
+      <p>BRED Banque Populaire, banque du groupe BPCE, a annoncé le 2 décembre avoir été la cible le 1er décembre d'une attaque informatique qui a entraîné une fuite de données. La banque a suspendu l'accès à son site de banque en ligne et à son application mobile, ainsi que certaines opérations et transactions, «&nbsp;pour prévenir tout mouvement frauduleux&nbsp;». Selon son communiqué, aucun impact financier ni aucune opération frauduleuse liée à l'incident n'a été constaté à ce stade&nbsp;; la CNIL a été informée et une plainte pénale a été déposée. La BRED ne précise ni le nombre de clients concernés, ni la nature des données sorties, ni la date de reprise des services, relèvent Next et le Journal du Net. Selon le Journal du Net, qui cite Numerama, la coupure a été décidée par la banque elle-même et non provoquée par les attaquants. Interrogée par l'AFP, la BRED affirme qu'il n'y a «&nbsp;aucune comparaison&nbsp;» avec l'attaque subie début novembre par le Crédit Mutuel Arkéa, dont le préjudice a été estimé à 100 millions d'euros.</p>
+      <p class="meta">Sources&nbsp;: <a href="https://newsroom.bred.fr/actualites/information-acces-aux-services-bred-et-appli-a67fc-9c1c2.html">BRED</a>, <a href="https://next.ink/brief-article/bred-banque-populaire-victime-dune-cyberattaque-le-site-web-et-les-apps-suspendus/">Next</a>, <a href="https://www.journaldunet.com/cybersecurite/1559651-la-bred-suspend-ses-services-en-ligne-apres-une-attaque-informatique/">Journal du Net</a></p>
+    </article>
+    <article class="brief" id="a5">
+      <p class="zone">Taïwan</p>
+      <h3>Foxconn confirme l'attaque d'une partie de ses systèmes informatiques après une demande de rançon de 15 millions de dollars</h3>
+      <p>Foxconn (Hon Hai Precision Industry), premier sous-traitant mondial de l'assemblage électronique, qui travaille notamment pour Apple et fabrique des serveurs d'IA, a confirmé le 2 décembre dans une déclaration à la Bourse de Taïwan qu'une partie de ses systèmes informatiques avait été attaquée. Le groupe WhiteArmor avait inscrit Foxconn le 29 novembre sur son site de publication de données volées, en revendiquant 55 Go de données, soit 30&nbsp;120 fichiers&nbsp;: dossiers de recrutement et d'employés avec numéros d'identité chinois, téléphones et adresses, informations sur des fournisseurs, registres d'accès aux usines et données d'appels d'offres. Il réclame 15 millions de dollars en bitcoins et menace de tout publier le 19 décembre, selon BleepingComputer. Foxconn indique que son équipe de sécurité a sécurisé les serveurs compromis et corrigé les failles exploitées, et que l'attaque n'a pas d'effet sur ses finances ni sur son activité, selon l'Economic Daily News et MoneyDJ&nbsp;; dans sa déclaration à BleepingComputer, il ajoute qu'aucun chiffrement malveillant de ses serveurs n'a été détecté. L'entreprise ne confirme ni la nature ni le volume des données volées. En novembre, WhiteArmor avait revendiqué une attaque contre l'armateur Maersk, qui a confirmé une fuite dans les systèmes d'une société rachetée.</p>
+      <p class="meta">Sources&nbsp;: <a href="https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/">BleepingComputer</a>, <a href="https://money.udn.com/money/story/5612/9916272">Economic Daily News</a>, <a href="https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=886715b5-e8d4-4439-9443-140cc5062fc1">MoneyDJ</a></p>
+    </article>
+  </section>
+
+  <section class="tool" id="outil" aria-labelledby="tool-title">
+    <p class="tool-head">L'outil open source du jour</p>
+    <h2 id="tool-title">DeepInfer, le moteur d'inférence de DeepSeek, publie ses optimisations pour les puces Ascend 950 de Huawei</h2>
+    <div class="tool-grid">
+      <div>
+        <p>DeepInfer est le logiciel qui fait tourner les modèles de DeepSeek dans les services de production de l'entreprise chinoise&nbsp;: il répartit les calculs sur plusieurs processeurs, ordonnance les requêtes et contraint les réponses à un format comme JSON. DeepSeek en a publié le code le 20 octobre&nbsp;; il ne prend en charge qu'un modèle, DeepSeek-V4.1-Flash, sur les processeurs graphiques Nvidia de génération Blackwell (SM100) et sur les puces Ascend 950 de Huawei.</p>
+        <p>La mise à jour versée dans le dépôt le 1er décembre ajoute pour les Ascend 950DT une attention fusionnée, l'inférence indépendante de la composition des lots et l'échantillonnage déterministe, deux fonctions jusque-là réservées aux puces Nvidia, ainsi que des mesures de performance sur 8 puces pour le traitement des requêtes et 64 pour la génération. Selon TechNode, DeepSeek a publié en même temps un relevé de deux heures de son propre service, avec un délai médian de 277 millisecondes avant le premier token, chiffre fourni par l'entreprise et non vérifié par un tiers.</p>
+        <p class="meta">Dépôt&nbsp;: <a href="https://github.com/deepseek-ai/DeepInfer">github.com/deepseek-ai/DeepInfer</a>, consulté le 3 décembre.</p>
+      </div>
+      <dl class="facts">
+        <div><dt>Licence</dt><dd>Apache-2.0, vérifiée dans le fichier LICENSE du dépôt, licence reconnue OSI</dd></div>
+        <div><dt>Activité</dt><dd>27&nbsp;396 étoiles, 3&nbsp;368 forks, 8 commits et 288 pull requests ouvertes au 3 décembre, aucune issue ouverte, aucune release publiée</dd></div>
+        <div><dt>Qui</dt><dd>DeepSeek, société chinoise de modèles d'IA basée à Hangzhou&nbsp;; premier commit du dépôt le 20 octobre 2026</dd></div>
+        <div><dt>À savoir</dt><dd>La version publiée ne fait que de l'inférence hors ligne&nbsp;: le cache des clés et valeurs, la séparation des étapes de traitement et la répartition de charge nécessaires à un service complet n'y sont pas. Les puces Nvidia de génération Hopper ne sont pas prises en charge, et les Ascend exigent des serveurs à processeur ARM (aarch64). Le code est publié par lots de commits, et le projet indique avoir été construit au départ sur vLLM.</dd></div>
+      </dl>
+    </div>
+  </section>
+</main>
+<nav class="suite" aria-label="Autres numéros">
+  <a href="daily-technews-2026-12-02.html" rel="prev">Numéro précédent&nbsp;: <span class="num">048</span></a>
+  <a href="archives.html">Tous les numéros</a>
+</nav>
+</div>
+</body>
+</html>

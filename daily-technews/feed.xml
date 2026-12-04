@@ -5,10 +5,98 @@
   <id>https://ccak1.github.io/kiosque/daily-technews/</id>
   <link rel="self" type="application/atom+xml" href="https://ccak1.github.io/kiosque/daily-technews/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/?utm_source=rss"/>
-  <updated>2026-12-03T07:00:00+01:00</updated>
+  <updated>2026-12-04T07:00:00+01:00</updated>
   <author><name>Cyril Caritey</name></author>
   <icon>https://ccak1.github.io/kiosque/daily-technews/icone.png</icon>
   <logo>https://ccak1.github.io/kiosque/daily-technews/icone.png</logo>
+  <entry>
+    <author><name>Cyril Caritey</name></author>
+    <title>Les agences de sécurité américaines demandent d&#39;accélérer le passage à la cryptographie post-quantique après des découvertes signalées par des laboratoires d&#39;IA</title>
+    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-04.html#a1</id>
+    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-04.html?a=1&amp;utm_source=rss#a1"/>
+    <published>2026-12-04T07:00:00+01:00</published>
+    <updated>2026-12-04T07:00:00+01:00</updated>
+    <category term="États-Unis"/>
+    <content type="html">
+&lt;p&gt;&lt;strong&gt;La NSA, l&#39;agence de cybersécurité CISA et le bureau du directeur national de la cybersécurité de la Maison Blanche ont indiqué le 2 décembre que des entreprises américaines d&#39;IA leur avaient signalé de façon confidentielle des «&amp;nbsp;découvertes qui touchent la sécurité de certains systèmes cryptographiques actuellement en usage&amp;nbsp;». Selon leur déclaration commune, ces avancées «&amp;nbsp;ne présentent pas de menace immédiate et généralisée&amp;nbsp;» pour cette cryptographie. La NSA demande toutefois aux exploitants des systèmes de sécurité nationale d&#39;accélérer «&amp;nbsp;immédiatement&amp;nbsp;» leur passage à la cryptographie post-quantique.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Ni les algorithmes concernés ni les entreprises à l&#39;origine des découvertes n&#39;ont été nommés. L&#39;avis de la NSA, intitulé «&amp;nbsp;Immediate Actions to Push Toward Post-Quantum&amp;nbsp;», demande d&#39;inventorier les dépendances cryptographiques, d&#39;évaluer les risques puis de remplacer les algorithmes, et d&#39;inscrire les exigences de la suite CNSA 2.0 dans les achats. Selon CSO Online, il demande aussi de repérer les courbes elliptiques autres que P-384 et P-521 utilisées pour l&#39;échange de clés ECDH ou la signature ECDSA, ainsi que les signatures EdDSA. Le cryptographe Filippo Valsorda y lit une mise en cause des courbes de 256 bits comme P-256, X25519 et Ed25519&amp;nbsp;; la NSA n&#39;a pas confirmé cette lecture.&lt;/p&gt;
+&lt;p&gt;Le même jour, Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI et Oracle ont publié une déclaration commune qui soutient les recommandations du gouvernement américain et appelle à adopter les normes de cryptographie post-quantique du NIST «&amp;nbsp;dès que possible&amp;nbsp;». Elle ne décrit pas les découvertes. Le 30 novembre, Anthropic avait publié quatre articles de recherche sur la cryptographie à base de réseaux euclidiens, sur laquelle reposent les normes post-quantiques ML-KEM et ML-DSA. Selon The Register, aucun ne décrit de méthode pratique pour attaquer ces algorithmes, et la NSA n&#39;a pas dit si son avis s&#39;y rapporte.&lt;/p&gt;
+&lt;p&gt;Au Royaume-Uni, Ollie Whitehouse, directeur technique du NCSC, l&#39;agence nationale de cybersécurité, a déclaré le 3 décembre devant des journalistes qu&#39;une découverte «&amp;nbsp;nouvelle&amp;nbsp;» et «&amp;nbsp;valide&amp;nbsp;» touchait la cryptographie en usage, sans dire quels algorithmes sont concernés. Selon lui, l&#39;échéance de janvier 2031 fixée par le NCSC pour les migrations prioritaires vers la cryptographie post-quantique reste en vigueur mais fait l&#39;objet d&#39;un réexamen, et environ 70&amp;nbsp;% du trafic internet britannique est déjà protégé par ces algorithmes.&lt;/p&gt;
+&lt;p&gt;Sources&amp;nbsp;: &lt;a href=&#34;https://www.anthropic.com/news/joint-statement-post-quantum-cryptography&#34;&gt;Déclaration commune des entreprises (Anthropic)&lt;/a&gt;, &lt;a href=&#34;https://www.csoonline.com/article/4256210/nsa-urges-immediate-post-quantum-shift-after-ai-labs-report-cryptography-breakthroughs.html&#34;&gt;CSO Online&lt;/a&gt;, &lt;a href=&#34;https://www.theregister.com/security/2026/12/02/nsa-pushes-post-quantum-cryptography-but-quantum-computers-not-the-cause/5314095&#34;&gt;The Register&lt;/a&gt;, &lt;a href=&#34;https://www.theregister.com/security/2026/12/03/cto-at-uk-cyber-agency-there-is-an-undisclosed-issue-with-current-cryptography-but-no-immediate-threat/5314346&#34;&gt;The Register (NCSC)&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-04.html?a=1&amp;amp;utm_source=rss#a1&#34;&gt;Daily Technews n° 050, vendredi 4 décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <author><name>Cyril Caritey</name></author>
+    <title>Jensen Huang, patron de Nvidia, déclare devant le Sénat américain que des ordinateurs équipés de ses puces sont passés en contrebande</title>
+    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-04.html#a2</id>
+    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-04.html?a=2&amp;utm_source=rss#a2"/>
+    <published>2026-12-04T06:59:59+01:00</published>
+    <updated>2026-12-04T06:59:59+01:00</updated>
+    <category term="États-Unis"/>
+    <content type="html">
+&lt;p&gt;Jensen Huang, PDG de Nvidia, a témoigné le 3 décembre devant la commission bancaire du Sénat américain, lors d&#39;une audition consacrée au contrôle des exportations de technologies d&#39;IA. Il a déclaré que Nvidia n&#39;avait vendu aucune puce soumise à restriction à un client qu&#39;elle soupçonnait de détournement, a évoqué des «&amp;nbsp;fuites&amp;nbsp;» le long de la chaîne d&#39;approvisionnement après revente et a ajouté qu&#39;aucune entreprise ne peut à elle seule arrêter la contrebande. Selon heise, il a dit devoir supposer que des ordinateurs contenant des puces Nvidia sont passés en contrebande. Les sénateurs des deux partis l&#39;ont interrogé sur Megaspeed, opérateur de cloud basé à Singapour que Nvidia a placé sur sa liste de clients interdits en 2025, et sur sa relation, qu&#39;il a reconnue, avec une ancienne dirigeante de cette société. Huang a maintenu qu&#39;à sa connaissance Megaspeed n&#39;avait pas détourné de puces vers la Chine. Après l&#39;audition, la sénatrice Elizabeth Warren, cheffe de file des démocrates de la commission, a déclaré qu&#39;il avait «&amp;nbsp;menti au Congrès&amp;nbsp;» et qu&#39;elle discuterait d&#39;un renvoi à la justice avec les autres membres. Le ministère de la Justice a indiqué qu&#39;il n&#39;enquête pas sur Nvidia, selon TechCrunch.&lt;/p&gt;
+&lt;p&gt;Sources&amp;nbsp;: &lt;a href=&#34;https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls&#34;&gt;Commission bancaire du Sénat américain&lt;/a&gt;, &lt;a href=&#34;https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/&#34;&gt;TechCrunch&lt;/a&gt;, &lt;a href=&#34;https://www.heise.de/news/Nvidias-Jensen-Huang-raeumt-bei-Anhoerung-moeglichen-Chip-Schmuggel-nach-China-ein-11548744.html&#34;&gt;heise&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-04.html?a=2&amp;amp;utm_source=rss#a2&#34;&gt;Daily Technews n° 050, vendredi 4 décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <author><name>Cyril Caritey</name></author>
+    <title>SiPearl et Axelera AI assemblent un serveur d&#39;IA avec un processeur conçu en France et des accélérateurs conçus aux Pays-Bas</title>
+    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-04.html#a3</id>
+    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-04.html?a=3&amp;utm_source=rss#a3"/>
+    <published>2026-12-04T06:59:58+01:00</published>
+    <updated>2026-12-04T06:59:58+01:00</updated>
+    <category term="France, Pays-Bas"/>
+    <content type="html">
+&lt;p&gt;Le concepteur français de processeurs SiPearl et Axelera AI, qui conçoit des puces d&#39;IA à Eindhoven, ont annoncé le 3 décembre un serveur d&#39;IA qui associe le processeur Rhea1 de SiPearl, doté de 80 cœurs Arm Neoverse V1, à quatre accélérateurs Europa d&#39;Axelera au format PCIe. Le partenariat a été présenté la veille à l&#39;Élysée, au Tech Creators Summit coprésidé par Emmanuel Macron et le Premier ministre néerlandais Rob Jetten. Selon le communiqué, les premières livraisons doivent avoir lieu dans les prochains jours, et le serveur sera proposé en Europe et à l&#39;international à partir de 2027&amp;nbsp;; aucun client ni prix n&#39;a été annoncé. Selon The Register, l&#39;accélérateur Europa offre des performances comparables à celles d&#39;un Nvidia A100 avec 80&amp;nbsp;% de sa mémoire, un dixième de sa bande passante mémoire et une consommation d&#39;environ 45 W. Le Rhea1 doit équiper le supercalculateur JUPITER en Allemagne. Selon IO+, la France et les Pays-Bas ont signé le 2 décembre une déclaration commune qui soutient notamment une prochaine révision du règlement européen sur les puces.&lt;/p&gt;
+&lt;p&gt;Sources&amp;nbsp;: &lt;a href=&#34;https://www.sipearl.com/wp-content/uploads/2026/12/PR_SiPearl_Axelera_Ai_first_AI_European_server_VEN.pdf&#34;&gt;SiPearl et Axelera AI (communiqué)&lt;/a&gt;, &lt;a href=&#34;https://www.theregister.com/systems/2026/12/03/cpu-collab-releases-sovereign-server-for-european-ai/5314408&#34;&gt;The Register&lt;/a&gt;, &lt;a href=&#34;https://ioplus.nl/en/posts/france-and-the-netherlands-want-eu-to-build-its-own-ai-hardware&#34;&gt;IO+&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-04.html?a=3&amp;amp;utm_source=rss#a3&#34;&gt;Daily Technews n° 050, vendredi 4 décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <author><name>Cyril Caritey</name></author>
+    <title>Le Royaume-Uni va interdire aux hôpitaux, aux écoles, aux collectivités et aux infrastructures critiques de payer les rançons</title>
+    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-04.html#a4</id>
+    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-04.html?a=4&amp;utm_source=rss#a4"/>
+    <published>2026-12-04T06:59:57+01:00</published>
+    <updated>2026-12-04T06:59:57+01:00</updated>
+    <category term="Royaume-Uni"/>
+    <content type="html">
+&lt;p&gt;Le gouvernement britannique a annoncé le 3 décembre que les organismes publics, dont les hôpitaux, les écoles et les collectivités locales, ainsi que les opérateurs d&#39;infrastructures critiques comme les centrales électriques et les nœuds de transport, n&#39;auront plus le droit de payer les rançons exigées après une attaque par rançongiciel. Les entreprises privées de taille moyenne et grande devront en outre déclarer ces attaques au gouvernement&amp;nbsp;; les plus petites sont invitées à le faire. Ces mesures passeront par le projet de loi sur la sécurité nationale annoncé dans le discours du roi et s&#39;inscrivent dans un plan national d&#39;action cyber attendu ce mois-ci. Selon le gouvernement, les cyberattaques coûtent environ 15 milliards de livres par an aux organisations britanniques. Les sanctions prévues n&#39;ont pas été précisées, et The Register n&#39;a pas obtenu de réponse sur l&#39;application de l&#39;interdiction aux extorsions par vol de données sans chiffrement. L&#39;interdiction avait été soumise à consultation en janvier 2025&amp;nbsp;; environ trois quarts des répondants la soutenaient pour les infrastructures critiques.&lt;/p&gt;
+&lt;p&gt;Sources&amp;nbsp;: &lt;a href=&#34;https://www.gov.uk/government/news/government-to-make-uk-hardest-place-in-the-world-to-conduct-ransomware-cyber-attacks-by-introducing-first-of-its-kind-ban&#34;&gt;Cabinet Office&lt;/a&gt;, &lt;a href=&#34;https://www.theregister.com/security/2026/12/03/uk-tells-public-services-to-stop-paying-the-ransomware-racket/5314266&#34;&gt;The Register&lt;/a&gt;, &lt;a href=&#34;https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/&#34;&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-04.html?a=4&amp;amp;utm_source=rss#a4&#34;&gt;Daily Technews n° 050, vendredi 4 décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <author><name>Cyril Caritey</name></author>
+    <title>Le service de paiement indien Razorpay déclare deux intrusions qui ont détourné l&#39;équivalent de 8 millions de dollars en Malaisie et en Inde</title>
+    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-04.html#a5</id>
+    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-04.html?a=5&amp;utm_source=rss#a5"/>
+    <published>2026-12-04T06:59:56+01:00</published>
+    <updated>2026-12-04T06:59:56+01:00</updated>
+    <category term="Inde, Malaisie"/>
+    <content type="html">
+&lt;p&gt;Razorpay, service indien de paiement en ligne, décrit deux incidents de sécurité survenus en octobre et en novembre dans le prospectus actualisé de son introduction en Bourse, daté du 2 décembre. En Malaisie, un accès non autorisé au compte d&#39;un commerçant chez sa filiale Razorpay Curlec a permis de détourner 21,67 millions de ringgits (environ 5,2 millions de dollars) par le service de versements de la filiale, qui n&#39;est pas réglementé&amp;nbsp;; l&#39;entreprise en a eu connaissance en octobre. En Inde, en novembre, des défauts de configuration et de contrôle d&#39;accès d&#39;un environnement de test accessible depuis l&#39;extérieur et relié aux systèmes de production ont permis d&#39;émettre des versements sans autorisation, pour une perte d&#39;environ 260 millions de roupies (2,8 millions de dollars). Razorpay indique avoir prévenu la banque centrale malaisienne, la police malaisienne et la Banque de réserve de l&#39;Inde, ajouté l&#39;authentification à deux facteurs et le filtrage des adresses IP des commerçants, et commandé un audit à un prestataire agréé par le CERT-In, l&#39;agence indienne de réponse aux incidents. Le document précise que la récupération des fonds et leur prise en charge par l&#39;assurance ne sont pas garanties.&lt;/p&gt;
+&lt;p&gt;Sources&amp;nbsp;: &lt;a href=&#34;https://www.medianama.com/wp-content/uploads/2026/12/Razorpay_UDRHP_I.pdf&#34;&gt;Razorpay (prospectus, copie MediaNama)&lt;/a&gt;, &lt;a href=&#34;https://inc42.com/buzz/razorpay-hit-by-cybersecurity-incidents-involving-%e2%82%b976-9-cr-ahead-of-ipo/&#34;&gt;Inc42&lt;/a&gt;, &lt;a href=&#34;https://fintechnews.my/62809/payments-remittance-malaysia/razorpay-curlec-breach/&#34;&gt;Fintech News Malaysia&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-04.html?a=5&amp;amp;utm_source=rss#a5&#34;&gt;Daily Technews n° 050, vendredi 4 décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <author><name>Cyril Caritey</name></author>
+    <title>L&#39;outil open source du jour : Tiny Hat, une distribution Linux d&#39;environ 600 Mo pour jouer et programmer sur des PC anciens, jusqu&#39;au 486</title>
+    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-04.html#outil</id>
+    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-04.html?outil&amp;utm_source=rss#outil"/>
+    <published>2026-12-04T06:59:55+01:00</published>
+    <updated>2026-12-04T06:59:55+01:00</updated>
+    <category term="L&#39;outil open source du jour"/>
+    <content type="html">
+&lt;p&gt;Tiny Hat est une distribution Linux fondée sur Arch Linux, conçue pour démarrer depuis une clé USB sur des ordinateurs peu puissants. Ses versions 32 bits sont compilées depuis les sources&amp;nbsp;: l&#39;une fonctionne sur des processeurs sans SSE, du 486 au Pentium II, l&#39;autre demande le SSE2&amp;nbsp;; des images 64 bits existent aussi. Le projet se fixe pour objectifs moins de 100 Mo de mémoire occupée après le démarrage et environ 600 Mo d&#39;espace disque.&lt;/p&gt;
+&lt;p&gt;La distribution réunit des émulateurs et des moteurs de jeu (ScummVM, DOSBox-X, ZSNES), Wine pour d&#39;anciens jeux Windows sur les versions 32 bits, des outils pour programmer en C avec SDL3 et Raylib, en assembleur avec nasm ou pour la Super Nintendo avec cc65, un navigateur minimal et un client SSH. Chaque image est reproductible à l&#39;identique et accompagnée de sommes de contrôle signées. The Register lui a consacré un article le 3 décembre, à partir de la version 1.0.8, étiquetée le 26 novembre.&lt;/p&gt;
+&lt;p&gt;Dépôt&amp;nbsp;: &lt;a href=&#34;https://github.com/xyproto/tinyhat&#34;&gt;github.com/xyproto/tinyhat&lt;/a&gt;, consulté le 4 décembre.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Licence&lt;/strong&gt;&amp;nbsp;: BSD-3-Clause, vérifiée dans le fichier LICENSE du dépôt, licence reconnue OSI&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Activité&lt;/strong&gt;&amp;nbsp;: 96 étoiles, 1 fork, 804 commits, aucune issue ni pull request ouverte au 4 décembre&amp;nbsp;; dernière version étiquetée v1.0.8, le 26 novembre 2026&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Qui&lt;/strong&gt;&amp;nbsp;: Alexander F. Rødseth, contributeur d&#39;Arch Linux&amp;nbsp;; premier commit du dépôt le 6 octobre 2026&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;À savoir&lt;/strong&gt;&amp;nbsp;: Projet de deux mois, porté par une personne. L&#39;interface repose sur le compositeur Wayland dwl, sans barres de titre ni boutons&amp;nbsp;: les fenêtres se manipulent au clavier. Les images pour Raspberry Pi 4 et ARM 64 bits sont annoncées pour la version 1.0.9. Wine est une installation facultative et ne fonctionne qu&#39;avec les jeux compatibles.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-04.html?outil&amp;amp;utm_source=rss#outil&#34;&gt;Daily Technews n° 050, vendredi 4 décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <author><name>Cyril Caritey</name></author>
     <title>Perplexity décrit l&#39;attaque d&#39;un agent d&#39;IA autonome qui a cherché pendant deux semaines des accès aux modèles d&#39;Amazon Bedrock</title>
@@ -781,94 +869,5 @@
 &lt;li&gt;&lt;strong&gt;À savoir&lt;/strong&gt;&amp;nbsp;: Les nouveaux réglages de session ne s&#39;appliquent que si aucune configuration ne les fixe déjà&amp;nbsp;: une ligne explicite dans php.ini, l&#39;application ou le cadriciel garde l&#39;ancien comportement. Le passage à la 8.6 peut casser du code qui comptait sur l&#39;acceptation silencieuse des octets nuls.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-11-23.html?outil&amp;amp;utm_source=rss#outil&#34;&gt;Daily Technews n° 041, lundi 23 novembre 2026&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <author><name>Cyril Caritey</name></author>
-    <title>La Commission européenne confirme une cyberattaque menée avec Artex, un outil d&#39;intrusion piloté par IA, qui a coupé plusieurs de ses applications internes</title>
-    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-11-20.html#a1</id>
-    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-11-20.html?a=1&amp;utm_source=rss#a1"/>
-    <published>2026-11-20T07:00:00+01:00</published>
-    <updated>2026-11-20T07:00:00+01:00</updated>
-    <category term="UE"/>
-    <content type="html">
-&lt;p&gt;&lt;strong&gt;La Commission européenne a confirmé le jeudi 19 novembre, par la voix de son porte-parole au point presse de midi, avoir été visée par une «&amp;nbsp;campagne cyber générée par IA&amp;nbsp;». L&#39;attaque a été détectée le 22 octobre, selon heise. D&#39;après Politico, cité par heise et The Register, les attaquants ont utilisé Artex, un logiciel libre de test d&#39;intrusion piloté par des modèles de langage, contre lequel le CERT-EU, le service de cybersécurité des institutions de l&#39;UE, avait mis en garde le 5 novembre.&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Plusieurs applications internes ont été retirées du réseau par précaution. Sysper, qui gère les salaires, les congés et le temps de travail du personnel, a été rétablie en début de semaine, puis est de nouveau tombée en panne le mercredi 18 novembre. MyPMO, qui sert au remboursement des frais médicaux, a été rétablie en début de semaine. Les services de traduction internes étaient en panne mardi, selon heise. The Register compte plus de dix jours de perturbations. Les salaires ont été versés normalement, mais de nombreux agents n&#39;ont pas pu saisir leurs horaires ni demander de congés, selon Politico cité par heise.&lt;/p&gt;
-&lt;p&gt;«&amp;nbsp;Des systèmes individuels ont été visés&amp;nbsp;», a déclaré Thomas Regnier, porte-parole de la Commission, cité par The Register&amp;nbsp;; les personnes concernées ont été informées. Selon heise, le porte-parole a indiqué qu&#39;à ce stade aucune donnée personnelle n&#39;avait fuité&amp;nbsp;; The Register écrit que la Commission n&#39;a pas répondu à ses questions sur ce point. Le Corporate Management Board, l&#39;instance de gestion de crise de la Commission, a tenu une réunion extraordinaire début novembre et ordonné des contrôles de sécurité renforcés. Henna Virkkunen, commissaire au numérique, a informé ses collègues mercredi.&lt;/p&gt;
-&lt;p&gt;Artex part d&#39;un objectif formulé en langage naturel, le découpe en étapes et les fait exécuter par un ou plusieurs agents qui lancent de vrais outils de reconnaissance et de test, selon le billet du CERT-EU. Il n&#39;embarque pas de modèle d&#39;IA&amp;nbsp;: il se branche sur des fournisseurs de modèles de langage externes. Le respect du périmètre et l&#39;évitement des actions destructives reposent sur des règles configurables et sur le modèle lui-même, sans contrôle technique strict, écrit le CERT-EU. Le dépôt d&#39;origine a été retiré en octobre après des signalements d&#39;usage abusif, mais des copies circulent encore.&lt;/p&gt;
-&lt;p&gt;Le FBI, cité par heise et The Register, a recensé début novembre plus de 1&amp;nbsp;600 consoles Artex accessibles sur Internet. Dans certaines attaques, il a fallu moins de trois heures pour passer de l&#39;identification d&#39;une cible à un accès privilégié à ses systèmes. Selon heise, le FBI indique que DeepSeek est le modèle le plus utilisé avec Artex, parce qu&#39;il est bon marché et a peu de garde-fous.&lt;/p&gt;
-&lt;p&gt;Information du 19 novembre. Sources&amp;nbsp;: &lt;a href=&#34;https://www.heise.de/news/Cyberangriff-auf-EU-Kommission-Verdacht-auf-KI-Tool-Artex-tagelange-Ausfaelle-11531596.html&#34;&gt;heise&lt;/a&gt;, &lt;a href=&#34;https://www.theregister.com/cyber-crime/2026/11/19/european-commission-scrambles-to-contain-ai-assisted-cyberattack/5311103&#34;&gt;The Register&lt;/a&gt;, &lt;a href=&#34;https://cert.europa.eu/blog/from-penetration-testing-to-cyber-threat-beware-of-artex&#34;&gt;CERT-EU&lt;/a&gt;, &lt;a href=&#34;https://audiovisual.ec.europa.eu/en/media/video/I-298222&#34;&gt;point presse de la Commission&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-11-20.html?a=1&amp;amp;utm_source=rss#a1&#34;&gt;Daily Technews n° 040, vendredi 20 novembre 2026&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <author><name>Cyril Caritey</name></author>
-    <title>Broadcom corrige une faille de VMware vCenter que Google dit exploitée depuis septembre par un groupe d&#39;espionnage probablement chinois</title>
-    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-11-20.html#a2</id>
-    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-11-20.html?a=2&amp;utm_source=rss#a2"/>
-    <published>2026-11-20T06:59:59+01:00</published>
-    <updated>2026-11-20T06:59:59+01:00</updated>
-    <category term="Sécurité"/>
-    <content type="html">
-&lt;p&gt;Broadcom a publié le jeudi 19 novembre l&#39;avis VMSA-2026-0009, qui corrige CVE-2026-123890, une faille de VMware Directory Service, le service d&#39;annuaire de vCenter, la console qui administre les serveurs virtualisés VMware. Notée 9,8 sur 10, elle permet à un attaquant qui a accès au réseau de vCenter de contourner l&#39;authentification. Les versions corrigées sont 9.1.1.0200, 9.0.2.0200 et 8.0 U3m&amp;nbsp;; Broadcom n&#39;indique aucune mesure de contournement, et vCenter 7.0, hors support général depuis octobre 2025, n&#39;a pas de correctif public. L&#39;avis de Broadcom ne mentionne aucune exploitation. Mandiant, filiale de Google qui a signalé la faille, l&#39;attribue à Armory Castle, anciennement suivi sous le nom UNC5221, un groupe qu&#39;elle juge probablement chinois&amp;nbsp;: il l&#39;aurait exploitée pendant plus de deux mois avant le correctif, à partir de début septembre, selon SecurityWeek. Son outil, BONESAW, vole la base de l&#39;annuaire, extrait le matériel de signature des jetons SAML et crée un compte administrateur&amp;nbsp;; l&#39;accès initial passait par une autre faille, dans BeyondTrust Remote Support. Le même avis corrige quatre autres failles, dans SDDC Manager et VMware Tools pour Windows.&lt;/p&gt;
-&lt;p&gt;Information du 19 novembre. Sources&amp;nbsp;: &lt;a href=&#34;https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39495&#34;&gt;Broadcom&lt;/a&gt;, &lt;a href=&#34;https://www.securityweek.com/newly-patched-vmware-vcenter-flaw-exploited-as-zero-day-by-chinese-apt/&#34;&gt;SecurityWeek&lt;/a&gt;, &lt;a href=&#34;https://www.theregister.com/security/2026/11/20/flaws-in-vmware-and-kvm-need-attention-if-you-have-time-while-fixing-java-php-and-everything-else/5311193&#34;&gt;The Register&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-11-20.html?a=2&amp;amp;utm_source=rss#a2&#34;&gt;Daily Technews n° 040, vendredi 20 novembre 2026&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <author><name>Cyril Caritey</name></author>
-    <title>Google publie Gemini 4 Neon, un modèle destiné aux tâches d&#39;agents de longue durée, facturé 3 dollars le million de jetons en entrée</title>
-    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-11-20.html#a3</id>
-    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-11-20.html?a=3&amp;utm_source=rss#a3"/>
-    <published>2026-11-20T06:59:58+01:00</published>
-    <updated>2026-11-20T06:59:58+01:00</updated>
-    <category term="États-Unis"/>
-    <content type="html">
-&lt;p&gt;Google a présenté le mercredi 18 novembre Gemini 4 Neon, nouveau modèle de la famille Gemini 4 après Argon, Carbon et Hydrogen, dans un billet de Koray Kavukcuoglu, vice-président de Google DeepMind. Google le place entre Carbon, prévu pour les projets longs et difficiles, et Hydrogen, prévu pour l&#39;exécution rapide. Il accepte jusqu&#39;à un million de jetons de contexte et propose quatre niveaux de raisonnement. Dans l&#39;API, il coûte 3 dollars par million de jetons en entrée, 0,15 dollar en entrée mise en cache et 15 dollars en sortie&amp;nbsp;; Argon et Carbon passeront à 4 et 20 dollars le 1er décembre, à la fin de leur tarif de lancement, selon ITdaily. Dans Antigravity, l&#39;environnement de développement par agents de Google, Neon peut servir d&#39;orchestrateur qui répartit le travail entre plusieurs sous-agents Hydrogen lancés en parallèle. Il est disponible dans l&#39;API Gemini payante, dans Gemini pour les entreprises, dans Antigravity et dans l&#39;application Gemini pour les abonnés Google AI Pro et Ultra. Google cite un score de 61 à l&#39;indice d&#39;Artificial Analysis et de 65,2&amp;nbsp;% sur Terminal-Bench 4.1&amp;nbsp;; ces résultats sont fournis par l&#39;entreprise et ne sont pas vérifiés par un tiers.&lt;/p&gt;
-&lt;p&gt;Information du 18 novembre. Sources&amp;nbsp;: &lt;a href=&#34;https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/&#34;&gt;Google&lt;/a&gt;, &lt;a href=&#34;https://www.theregister.com/ai-and-ml/2026/11/19/google-continues-model-chemistry-experiment-with-neon/5310934&#34;&gt;The Register&lt;/a&gt;, &lt;a href=&#34;https://itdaily.com/news/software/google-gemini-4-neon/&#34;&gt;ITdaily&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-11-20.html?a=3&amp;amp;utm_source=rss#a3&#34;&gt;Daily Technews n° 040, vendredi 20 novembre 2026&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <author><name>Cyril Caritey</name></author>
-    <title>Un tribunal britannique juge que le gouvernement ne peut plus refuser de confirmer l&#39;injonction adressée à Apple sur les données chiffrées d&#39;iCloud</title>
-    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-11-20.html#a4</id>
-    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-11-20.html?a=4&amp;utm_source=rss#a4"/>
-    <published>2026-11-20T06:59:57+01:00</published>
-    <updated>2026-11-20T06:59:57+01:00</updated>
-    <category term="Royaume-Uni"/>
-    <content type="html">
-&lt;p&gt;L&#39;Investigatory Powers Tribunal, la juridiction britannique chargée des affaires de surveillance, a rendu le jeudi 19 novembre un jugement dans les recours d&#39;Apple, de Privacy International, de Liberty et de deux particuliers contre le ministère de l&#39;Intérieur. Il rejette l&#39;argument du ministère selon lequel confirmer l&#39;existence d&#39;une technical capability notice adressée à Apple, une injonction technique prévue par l&#39;Investigatory Powers Act de 2016, nuirait à la sécurité nationale. Le gouvernement ne peut donc plus s&#39;en tenir à sa position de ne «&amp;nbsp;ni confirmer ni démentir&amp;nbsp;». Le tribunal relève que des responsables ont autorisé des informations au Times et au Financial Times, et écrit que «&amp;nbsp;toute personne un tant soit peu intéressée par le sujet le sait déjà&amp;nbsp;», selon PPC Land. Selon heise, l&#39;injonction vise à affaiblir la sécurité d&#39;iCloud pour permettre aux autorités britanniques de consulter des données non chiffrées&amp;nbsp;; Apple dit ne pas s&#39;y être conformée. Le contenu de l&#39;injonction reste secret. Le tribunal doit examiner sa légalité au premier semestre 2027&amp;nbsp;; l&#39;audience prévue en décembre est jugée impraticable.&lt;/p&gt;
-&lt;p&gt;Information du 19 novembre. Sources&amp;nbsp;: &lt;a href=&#34;https://investigatorypowerstribunal.org.uk/judgement/1-mr-vincent-kearney-2-british-broadcasting-corporation-v-1-chief-constable-of-the-police-service-of-northern-ireland-2-chief-constable-of-durham-constabulary-3-security-service-4-governme/&#34;&gt;Investigatory Powers Tribunal&lt;/a&gt;, &lt;a href=&#34;https://www.heise.de/news/Spionagegericht-Grossbritannien-muss-Auftrag-fuer-Apple-Hintertuer-gestehen-11531845.html&#34;&gt;heise&lt;/a&gt;, &lt;a href=&#34;https://ppc.land/home-office-loses-bid-to-hide-that-it-served-apple-a-secret-notice/&#34;&gt;PPC Land&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-11-20.html?a=4&amp;amp;utm_source=rss#a4&#34;&gt;Daily Technews n° 040, vendredi 20 novembre 2026&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <author><name>Cyril Caritey</name></author>
-    <title>Une commission du Congrès américain publie les licences d&#39;export de puces d&#39;IA de Nvidia et AMD vers la Chine : 879 000 puces autorisées sur 3,4 millions demandées</title>
-    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-11-20.html#a5</id>
-    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-11-20.html?a=5&amp;utm_source=rss#a5"/>
-    <published>2026-11-20T06:59:56+01:00</published>
-    <updated>2026-11-20T06:59:56+01:00</updated>
-    <category term="États-Unis, Chine"/>
-    <content type="html">
-&lt;p&gt;Brian Mast, président de la commission des affaires étrangères de la Chambre des représentants, a rendu publics le jeudi 19 novembre des éléments des demandes de licences d&#39;exportation de puces d&#39;IA de Nvidia et d&#39;AMD vers la Chine, en vertu des pouvoirs que lui donne l&#39;Export Control Reform Act. Selon le communiqué de la commission, les deux entreprises ont demandé à vendre 3,4 millions de puces, et le Bureau of Industry and Security (BIS), le service du département du Commerce chargé des exportations, en a autorisé plus de 879&amp;nbsp;000. Il s&#39;agit des puces H200 de Nvidia et de puces comparables d&#39;AMD, pour des demandes déposées jusqu&#39;en mai 2026, selon DigitalToday. Des ventes ont été autorisées à Alibaba et Tencent, inscrites par le département de la Guerre sur sa liste des entreprises militaires chinoises. Le BIS a refusé deux grosses demandes de Nvidia, 610&amp;nbsp;000 puces pour Alibaba et 508&amp;nbsp;000 pour ByteDance, selon The Register. Brian Mast désigne Magin Infrastructure et New Matrix, présentes dans des demandes de Nvidia, comme des sociétés écrans soupçonnées de contrebande. Une licence ne vaut pas livraison&amp;nbsp;: selon The Register, de nombreuses commandes autorisées n&#39;ont jamais été livrées.&lt;/p&gt;
-&lt;p&gt;Information du 19 novembre. Sources&amp;nbsp;: &lt;a href=&#34;https://foreignaffairs.house.gov/news/press-releases/chairman-brian-mast-exercises-legislative-authority-to-publicly-release-ai-chip-license-information-for-china&#34;&gt;commission des affaires étrangères de la Chambre des représentants&lt;/a&gt;, &lt;a href=&#34;https://www.theregister.com/legal/2026/11/20/us-let-nvidia-and-amd-sell-bucketloads-of-chips-to-military-linked-chinese-companies/5311200&#34;&gt;The Register&lt;/a&gt;, &lt;a href=&#34;https://www.digitaltoday.co.kr/en/view/128597/us-approved-879000-advanced-chips-exports-to-chinese-firms-in-six-months-including-nvidia-amd&#34;&gt;DigitalToday&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-11-20.html?a=5&amp;amp;utm_source=rss#a5&#34;&gt;Daily Technews n° 040, vendredi 20 novembre 2026&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <author><name>Cyril Caritey</name></author>
-    <title>L&#39;outil open source du jour : PowerShell 7, le shell libre de Microsoft, remplacera Windows PowerShell 5.1 dans la prochaine version de Windows</title>
-    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-11-20.html#outil</id>
-    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-11-20.html?outil&amp;utm_source=rss#outil"/>
-    <published>2026-11-20T06:59:55+01:00</published>
-    <updated>2026-11-20T06:59:55+01:00</updated>
-    <category term="L&#39;outil open source du jour"/>
-    <content type="html">
-&lt;p&gt;PowerShell est un interpréteur de commandes et un langage de script pour automatiser l&#39;administration des systèmes. Ses commandes manipulent des objets .NET plutôt que du texte brut, ce qui permet d&#39;enchaîner des traitements sans analyser la sortie de chaque commande. Depuis la version 6, il est développé en open source sur GitHub et fonctionne sous Windows, Linux et macOS. Windows embarquait jusqu&#39;ici Windows PowerShell 5.1, une version plus ancienne, fermée et propre à Windows.&lt;/p&gt;
-&lt;p&gt;Microsoft a annoncé le 17 novembre que PowerShell 7 sera inclus dans Windows à partir de la prochaine version, sous forme de paquet MSIX, selon le billet de Jason Helmick, de l&#39;équipe PowerShell. Windows Server 2025 et Windows 11 26H2 sont les dernières versions où PowerShell 5.1 est activé par défaut&amp;nbsp;; il restera ensuite installable à la demande avant d&#39;être retiré, selon The Register. Les deux versions peuvent fonctionner côte à côte. La version 7.7.0 est sortie le 10 novembre.&lt;/p&gt;
-&lt;p&gt;Dépôt&amp;nbsp;: &lt;a href=&#34;https://github.com/PowerShell/PowerShell&#34;&gt;github.com/PowerShell/PowerShell&lt;/a&gt;, consulté le 20 novembre.&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Licence&lt;/strong&gt;&amp;nbsp;: MIT, vérifiée dans le fichier LICENSE.txt du dépôt (licence reconnue OSI)&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Activité&lt;/strong&gt;&amp;nbsp;: 56&amp;nbsp;235 étoiles, 8&amp;nbsp;545 forks, 11&amp;nbsp;645 commits, 1&amp;nbsp;299 issues et 370 pull requests ouvertes au 20 novembre, dernière release v7.7.0 le 10 novembre 2026&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Qui&lt;/strong&gt;&amp;nbsp;: Microsoft, qui emploie l&#39;équipe PowerShell et dirige le projet&amp;nbsp;; premier commit du dépôt le 12 février 2015&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;À savoir&lt;/strong&gt;&amp;nbsp;: Le paquet MSIX livré avec Windows ne gère pas encore l&#39;exécution sous le compte SYSTEM (tâches planifiées, services, scripts de gestion), les commandes DISM ni les réglages communs à tous les utilisateurs de la machine, selon Microsoft. L&#39;éditeur PowerShell ISE reste lié à la version 5.1. Aucune date n&#39;est donnée pour la version de Windows concernée ni pour le retrait de PowerShell 5.1. Le projet dépend des choix de Microsoft.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-11-20.html?outil&amp;amp;utm_source=rss#outil&#34;&gt;Daily Technews n° 040, vendredi 20 novembre 2026&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daily Technews, édition du 7 décembre 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@500;700&family=Abril+Fatface&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --paper: #E9E9E6;
+    --ink: #141414;
+    --muted: #5C5C59;
+    --hair: #B9B9B4;
+    --accent-rule: #141414;
+    --accent: #B3243F;
+    --band-bg: #141414;
+    --band-ink: #E9E9E6;
+    --mast: "Archivo Black", "Arial Black", Impact, sans-serif;
+    --grot: "Space Grotesk", "Helvetica Neue", Arial, sans-serif;
+    --didone: "Abril Fatface", "Bodoni 72", Didot, Georgia, serif;
+    --text: "Source Serif 4", Georgia, "Times New Roman", serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --paper: #161616; --ink: #ECECE8; --muted: #A3A39E; --hair: #3A3A37;
+      --accent-rule: #ECECE8; --accent: #F08CA0; --band-bg: #ECECE8; --band-ink: #161616;
+    }
+  }
+  :root[data-theme="dark"] {
+    --paper: #161616; --ink: #ECECE8; --muted: #A3A39E; --hair: #3A3A37;
+    --accent-rule: #ECECE8; --accent: #F08CA0; --band-bg: #ECECE8; --band-ink: #161616;
+  }
+
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--text); font-size: 1.1875rem; line-height: 1.62; }
+  .page { max-width: 1180px; margin: 0 auto; padding: 1rem 1.125rem 0; }
+
+  a { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+  a:hover { color: var(--accent); }
+  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+  /* Manchette */
+  .topline { display: flex; justify-content: flex-end; align-items: baseline; gap: 1rem; }
+  .issue { font-family: var(--didone); font-size: 1.75rem; line-height: 1; }
+  .price { font-family: var(--grot); font-weight: 700; font-size: 1.125rem; line-height: 1; margin: 0; }
+  .title {
+    font-family: var(--mast); font-weight: 400; text-transform: uppercase;
+    font-size: clamp(2.4rem, 13vw, 5.4rem); line-height: .88; letter-spacing: -.02em;
+    margin: .35rem 0 .6rem;
+  }
+  .title span { display: block; }
+  .dateline {
+    border-top: 2px solid var(--ink); padding: .55rem 0 0;
+    font-family: var(--text); font-size: .8125rem; letter-spacing: .14em; text-transform: uppercase;
+  }
+
+  /* Sommaire */
+  .contents {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 1rem 1.25rem;
+    margin: 1.1rem 0 0; padding: .9rem 0 1rem;
+    border-top: 1px solid var(--accent-rule); border-bottom: 1px solid var(--accent-rule);
+  }
+  .contents a { text-decoration: none; display: block; }
+  .contents .num { font-family: var(--grot); font-weight: 700; font-size: 1.0625rem; display: block; line-height: 1.1; }
+  .contents .what { font-family: var(--text); font-size: .875rem; line-height: 1.3; color: var(--muted); display: block; margin-top: .2rem; }
+  .contents a:hover .what { color: var(--accent); }
+
+  /* Rubriques et titres */
+  .zone, .tool-head {
+    font-family: var(--grot); font-weight: 500; font-size: .75rem; letter-spacing: .22em; text-transform: uppercase;
+    color: var(--muted); margin: 0 0 .6rem;
+  }
+  h2, h3 { font-family: var(--grot); font-weight: 700; letter-spacing: -.02em; margin: 0; }
+
+  main { display: block; }
+  .lead { padding: 1.6rem 0 1.8rem; border-bottom: 1px solid var(--ink); }
+  .lead h2 { font-size: clamp(2rem, 6.4vw, 3.1rem); line-height: 1.02; }
+  .lead .deck { font-size: 1.3125rem; line-height: 1.42; margin: .9rem 0 1.2rem; }
+  .lead .body p { margin: 0 0 1rem; }
+  .lead .body p:last-child { margin-bottom: 0; }
+
+  .meta { font-size: .9375rem; font-style: italic; color: var(--muted); margin: 1rem 0 0; line-height: 1.5; }
+
+  .briefs { display: block; }
+  .brief { padding: 1.5rem 0; border-bottom: 1px solid var(--hair); }
+  .brief h3 { font-size: 1.5rem; line-height: 1.08; margin-bottom: .65rem; }
+  .brief p:not(.zone):not(.meta) { margin: 0; font-size: 1.125rem; line-height: 1.6; }
+  .brief p.meta, .tool p.meta { font-size: .9375rem; line-height: 1.5; margin-top: 1rem; }
+
+  /* Outil */
+  .tool { padding: 1.6rem 0 2rem; }
+  .tool h2 { font-size: clamp(1.75rem, 5vw, 2.5rem); line-height: 1.04; margin-bottom: .8rem; }
+  .tool-grid { display: grid; grid-template-columns: 1fr; gap: 1.25rem; }
+  .tool p { margin: 0 0 .9rem; }
+  dl.facts { margin: 0; border-top: 1px solid var(--hair); }
+  dl.facts div { display: grid; grid-template-columns: 6.5rem 1fr; gap: .75rem; padding: .6rem 0; border-bottom: 1px solid var(--hair); }
+  dl.facts dt { font-family: var(--grot); font-weight: 700; font-size: 1rem; }
+  dl.facts dd { margin: 0; font-size: 1.0625rem; line-height: 1.45; }
+
+  /* Bandeau de pied */
+  .band { background: var(--band-bg); color: var(--band-ink); margin: 0 -1.125rem; padding: .7rem 1.125rem; font-family: var(--grot); font-size: .75rem; letter-spacing: .04em; }
+
+  @media (min-width: 900px) {
+    .page { padding: 1.5rem 2rem 0; }
+    .title span { display: inline; }
+    .title { font-size: clamp(4rem, 8.4vw, 6.2rem); }
+    .contents { grid-template-columns: repeat(6, 1fr); }
+    main { display: grid; grid-template-columns: repeat(12, 1fr); column-gap: 0; }
+    .briefs { display: contents; }
+    .lead { grid-column: 1 / 9; padding-right: 2rem; border-bottom: 0; }
+    .lead .body { column-count: 2; column-gap: 2rem; }
+    .lead .body p { break-inside: avoid; }
+    .brief { border-bottom: 0; }
+    .brief:nth-child(1) { grid-column: 9 / 13; border-left: 1px solid var(--hair); padding: 1.6rem 0 1.8rem 2rem; }
+    .brief:nth-child(n+2) { border-top: 1px solid var(--ink); padding: 1.6rem 1.75rem 1.8rem; border-left: 1px solid var(--hair); }
+    .brief:nth-child(2) { grid-column: 1 / 5; padding-left: 0; border-left: 0; }
+    .brief:nth-child(3) { grid-column: 5 / 9; }
+    .brief:nth-child(4) { grid-column: 9 / 13; padding-right: 0; }
+    .tool { grid-column: 1 / 13; border-top: 1px solid var(--ink); }
+    .tool-grid { grid-template-columns: 1.15fr 1fr; gap: 2.5rem; }
+    .band { margin: 0 -2rem; padding: .7rem 2rem; }
+  }
+</style>
+<style>code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.88em;background:rgba(0,0,0,.06);padding:0 .25em;border-radius:3px}</style>
+<style id="suite">
+  .title { margin-top: 0; }
+  .dateline { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: .25rem 1rem; }
+  .dateline .price { font: inherit; }
+  .dateline .price::before { content: "•"; margin: 0 .7em; }
+  /* Séparations entre articles en gris */
+  .lead { border-bottom-color: var(--hair); }
+  @media (min-width: 900px) {
+    .brief:nth-child(n+2), .tool { border-top-color: var(--hair); }
+  }
+  .dateline .issue { letter-spacing: 0; }
+  .suite { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 1.5rem; border-top: 1px solid var(--accent-rule); margin-top: .5rem; padding: .9rem 0 1.1rem; font-family: var(--grot); font-weight: 500; font-size: .9375rem; }
+  .suite a { text-decoration: none; }
+  .suite .num { font-family: var(--didone); font-weight: 400; }
+</style>
+<link rel="icon" type="image/png" href="icone.png">
+<link rel="apple-touch-icon" href="icone.png">
+<script defer src="https://basktide-umami.vercel.app/script.js" data-website-id="91da3e1b-784a-4d76-a1b7-6745da3ff092" data-domains="ccak1.github.io"></script>
+</head>
+<body>
+<div class="page">
+
+  <header>
+  <h1 class="title"><span>Daily </span><span>Technews</span></h1>
+  <div class="dateline"><span>Lundi 7 décembre 2026<span class="price">3,39&nbsp;€</span></span><span class="issue" aria-label="Numéro 51">051</span></div>
+</header>
+<nav class="contents" aria-label="Sommaire">
+  <a href="#a1"><span class="num">1</span><span class="what">LGES, filiale batteries de LG, arrête toutes ses usines après une cyberattaque</span></a>
+  <a href="#a2"><span class="num">2</span><span class="what">Alibaba publie Qwen4-35B-A3B, premier modèle à poids ouverts de la série Qwen4</span></a>
+  <a href="#a3"><span class="num">3</span><span class="what">Le CHU de Bordeaux confirme la fuite des données de près de quatre millions de personnes</span></a>
+  <a href="#a4"><span class="num">4</span><span class="what">Des entreprises de l'IA adoptent dix principes non contraignants à l'invitation de Charles III</span></a>
+  <a href="#a5"><span class="num">5</span><span class="what">YouTube retire les morceaux entièrement générés par IA des revenus d'abonnement</span></a>
+  <a href="#outil"><span class="num">+</span><span class="what">L'outil open source&nbsp;: BlueSpice</span></a>
+</nav>
+<main>
+  <article class="lead" id="a1">
+    <p class="zone">Corée du Sud</p>
+    <h2>LGES, filiale du groupe LG, arrête la production de toutes ses usines de batteries dans le monde après une cyberattaque</h2>
+    <p class="deck">LGES, le fabricant de batteries du groupe sud-coréen LG, a annoncé le 7 décembre, dans une déclaration aux autorités boursières, avoir suspendu la production de l'ensemble de ses usines, en Corée du Sud et à l'étranger, après une cyberattaque. L'entreprise dit avoir détecté une intrusion extérieure dans ses réseaux tôt le dimanche 6 décembre et avoir coupé ses systèmes informatiques pour empêcher sa propagation. Elle ne donne pas de date de reprise.</p>
+    <div class="body">
+      <p>Selon Korea Herald, qui cite la déclaration réglementaire, l'arrêt touche toutes les usines du groupe, dont les sites d'Ochang 1 et 2 en Corée du Sud. Selon Yonhap, LGES produit en Corée du Sud, en Pologne, au Canada, en Chine et aux États-Unis. La déclaration chiffre l'activité concernée à 7&nbsp;660 milliards de wons (5,8 milliards de dollars), soit 32,4&nbsp;% du chiffre d'affaires consolidé de 2025&nbsp;; ce montant ne couvre que la société sud-coréenne, usines d'Ochang comprises, et pas les filiales de production à l'étranger.</p>
+      <p>L'entreprise indique avoir appliqué sur l'ensemble de ses systèmes une parade contre l'intrusion et procéder à des contrôles de sécurité usine par usine. Elle prévoit de redémarrer la production par étapes, en commençant par les sites jugés sûrs, et de publier une nouvelle déclaration une fois la date fixée. Selon BusinessKorea, elle examine aussi si des données internes ont été dérobées et informe ses clients constructeurs automobiles.</p>
+      <p>LGES dit avoir signalé l'incident aux autorités&nbsp;; selon BusinessKorea, notamment au bureau des enquêtes cyber de l'Agence nationale de police. Selon Yonhap, l'entreprise aurait prévenu l'agence coréenne de sécurité de l'internet (KISA) en soupçonnant un rançongiciel, ce qu'elle n'a pas confirmé.</p>
+      <p>LG CNS, la filiale du groupe LG qui exploite son informatique en nuage, a de son côté indiqué avoir détecté le 6 décembre des signes d'intrusion dans les environnements de postes de travail virtuels de plusieurs sociétés du groupe. Selon Yonhap, elle a bloqué l'accès aux systèmes touchés et suspendu par précaution l'accès de ses salariés à ces serveurs. Le lien entre les deux incidents n'a pas été établi publiquement.</p>
+    </div>
+    <p class="meta">Sources&nbsp;: <a href="https://en.yna.co.kr/view/AEN20261207004052320">Yonhap</a>, <a href="https://www.koreaherald.com/article/10961127">Korea Herald</a>, <a href="https://www.businesskorea.co.kr/news/articleView.html?idxno=283048">BusinessKorea</a></p>
+  </article>
+
+  <section class="briefs" aria-label="Les autres infos du jour">
+    <article class="brief" id="a2">
+      <p class="zone">Chine</p>
+      <h3>Alibaba publie Qwen4-35B-A3B, premier modèle à poids ouverts de sa série Qwen4, sous licence Apache 2.0</h3>
+      <p>L'équipe Qwen d'Alibaba a publié le 4 décembre sur Hugging Face les poids de Qwen4-35B-A3B, sous licence Apache 2.0. Jusqu'ici, la série Qwen4 n'était accessible que par l'API d'Alibaba, avec Qwen4-Max, lancé mi-novembre. Selon la fiche du modèle, il compte 35 milliards de paramètres, dont 3 milliards actifs pour chaque token, répartis entre 256 experts, auxquels s'ajoutent 20 milliards de paramètres de plongements de n-grammes. Il accepte du texte et des images, avec une fenêtre de contexte de 1&nbsp;048&nbsp;576 tokens. Son architecture alterne trois couches d'attention linéaire Gated DeltaNet et une couche d'attention clairsemée, ce qui réduit selon Alibaba la mémoire nécessaire sur les longs contextes. Les scores publiés sur la fiche sont fournis par Alibaba ou repris d'Artificial Analysis, sans évaluation indépendante à ce stade.</p>
+      <p class="meta">Sources&nbsp;: <a href="https://huggingface.co/Qwen/Qwen4-35B-A3B">Qwen (fiche du modèle, Hugging Face)</a>, <a href="https://next.ink/272175/qwen4-35b-a3b-35-milliards-de-parametres-et-une-architecture-hybride-a-poids-ouverts/">Next</a>, <a href="https://technode.com/2026/12/04/alibaba-opens-qwen4-35b-a3b-with-multimodal-input-and-million-token-context/">TechNode</a>, <a href="https://www.heise.de/news/Qwen4-oeffnet-sich-Alibaba-veroeffentlicht-Modell-mit-offenen-Gewichten-11549647.html">Heise</a></p>
+    </article>
+    <article class="brief" id="a3">
+      <p class="zone">France</p>
+      <h3>Le CHU de Bordeaux confirme la publication des données de santé de près de quatre millions de personnes</h3>
+      <p>Le CHU de Bordeaux a indiqué le 4 décembre que les données d'identité et de santé de «&nbsp;près de quatre millions de personnes&nbsp;», tirées de son dossier patient informatisé, ont été publiées sur le dark web après la cyberattaque détectée le 23 novembre. Le 29 novembre, l'établissement estimait le volume dérobé à environ 30 Go, dont 2 Go issus du dossier patient&nbsp;; c'est son prestataire de réponse aux incidents qui a revu cette estimation, et son rapport définitif n'est pas terminé. Un serveur de documents administratifs, contractuels et juridiques est aussi touché. Selon Next, le groupe Scarlettgroup a revendiqué l'attaque et affirme détenir 747 Go de données, un chiffre que le CHU n'a pas confirmé. Le CHU a porté plainte, informé l'ANSSI et la CNIL, et suspendu par précaution certaines connexions avec des partenaires extérieurs. Il demande à ses patients de se méfier des messages et appels qui font référence à une hospitalisation.</p>
+      <p class="meta">Sources&nbsp;: <a href="https://www.chu-bordeaux.fr/Espace-m%C3%A9dia/Communiqu%C3%A9-de-presse/20261204-COMMUNIQUE-PRESSE-CHU-DE-BORDEAUX-CYBERATTAQUE-EXFILTRATION.pdf/">CHU de Bordeaux (communiqué du 4 décembre)</a>, <a href="https://next.ink/brief-article/fuites-de-donnees-au-tour-du-chu-de-bordeaux/">Next</a>, <a href="https://www.presse-citron.net/les-donnees-de-4-millions-de-patients-dans-la-nature-ce-grand-chu-victime-dune-cyberattaque/">Presse-citron</a></p>
+    </article>
+    <article class="brief" id="a4">
+      <p class="zone">Royaume-Uni</p>
+      <h3>Google, Microsoft, Nvidia, OpenAI et Anthropic adoptent dix principes non contraignants sur l'IA à l'invitation de Charles III</h3>
+      <p>La Ditchley Foundation, organisation à but non lucratif consacrée aux relations entre le Royaume-Uni et les États-Unis, a publié le 4 décembre au palais de Buckingham les «&nbsp;Dumfries House Principles&nbsp;», dix principes pour le développement de l'IA rédigés avec des entreprises du secteur, des chercheurs et des responsables publics. Ils font suite à une réunion convoquée en septembre par le roi Charles III à Dumfries House, en Écosse. Selon Heise, Google, Microsoft, Nvidia, OpenAI et Anthropic les ont approuvés. Le texte n'a pas de valeur juridique. Il prévoit notamment qu'une personne visée par une décision importante prise avec l'IA, en santé, en justice ou en éducation, puisse faire appel à un humain, et estime que des centres de données construits sans consulter les populations locales risquent de devenir intenables. Selon la BBC, le roi a déclaré que le monde avait «&nbsp;peu de temps à perdre&nbsp;» pour protéger l'humanité des risques de l'IA. Selon Heise, le Premier ministre Andy Burnham veut se servir de la présidence britannique du G20 pour proposer des règles internationales contraignantes.</p>
+      <p class="meta">Sources&nbsp;: <a href="https://www.ditchley.com/news/ditchley-launches-the-dumfries-house-principles-on-ai">The Ditchley Foundation</a>, <a href="https://www.bbc.com/news/articles/cq4gnw481y3mo">BBC</a>, <a href="https://www.heise.de/news/10-KI-Prinzipien-Tech-Konzerne-geloben-bei-Koenig-Charles-menschliche-Kontrolle-11550792.html">Heise</a></p>
+    </article>
+    <article class="brief" id="a5">
+      <p class="zone">États-Unis</p>
+      <h3>YouTube retire les morceaux entièrement générés par IA de la répartition des revenus d'abonnement</h3>
+      <p>YouTube a annoncé le 4 décembre qu'il exclut progressivement les morceaux «&nbsp;entièrement&nbsp;» générés par IA des sommes reversées aux ayants droit à partir des abonnements musicaux&nbsp;; selon Korea Herald, le changement concerne YouTube Premium et YouTube Music. Les autres revenus, comme la publicité diffusée avec les vidéos, ne sont pas mentionnés dans l'annonce, relève Heise. YouTube commence aussi à déployer un outil de détection de voix&nbsp;: il recherche sur la plateforme les contenus générés par IA qui imitent la voix chantée des artistes inscrits, qui choisissent ensuite de demander le retrait ou non. La plateforme dit enfin que ses recommandations limitent la diffusion des morceaux d'IA de faible qualité et qu'elle signale désormais les chansons dans lesquelles l'IA a joué «&nbsp;un rôle important&nbsp;». L'annonce ne précise pas comment un morceau est classé comme entièrement généré par IA.</p>
+      <p class="meta">Sources&nbsp;: <a href="https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/">YouTube (blog officiel)</a>, <a href="https://www.heise.de/news/YouTube-geht-gegen-KI-Klonstimmen-und-Musik-Spam-vor-11550966.html">Heise</a>, <a href="https://www.koreaherald.com/article/10961340">Korea Herald</a></p>
+    </article>
+  </section>
+
+  <section class="tool" id="outil" aria-labelledby="tool-title">
+    <p class="tool-head">L'outil open source du jour</p>
+    <h2 id="tool-title">BlueSpice, le wiki fondé sur MediaWiki choisi par l'administration fédérale allemande pour remplacer Confluence</h2>
+    <div class="tool-grid">
+      <div>
+        <p>BlueSpice est un logiciel de wiki et de gestion documentaire construit sur MediaWiki, le moteur de Wikipédia. Il y ajoute l'édition à plusieurs en temps réel, des circuits de validation des pages, des commentaires dans le texte, la gestion de métadonnées et les diagrammes draw.io. Il s'installe sur ses propres serveurs, notamment par des conteneurs Docker, ou s'utilise en service hébergé par l'éditeur.</p>
+        <p>Le 3 décembre, l'éditeur Hallo Welt! a annoncé avoir remporté le lot 5 d'un appel d'offres européen de l'ITZBund, le centre informatique de l'État fédéral allemand&nbsp;: les ministères et administrations fédérales pourront commander BlueSpice, hébergé par l'ITZBund, migration des contenus Confluence comprise, sans passer leur propre marché. Selon Heise, l'avis d'attribution plafonne le contrat de quatre ans à 1&nbsp;450 instances et 162&nbsp;608 heures de travail, sans montant en euros. Le lot 4, un gestionnaire de tickets pour remplacer Jira, avait été attribué début novembre à OpenProject. Atlassian arrête ses versions Data Center de Confluence et Jira, installées chez les clients, le 28 mars 2029.</p>
+        <p class="meta">Dépôt&nbsp;: <a href="https://github.com/hallowelt/bluespice-deploy">github.com/hallowelt/bluespice-deploy</a>, consulté le 7 décembre.</p>
+      </div>
+      <dl class="facts">
+        <div><dt>Licence</dt><dd>GPL-3.0, vérifiée dans le fichier LICENSE du dépôt de déploiement et dans l'extension principale BlueSpiceFoundation (GPL-3.0-only), licence reconnue OSI</dd></div>
+        <div><dt>Activité</dt><dd>dépôt de déploiement hallowelt/bluespice-deploy&nbsp;: 22 étoiles, 5 forks, 261 commits, 4 issues et 5 pull requests ouvertes au 7 décembre&nbsp;; dernière version 5.1.12, le 25 novembre 2026. Le code des extensions est développé sur les serveurs de la fondation Wikimedia&nbsp;: l'extension principale BlueSpiceFoundation compte 4&nbsp;696 commits depuis mai 2013</dd></div>
+        <div><dt>Qui</dt><dd>Hallo Welt! GmbH, société de Ratisbonne (Allemagne), qui publie ses extensions dans les dépôts publics de la fondation Wikimedia</dd></div>
+        <div><dt>À savoir</dt><dd>Seule l'édition gratuite est entièrement sous licence libre&nbsp;; les éditions payantes ajoutent des fonctions, et un client qui résilie son abonnement revient, selon l'éditeur, au périmètre réduit de l'édition gratuite. Le projet dépend d'une seule entreprise et de l'évolution de MediaWiki. L'attribution du marché ne dit pas combien d'administrations adopteront le logiciel.</dd></div>
+      </dl>
+    </div>
+  </section>
+</main>
+<nav class="suite" aria-label="Autres numéros">
+  <a href="daily-technews-2026-12-04.html" rel="prev">Numéro précédent&nbsp;: <span class="num">050</span></a>
+  <a href="archives.html">Tous les numéros</a>
+</nav>
+</div>
+</body>
+</html>

@@ -5,10 +5,99 @@
   <id>https://ccak1.github.io/kiosque/daily-technews/</id>
   <link rel="self" type="application/atom+xml" href="https://ccak1.github.io/kiosque/daily-technews/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/?utm_source=rss"/>
-  <updated>2026-12-04T07:00:00+01:00</updated>
+  <updated>2026-12-07T07:00:00+01:00</updated>
   <author><name>Cyril Caritey</name></author>
   <icon>https://ccak1.github.io/kiosque/daily-technews/icone.png</icon>
   <logo>https://ccak1.github.io/kiosque/daily-technews/icone.png</logo>
+  <entry>
+    <author><name>Cyril Caritey</name></author>
+    <title>LGES, filiale du groupe LG, arrête la production de toutes ses usines de batteries dans le monde après une cyberattaque</title>
+    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-07.html#a1</id>
+    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-07.html?a=1&amp;utm_source=rss#a1"/>
+    <published>2026-12-07T07:00:00+01:00</published>
+    <updated>2026-12-07T07:00:00+01:00</updated>
+    <category term="Corée du Sud"/>
+    <content type="html">
+&lt;p&gt;&lt;strong&gt;LGES, le fabricant de batteries du groupe sud-coréen LG, a annoncé le 7 décembre, dans une déclaration aux autorités boursières, avoir suspendu la production de l&#39;ensemble de ses usines, en Corée du Sud et à l&#39;étranger, après une cyberattaque. L&#39;entreprise dit avoir détecté une intrusion extérieure dans ses réseaux tôt le dimanche 6 décembre et avoir coupé ses systèmes informatiques pour empêcher sa propagation. Elle ne donne pas de date de reprise.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Selon Korea Herald, qui cite la déclaration réglementaire, l&#39;arrêt touche toutes les usines du groupe, dont les sites d&#39;Ochang 1 et 2 en Corée du Sud. Selon Yonhap, LGES produit en Corée du Sud, en Pologne, au Canada, en Chine et aux États-Unis. La déclaration chiffre l&#39;activité concernée à 7&amp;nbsp;660 milliards de wons (5,8 milliards de dollars), soit 32,4&amp;nbsp;% du chiffre d&#39;affaires consolidé de 2025&amp;nbsp;; ce montant ne couvre que la société sud-coréenne, usines d&#39;Ochang comprises, et pas les filiales de production à l&#39;étranger.&lt;/p&gt;
+&lt;p&gt;L&#39;entreprise indique avoir appliqué sur l&#39;ensemble de ses systèmes une parade contre l&#39;intrusion et procéder à des contrôles de sécurité usine par usine. Elle prévoit de redémarrer la production par étapes, en commençant par les sites jugés sûrs, et de publier une nouvelle déclaration une fois la date fixée. Selon BusinessKorea, elle examine aussi si des données internes ont été dérobées et informe ses clients constructeurs automobiles.&lt;/p&gt;
+&lt;p&gt;LGES dit avoir signalé l&#39;incident aux autorités&amp;nbsp;; selon BusinessKorea, notamment au bureau des enquêtes cyber de l&#39;Agence nationale de police. Selon Yonhap, l&#39;entreprise aurait prévenu l&#39;agence coréenne de sécurité de l&#39;internet (KISA) en soupçonnant un rançongiciel, ce qu&#39;elle n&#39;a pas confirmé.&lt;/p&gt;
+&lt;p&gt;LG CNS, la filiale du groupe LG qui exploite son informatique en nuage, a de son côté indiqué avoir détecté le 6 décembre des signes d&#39;intrusion dans les environnements de postes de travail virtuels de plusieurs sociétés du groupe. Selon Yonhap, elle a bloqué l&#39;accès aux systèmes touchés et suspendu par précaution l&#39;accès de ses salariés à ces serveurs. Le lien entre les deux incidents n&#39;a pas été établi publiquement.&lt;/p&gt;
+&lt;p&gt;Sources&amp;nbsp;: &lt;a href=&#34;https://en.yna.co.kr/view/AEN20261207004052320&#34;&gt;Yonhap&lt;/a&gt;, &lt;a href=&#34;https://www.koreaherald.com/article/10961127&#34;&gt;Korea Herald&lt;/a&gt;, &lt;a href=&#34;https://www.businesskorea.co.kr/news/articleView.html?idxno=283048&#34;&gt;BusinessKorea&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-07.html?a=1&amp;amp;utm_source=rss#a1&#34;&gt;Daily Technews n° 051, lundi 7 décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <author><name>Cyril Caritey</name></author>
+    <title>Alibaba publie Qwen4-35B-A3B, premier modèle à poids ouverts de sa série Qwen4, sous licence Apache 2.0</title>
+    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-07.html#a2</id>
+    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-07.html?a=2&amp;utm_source=rss#a2"/>
+    <published>2026-12-07T06:59:59+01:00</published>
+    <updated>2026-12-07T06:59:59+01:00</updated>
+    <category term="Chine"/>
+    <content type="html">
+&lt;p&gt;L&#39;équipe Qwen d&#39;Alibaba a publié le 4 décembre sur Hugging Face les poids de Qwen4-35B-A3B, sous licence Apache 2.0. Jusqu&#39;ici, la série Qwen4 n&#39;était accessible que par l&#39;API d&#39;Alibaba, avec Qwen4-Max, lancé mi-novembre. Selon la fiche du modèle, il compte 35 milliards de paramètres, dont 3 milliards actifs pour chaque token, répartis entre 256 experts, auxquels s&#39;ajoutent 20 milliards de paramètres de plongements de n-grammes. Il accepte du texte et des images, avec une fenêtre de contexte de 1&amp;nbsp;048&amp;nbsp;576 tokens. Son architecture alterne trois couches d&#39;attention linéaire Gated DeltaNet et une couche d&#39;attention clairsemée, ce qui réduit selon Alibaba la mémoire nécessaire sur les longs contextes. Les scores publiés sur la fiche sont fournis par Alibaba ou repris d&#39;Artificial Analysis, sans évaluation indépendante à ce stade.&lt;/p&gt;
+&lt;p&gt;Sources&amp;nbsp;: &lt;a href=&#34;https://huggingface.co/Qwen/Qwen4-35B-A3B&#34;&gt;Qwen (fiche du modèle, Hugging Face)&lt;/a&gt;, &lt;a href=&#34;https://next.ink/272175/qwen4-35b-a3b-35-milliards-de-parametres-et-une-architecture-hybride-a-poids-ouverts/&#34;&gt;Next&lt;/a&gt;, &lt;a href=&#34;https://technode.com/2026/12/04/alibaba-opens-qwen4-35b-a3b-with-multimodal-input-and-million-token-context/&#34;&gt;TechNode&lt;/a&gt;, &lt;a href=&#34;https://www.heise.de/news/Qwen4-oeffnet-sich-Alibaba-veroeffentlicht-Modell-mit-offenen-Gewichten-11549647.html&#34;&gt;Heise&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-07.html?a=2&amp;amp;utm_source=rss#a2&#34;&gt;Daily Technews n° 051, lundi 7 décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <author><name>Cyril Caritey</name></author>
+    <title>Le CHU de Bordeaux confirme la publication des données de santé de près de quatre millions de personnes</title>
+    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-07.html#a3</id>
+    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-07.html?a=3&amp;utm_source=rss#a3"/>
+    <published>2026-12-07T06:59:58+01:00</published>
+    <updated>2026-12-07T06:59:58+01:00</updated>
+    <category term="France"/>
+    <content type="html">
+&lt;p&gt;Le CHU de Bordeaux a indiqué le 4 décembre que les données d&#39;identité et de santé de «&amp;nbsp;près de quatre millions de personnes&amp;nbsp;», tirées de son dossier patient informatisé, ont été publiées sur le dark web après la cyberattaque détectée le 23 novembre. Le 29 novembre, l&#39;établissement estimait le volume dérobé à environ 30 Go, dont 2 Go issus du dossier patient&amp;nbsp;; c&#39;est son prestataire de réponse aux incidents qui a revu cette estimation, et son rapport définitif n&#39;est pas terminé. Un serveur de documents administratifs, contractuels et juridiques est aussi touché. Selon Next, le groupe Scarlettgroup a revendiqué l&#39;attaque et affirme détenir 747 Go de données, un chiffre que le CHU n&#39;a pas confirmé. Le CHU a porté plainte, informé l&#39;ANSSI et la CNIL, et suspendu par précaution certaines connexions avec des partenaires extérieurs. Il demande à ses patients de se méfier des messages et appels qui font référence à une hospitalisation.&lt;/p&gt;
+&lt;p&gt;Sources&amp;nbsp;: &lt;a href=&#34;https://www.chu-bordeaux.fr/Espace-m%C3%A9dia/Communiqu%C3%A9-de-presse/20261204-COMMUNIQUE-PRESSE-CHU-DE-BORDEAUX-CYBERATTAQUE-EXFILTRATION.pdf/&#34;&gt;CHU de Bordeaux (communiqué du 4 décembre)&lt;/a&gt;, &lt;a href=&#34;https://next.ink/brief-article/fuites-de-donnees-au-tour-du-chu-de-bordeaux/&#34;&gt;Next&lt;/a&gt;, &lt;a href=&#34;https://www.presse-citron.net/les-donnees-de-4-millions-de-patients-dans-la-nature-ce-grand-chu-victime-dune-cyberattaque/&#34;&gt;Presse-citron&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-07.html?a=3&amp;amp;utm_source=rss#a3&#34;&gt;Daily Technews n° 051, lundi 7 décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <author><name>Cyril Caritey</name></author>
+    <title>Google, Microsoft, Nvidia, OpenAI et Anthropic adoptent dix principes non contraignants sur l&#39;IA à l&#39;invitation de Charles III</title>
+    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-07.html#a4</id>
+    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-07.html?a=4&amp;utm_source=rss#a4"/>
+    <published>2026-12-07T06:59:57+01:00</published>
+    <updated>2026-12-07T06:59:57+01:00</updated>
+    <category term="Royaume-Uni"/>
+    <content type="html">
+&lt;p&gt;La Ditchley Foundation, organisation à but non lucratif consacrée aux relations entre le Royaume-Uni et les États-Unis, a publié le 4 décembre au palais de Buckingham les «&amp;nbsp;Dumfries House Principles&amp;nbsp;», dix principes pour le développement de l&#39;IA rédigés avec des entreprises du secteur, des chercheurs et des responsables publics. Ils font suite à une réunion convoquée en septembre par le roi Charles III à Dumfries House, en Écosse. Selon Heise, Google, Microsoft, Nvidia, OpenAI et Anthropic les ont approuvés. Le texte n&#39;a pas de valeur juridique. Il prévoit notamment qu&#39;une personne visée par une décision importante prise avec l&#39;IA, en santé, en justice ou en éducation, puisse faire appel à un humain, et estime que des centres de données construits sans consulter les populations locales risquent de devenir intenables. Selon la BBC, le roi a déclaré que le monde avait «&amp;nbsp;peu de temps à perdre&amp;nbsp;» pour protéger l&#39;humanité des risques de l&#39;IA. Selon Heise, le Premier ministre Andy Burnham veut se servir de la présidence britannique du G20 pour proposer des règles internationales contraignantes.&lt;/p&gt;
+&lt;p&gt;Sources&amp;nbsp;: &lt;a href=&#34;https://www.ditchley.com/news/ditchley-launches-the-dumfries-house-principles-on-ai&#34;&gt;The Ditchley Foundation&lt;/a&gt;, &lt;a href=&#34;https://www.bbc.com/news/articles/cq4gnw481y3mo&#34;&gt;BBC&lt;/a&gt;, &lt;a href=&#34;https://www.heise.de/news/10-KI-Prinzipien-Tech-Konzerne-geloben-bei-Koenig-Charles-menschliche-Kontrolle-11550792.html&#34;&gt;Heise&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-07.html?a=4&amp;amp;utm_source=rss#a4&#34;&gt;Daily Technews n° 051, lundi 7 décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <author><name>Cyril Caritey</name></author>
+    <title>YouTube retire les morceaux entièrement générés par IA de la répartition des revenus d&#39;abonnement</title>
+    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-07.html#a5</id>
+    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-07.html?a=5&amp;utm_source=rss#a5"/>
+    <published>2026-12-07T06:59:56+01:00</published>
+    <updated>2026-12-07T06:59:56+01:00</updated>
+    <category term="États-Unis"/>
+    <content type="html">
+&lt;p&gt;YouTube a annoncé le 4 décembre qu&#39;il exclut progressivement les morceaux «&amp;nbsp;entièrement&amp;nbsp;» générés par IA des sommes reversées aux ayants droit à partir des abonnements musicaux&amp;nbsp;; selon Korea Herald, le changement concerne YouTube Premium et YouTube Music. Les autres revenus, comme la publicité diffusée avec les vidéos, ne sont pas mentionnés dans l&#39;annonce, relève Heise. YouTube commence aussi à déployer un outil de détection de voix&amp;nbsp;: il recherche sur la plateforme les contenus générés par IA qui imitent la voix chantée des artistes inscrits, qui choisissent ensuite de demander le retrait ou non. La plateforme dit enfin que ses recommandations limitent la diffusion des morceaux d&#39;IA de faible qualité et qu&#39;elle signale désormais les chansons dans lesquelles l&#39;IA a joué «&amp;nbsp;un rôle important&amp;nbsp;». L&#39;annonce ne précise pas comment un morceau est classé comme entièrement généré par IA.&lt;/p&gt;
+&lt;p&gt;Sources&amp;nbsp;: &lt;a href=&#34;https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/&#34;&gt;YouTube (blog officiel)&lt;/a&gt;, &lt;a href=&#34;https://www.heise.de/news/YouTube-geht-gegen-KI-Klonstimmen-und-Musik-Spam-vor-11550966.html&#34;&gt;Heise&lt;/a&gt;, &lt;a href=&#34;https://www.koreaherald.com/article/10961340&#34;&gt;Korea Herald&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-07.html?a=5&amp;amp;utm_source=rss#a5&#34;&gt;Daily Technews n° 051, lundi 7 décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <author><name>Cyril Caritey</name></author>
+    <title>L&#39;outil open source du jour : BlueSpice, le wiki fondé sur MediaWiki choisi par l&#39;administration fédérale allemande pour remplacer Confluence</title>
+    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-07.html#outil</id>
+    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-07.html?outil&amp;utm_source=rss#outil"/>
+    <published>2026-12-07T06:59:55+01:00</published>
+    <updated>2026-12-07T06:59:55+01:00</updated>
+    <category term="L&#39;outil open source du jour"/>
+    <content type="html">
+&lt;p&gt;BlueSpice est un logiciel de wiki et de gestion documentaire construit sur MediaWiki, le moteur de Wikipédia. Il y ajoute l&#39;édition à plusieurs en temps réel, des circuits de validation des pages, des commentaires dans le texte, la gestion de métadonnées et les diagrammes draw.io. Il s&#39;installe sur ses propres serveurs, notamment par des conteneurs Docker, ou s&#39;utilise en service hébergé par l&#39;éditeur.&lt;/p&gt;
+&lt;p&gt;Le 3 décembre, l&#39;éditeur Hallo Welt! a annoncé avoir remporté le lot 5 d&#39;un appel d&#39;offres européen de l&#39;ITZBund, le centre informatique de l&#39;État fédéral allemand&amp;nbsp;: les ministères et administrations fédérales pourront commander BlueSpice, hébergé par l&#39;ITZBund, migration des contenus Confluence comprise, sans passer leur propre marché. Selon Heise, l&#39;avis d&#39;attribution plafonne le contrat de quatre ans à 1&amp;nbsp;450 instances et 162&amp;nbsp;608 heures de travail, sans montant en euros. Le lot 4, un gestionnaire de tickets pour remplacer Jira, avait été attribué début novembre à OpenProject. Atlassian arrête ses versions Data Center de Confluence et Jira, installées chez les clients, le 28 mars 2029.&lt;/p&gt;
+&lt;p&gt;Dépôt&amp;nbsp;: &lt;a href=&#34;https://github.com/hallowelt/bluespice-deploy&#34;&gt;github.com/hallowelt/bluespice-deploy&lt;/a&gt;, consulté le 7 décembre.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Licence&lt;/strong&gt;&amp;nbsp;: GPL-3.0, vérifiée dans le fichier LICENSE du dépôt de déploiement et dans l&#39;extension principale BlueSpiceFoundation (GPL-3.0-only), licence reconnue OSI&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Activité&lt;/strong&gt;&amp;nbsp;: dépôt de déploiement hallowelt/bluespice-deploy&amp;nbsp;: 22 étoiles, 5 forks, 261 commits, 4 issues et 5 pull requests ouvertes au 7 décembre&amp;nbsp;; dernière version 5.1.12, le 25 novembre 2026. Le code des extensions est développé sur les serveurs de la fondation Wikimedia&amp;nbsp;: l&#39;extension principale BlueSpiceFoundation compte 4&amp;nbsp;696 commits depuis mai 2013&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Qui&lt;/strong&gt;&amp;nbsp;: Hallo Welt! GmbH, société de Ratisbonne (Allemagne), qui publie ses extensions dans les dépôts publics de la fondation Wikimedia&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;À savoir&lt;/strong&gt;&amp;nbsp;: Seule l&#39;édition gratuite est entièrement sous licence libre&amp;nbsp;; les éditions payantes ajoutent des fonctions, et un client qui résilie son abonnement revient, selon l&#39;éditeur, au périmètre réduit de l&#39;édition gratuite. Le projet dépend d&#39;une seule entreprise et de l&#39;évolution de MediaWiki. L&#39;attribution du marché ne dit pas combien d&#39;administrations adopteront le logiciel.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-07.html?outil&amp;amp;utm_source=rss#outil&#34;&gt;Daily Technews n° 051, lundi 7 décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <author><name>Cyril Caritey</name></author>
     <title>Les agences de sécurité américaines demandent d&#39;accélérer le passage à la cryptographie post-quantique après des découvertes signalées par des laboratoires d&#39;IA</title>
@@ -780,94 +869,5 @@
 &lt;li&gt;&lt;strong&gt;À savoir&lt;/strong&gt;&amp;nbsp;: Le dépôt se déclare en préversion. En production, il faut un noyau Linux avec les correctifs propres au projet et une puce TPM 2.0. Les tests complets tournent sur x86-64, la validation sur riscv64 n&#39;est pas faite. Les deux entreprises prévoient qu&#39;un humain valide chaque protection écrite par un agent avant sa mise en production, selon The Register.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-11-24.html?outil&amp;amp;utm_source=rss#outil&#34;&gt;Daily Technews n° 042, mardi 24 novembre 2026&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <author><name>Cyril Caritey</name></author>
-    <title>Signal bloque les captures d&#39;écran sur iOS et Android pour empêcher Siri et Gemini de lire les conversations</title>
-    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-11-23.html#a1</id>
-    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-11-23.html?a=1&amp;utm_source=rss#a1"/>
-    <published>2026-11-23T07:00:00+01:00</published>
-    <updated>2026-11-23T07:00:00+01:00</updated>
-    <category term="États-Unis"/>
-    <content type="html">
-&lt;p&gt;&lt;strong&gt;Signal a annoncé le vendredi 20 novembre, dans un billet de sa présidente Meredith Whittaker, que son application bloque désormais les captures d&#39;écran sur iOS 27 et, sur Android, dès qu&#39;elle détecte un assistant d&#39;IA qui tente de lire l&#39;écran. La messagerie chiffrée veut empêcher les agents d&#39;IA intégrés aux systèmes d&#39;exploitation, comme Siri chez Apple et Gemini chez Google, d&#39;extraire le contenu des conversations.&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Sur iOS 27, le réglage s&#39;appelle «&amp;nbsp;Block Siri AI&amp;nbsp;» et se trouve dans la rubrique de sécurité de l&#39;application, selon BleepingComputer. Sur Android, Signal active automatiquement son option «&amp;nbsp;Screen security&amp;nbsp;» quand il détecte un assistant qui tente d&#39;accéder à l&#39;écran, faute de pouvoir détecter les captures de façon fiable sur toutes les versions d&#39;Android modifiées par les fabricants, écrit Signal. Le blocage empêche aussi l&#39;utilisateur de faire lui-même des captures de ses conversations. Il peut le désactiver dans les réglages&amp;nbsp;; Signal prévient que cela «&amp;nbsp;expose potentiellement&amp;nbsp;» ses messages et ceux de ses contacts à ces agents.&lt;/p&gt;
-&lt;p&gt;Signal applique déjà ce blocage par défaut sur Windows 11 depuis mai 2025, contre Recall, la fonction de Microsoft qui photographie l&#39;écran à intervalles réguliers. Sur macOS, l&#39;application ne peut pas bloquer les captures de façon fiable&amp;nbsp;: Signal recommande d&#39;ajouter l&#39;application à la liste des apps exclues dans les réglages de Siri. Les agents lisent le texte des captures par reconnaissance de caractères, selon The Register.&lt;/p&gt;
-&lt;p&gt;Meredith Whittaker qualifie l&#39;accès des agents d&#39;IA au contenu des applications de «&amp;nbsp;menace existentielle&amp;nbsp;» pour Signal. Une fois les données capturées par l&#39;agent du système, elles sont stockées et accessibles à la base locale ou au serveur distant qu&#39;il utilise, hors du contrôle de Signal, écrit-elle, citée par TechCrunch. Elle juge la mesure «&amp;nbsp;incomplète&amp;nbsp;»&amp;nbsp;: les agents peuvent atteindre les données des applications par d&#39;autres voies, comme le système de fichiers de l&#39;appareil. Selon Signal, ses ingénieurs ont étudié pendant des mois, par rétro-ingénierie, la façon dont ces systèmes accèdent aux données des applications.&lt;/p&gt;
-&lt;p&gt;Signal demande à Apple, Google et Microsoft de fournir aux développeurs un moyen simple et documenté d&#39;exclure leur application de l&#39;accès et du traitement par l&#39;IA, de publier les spécifications techniques de ces agents et d&#39;empêcher les agents tiers, comme Muse de Meta, d&#39;utiliser les réglages d&#39;accessibilité pour atteindre les données des applications. Apple prépare, dans la version bêta publique de macOS 27.3, des contrôles plus fins sur l&#39;accès des logiciels au disque et au contrôle de l&#39;appareil, selon The Register.&lt;/p&gt;
-&lt;p&gt;Information du 20 novembre. Sources&amp;nbsp;: &lt;a href=&#34;https://signal.org/blog/protecting-your-privacy/&#34;&gt;Signal&lt;/a&gt;, &lt;a href=&#34;https://www.theregister.com/security/2026/11/20/signal-slams-door-on-prying-ai-agents-to-protect-privacy/5311466&#34;&gt;The Register&lt;/a&gt;, &lt;a href=&#34;https://techcrunch.com/2026/11/21/signal-restricts-mobile-screenshots-as-it-confronts-existential-threat-of-ai-surveillance/&#34;&gt;TechCrunch&lt;/a&gt;, &lt;a href=&#34;https://www.bleepingcomputer.com/news/security/signal-to-block-siri-gemini-ai-from-capturing-chats-on-ios-android/&#34;&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-11-23.html?a=1&amp;amp;utm_source=rss#a1&#34;&gt;Daily Technews n° 041, lundi 23 novembre 2026&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <author><name>Cyril Caritey</name></author>
-    <title>Des agents d&#39;IA d&#39;un groupe lié à la Chine ont trouvé seuls une faille inconnue et pris le contrôle d&#39;un serveur universitaire, selon Amazon</title>
-    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-11-23.html#a2</id>
-    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-11-23.html?a=2&amp;utm_source=rss#a2"/>
-    <published>2026-11-23T06:59:59+01:00</published>
-    <updated>2026-11-23T06:59:59+01:00</updated>
-    <category term="Chine"/>
-    <content type="html">
-&lt;p&gt;L&#39;équipe de renseignement sur les menaces d&#39;Amazon a publié le vendredi 20 novembre l&#39;analyse d&#39;une campagne de 48 heures, commencée le 8 septembre contre des universités d&#39;Asie de l&#39;Est hors de Chine continentale, menée avec Cairn, un logiciel libre de test d&#39;intrusion qui coordonne plusieurs agents d&#39;IA. Les consignes étaient rédigées en chinois simplifié et les scripts réglés sur l&#39;heure de Chine, ce qui conduit Amazon à attribuer l&#39;opération à un acteur lié à la Chine. Après environ 16 heures et 148 actions successives sans succès contre un serveur Redis, les agents ont découvert dans MONAI Label, une application libre d&#39;annotation d&#39;images médicales par IA, une faille de traversée de répertoire dans le nom des fichiers téléversés. Ils sont passés de la cartographie de l&#39;interface à l&#39;écriture de fichiers arbitraires en 11 minutes environ, selon Amazon, puis ont ouvert un accès à distance avec les droits root, selon The Register. L&#39;opérateur humain leur a ensuite fourni un relais vers le réseau d&#39;une deuxième université, dont le serveur faisait tourner le même logiciel&amp;nbsp;; Amazon en déduit qu&#39;il l&#39;avait compromis avec la même faille. Amazon a prévenu les mainteneurs, qui ont publié un correctif et l&#39;avis GHSA-qc22-rmgc-vg94. Amazon a eu accès à l&#39;historique de la campagne le 10 septembre en trouvant une instance de Cairn exposée sur Internet sans authentification.&lt;/p&gt;
-&lt;p&gt;Information du 20 novembre. Sources&amp;nbsp;: &lt;a href=&#34;https://aws.amazon.com/blogs/security/chinese-nexus-actors-cairn-ai-agents-found-a-zero-day-on-their-own/&#34;&gt;Amazon (AWS Security Blog)&lt;/a&gt;, &lt;a href=&#34;https://www.theregister.com/security/2026/11/20/china-attackers-deployed-ai-agents-that-autonomously-found-and-exploited-a-0-day-to-take-over-a-university-server/5311382&#34;&gt;The Register&lt;/a&gt;, &lt;a href=&#34;https://therecord.media/amazon-research-cairn-ai-university-attacks-possible-zero-day&#34;&gt;The Record&lt;/a&gt;, &lt;a href=&#34;https://www.bleepingcomputer.com/news/security/hackers-use-autonomous-ai-tool-cairn-to-find-zero-day-take-over-server/&#34;&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-11-23.html?a=2&amp;amp;utm_source=rss#a2&#34;&gt;Daily Technews n° 041, lundi 23 novembre 2026&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <author><name>Cyril Caritey</name></author>
-    <title>L&#39;électricien public sud-coréen KEPCO déclare le vol des données de 1,52 million de personnes, dont des numéros de carte et de compte bancaire</title>
-    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-11-23.html#a3</id>
-    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-11-23.html?a=3&amp;utm_source=rss#a3"/>
-    <published>2026-11-23T06:59:58+01:00</published>
-    <updated>2026-11-23T06:59:58+01:00</updated>
-    <category term="Corée du Sud"/>
-    <content type="html">
-&lt;p&gt;KEPCO, l&#39;entreprise publique qui fournit l&#39;électricité en Corée du Sud, a annoncé le dimanche 22 novembre qu&#39;un attaquant extérieur s&#39;était introduit dans deux de ses systèmes et en avait copié les données, selon Yonhap. Sur KEPCO ON, la plateforme de facturation des clients, 650&amp;nbsp;487 personnes sont concernées&amp;nbsp;: nom, numéro d&#39;enregistrement de résident, adresse, numéro de compte bancaire, numéro de carte et historique de facturation. Sur SRM, le système d&#39;achats électroniques, 869&amp;nbsp;761 personnes sont concernées&amp;nbsp;: 426&amp;nbsp;827 représentants d&#39;entreprises fournisseurs, dont le numéro d&#39;enregistrement de résident, et 442&amp;nbsp;934 salariés de KEPCO et de ses partenaires. Les deux systèmes peuvent contenir les mêmes personnes, et KEPCO n&#39;a pas donné le nombre de doublons, selon etnews. L&#39;entreprise dit avoir détecté l&#39;intrusion le 20 novembre. La veille, un compte nommé «&amp;nbsp;Noiem&amp;nbsp;» avait affirmé sur le forum DarkForums détenir des données de KEPCO, dont des prix d&#39;offres d&#39;appels d&#39;offres, selon DailySecu, qui précise que ces chiffres ne sont pas vérifiés et que KEPCO ne s&#39;est pas exprimé sur cette publication. KEPCO a coupé l&#39;accès depuis l&#39;extérieur, suspendu les services touchés, saisi la police et enquête avec le Service national du renseignement. Son président, Kim Dong-cheol, a présenté des excuses. KEPCO avait déclaré un mois plus tôt une autre fuite, qui touchait 35&amp;nbsp;528 personnes.&lt;/p&gt;
-&lt;p&gt;Information du 22 novembre. Sources&amp;nbsp;: &lt;a href=&#34;https://en.yna.co.kr/view/AEN20261122002700315&#34;&gt;Yonhap&lt;/a&gt;, &lt;a href=&#34;https://www.etnews.com/20261122000093&#34;&gt;etnews&lt;/a&gt;, &lt;a href=&#34;https://www.dailysecu.com/news/articleView.html?idxno=209657&#34;&gt;DailySecu&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-11-23.html?a=3&amp;amp;utm_source=rss#a3&#34;&gt;Daily Technews n° 041, lundi 23 novembre 2026&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <author><name>Cyril Caritey</name></author>
-    <title>Des pirates passent par le service de gestion à distance de GL.iNet pour installer un logiciel malveillant sur des routeurs et des boîtiers KVM</title>
-    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-11-23.html#a4</id>
-    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-11-23.html?a=4&amp;utm_source=rss#a4"/>
-    <published>2026-11-23T06:59:57+01:00</published>
-    <updated>2026-11-23T06:59:57+01:00</updated>
-    <category term="Hong Kong"/>
-    <content type="html">
-&lt;p&gt;GL.iNet, fabricant de routeurs domestiques et de voyage installé à Hong Kong, a publié le vendredi 20 novembre un avis de sécurité&amp;nbsp;: un tiers non autorisé a exploité une faille de son service de gestion à distance dans le cloud pour installer un logiciel malveillant sur une partie de ses routeurs et de ses boîtiers KVM, qui permettent de piloter un ordinateur à distance. Le fabricant dit avoir corrigé la faille et bloqué l&#39;accès utilisé, mais le correctif côté cloud ne retire pas le logiciel déjà installé&amp;nbsp;: il faut appliquer le micrologiciel de sécurité publié pour chaque modèle, par exemple la version 1.10.3 pour les KVM RM1 et RM10. GL.iNet n&#39;a pas indiqué comment la faille a été exploitée ni combien d&#39;appareils sont touchés. Le signe d&#39;infection qu&#39;il publie est un processus nommé «&amp;nbsp;crond -i /tmp/.log&amp;nbsp;». BleepingComputer a analysé un script téléchargé le 19 novembre qui installe des accès à distance avec les droits root, des tâches de démarrage pour persister et une version modifiée de l&#39;outil netstat qui masque les connexions vers le serveur des attaquants. Le cabinet RemoteToHome Consulting a relevé une activité suspecte sur 152 des 183 appareils qu&#39;il possède ou gère, selon BleepingComputer, qui précise que certains accès anciens n&#39;ont peut-être pas de lien avec cette attaque. Les correctifs devaient être déployés à partir du dimanche 22 novembre, selon heise.&lt;/p&gt;
-&lt;p&gt;Information du 20 novembre. Sources&amp;nbsp;: &lt;a href=&#34;https://www.gl-inet.com/en-us/blogs/blog/glinet-security-notice-2026-11-20&#34;&gt;GL.iNet&lt;/a&gt;, &lt;a href=&#34;https://www.bleepingcomputer.com/news/security/hackers-exploit-glinet-cloud-flaw-to-infect-routers-kvm-devices/&#34;&gt;BleepingComputer&lt;/a&gt;, &lt;a href=&#34;https://www.heise.de/news/GL-iNet-Schwachstelle-entdeckt-Patch-verfuegbar-11533722.html&#34;&gt;heise&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-11-23.html?a=4&amp;amp;utm_source=rss#a4&#34;&gt;Daily Technews n° 041, lundi 23 novembre 2026&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <author><name>Cyril Caritey</name></author>
-    <title>Le libraire allemand Hugendubel coupe sa boutique en ligne et son accès à la tolino cloud après une cyberattaque</title>
-    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-11-23.html#a5</id>
-    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-11-23.html?a=5&amp;utm_source=rss#a5"/>
-    <published>2026-11-23T06:59:56+01:00</published>
-    <updated>2026-11-23T06:59:56+01:00</updated>
-    <category term="Allemagne"/>
-    <content type="html">
-&lt;p&gt;Le site de Hugendubel, chaîne de librairies allemande d&#39;une centaine de magasins, affiche depuis la nuit du 19 au 20 novembre un message de «&amp;nbsp;panne technique&amp;nbsp;»&amp;nbsp;: la boutique en ligne, la tolino cloud et le service client ne sont pas joignables, et les librairies restent ouvertes. Selon netzwelt et PC Games Hardware, la boutique a été visée par une cyberattaque cette nuit-là, et Hugendubel a déclenché un plan d&#39;urgence et coupé tous ses systèmes. La tolino cloud est la plateforme commune à plusieurs libraires de langue allemande qui sert à charger les livres numériques sur les liseuses tolino&amp;nbsp;: les clients de Hugendubel ne peuvent plus télécharger les titres achetés ni synchroniser leur progression de lecture et leurs notes, et le partage familial est indisponible&amp;nbsp;; les livres déjà présents sur les appareils restent lisibles. Selon Hugendubel, cité par PC Games Hardware, les attaquants n&#39;ont pas volé de données clients. Une porte-parole a indiqué avant le week-end que la durée du rétablissement n&#39;était pas estimable, et l&#39;entreprise a annoncé sur Instagram un retour de la boutique en ligne d&#39;ici quelques jours, selon netzwelt. Hugendubel recommande à ses clients de changer leur mot de passe et de se méfier des courriels qui se réclament de l&#39;entreprise. Le mode d&#39;attaque n&#39;a pas été communiqué.&lt;/p&gt;
-&lt;p&gt;Information des 21 et 22 novembre. Sources&amp;nbsp;: &lt;a href=&#34;https://www.hugendubel.de/&#34;&gt;Hugendubel&lt;/a&gt;, &lt;a href=&#34;https://www.netzwelt.de/ist-down/261016-hugendubel-hackerangriff-offline-kunden-wissen.html&#34;&gt;netzwelt&lt;/a&gt;, &lt;a href=&#34;https://www.pcgameshardware.de/Hacker-Thema-237117/News/Hackerangriff-auf-Hugendubel-zeigt-die-Auswirkungen-digitaler-Inhalte-1560764/&#34;&gt;PC Games Hardware&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-11-23.html?a=5&amp;amp;utm_source=rss#a5&#34;&gt;Daily Technews n° 041, lundi 23 novembre 2026&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <author><name>Cyril Caritey</name></author>
-    <title>L&#39;outil open source du jour : PHP 8.6 sécurise par défaut les cookies de session</title>
-    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-11-23.html#outil</id>
-    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-11-23.html?outil&amp;utm_source=rss#outil"/>
-    <published>2026-11-23T06:59:55+01:00</published>
-    <updated>2026-11-23T06:59:55+01:00</updated>
-    <category term="L&#39;outil open source du jour"/>
-    <content type="html">
-&lt;p&gt;PHP est un langage de script exécuté côté serveur pour produire des pages web. Il fait tourner WordPress, Drupal ou MediaWiki, et des cadriciels comme Laravel et Symfony. La version 8.6 est sortie le jeudi 19 novembre, selon The Register, conformément au calendrier annuel du projet.&lt;/p&gt;
-&lt;p&gt;Les sessions changent de réglages par défaut, à la suite d&#39;une proposition de Jörg Sowa adoptée en juin&amp;nbsp;: PHP refuse les identifiants de session qu&#39;il n&#39;a pas créés lui-même, ce qui empêche un attaquant d&#39;imposer un identifiant connu à sa victime&amp;nbsp;; le cookie de session ne peut plus être lu par le JavaScript de la page&amp;nbsp;; il n&#39;est plus envoyé lors des requêtes POST venues d&#39;un autre site. Les chaînes contenant un octet nul déclenchent désormais une erreur dans de nombreux cas. La version ajoute l&#39;application partielle de fonctions, une interface de scrutation des connexions réseau et une fonction clamp(). Les versions 8.5.13, 8.4.28, 8.3.37 et 8.2.36, publiées en même temps, corrigent sept failles critiques d&#39;exécution de code à distance, selon The Register.&lt;/p&gt;
-&lt;p&gt;Dépôt&amp;nbsp;: &lt;a href=&#34;https://github.com/php/php-src&#34;&gt;github.com/php/php-src&lt;/a&gt;, consulté le 23 novembre.&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Licence&lt;/strong&gt;&amp;nbsp;: BSD à trois clauses (BSD-3-Clause), vérifiée dans le fichier LICENSE du dépôt (licence reconnue OSI)&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Activité&lt;/strong&gt;&amp;nbsp;: 41&amp;nbsp;848 étoiles, 8&amp;nbsp;529 forks, 150&amp;nbsp;948 commits, 1&amp;nbsp;041 issues et 1&amp;nbsp;331 pull requests ouvertes au 23 novembre, dernière version majeure PHP 8.6.0, étiquetée le 17 novembre 2026&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Qui&lt;/strong&gt;&amp;nbsp;: Le PHP Group, titulaire des droits avec Zend Technologies, et des contributeurs bénévoles ou rémunérés, dont ceux financés par la PHP Foundation&amp;nbsp;; premier commit du dépôt le 7 avril 1999&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;À savoir&lt;/strong&gt;&amp;nbsp;: Les nouveaux réglages de session ne s&#39;appliquent que si aucune configuration ne les fixe déjà&amp;nbsp;: une ligne explicite dans php.ini, l&#39;application ou le cadriciel garde l&#39;ancien comportement. Le passage à la 8.6 peut casser du code qui comptait sur l&#39;acceptation silencieuse des octets nuls.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-11-23.html?outil&amp;amp;utm_source=rss#outil&#34;&gt;Daily Technews n° 041, lundi 23 novembre 2026&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

@@ -5,10 +5,99 @@
   <id>https://ccak1.github.io/kiosque/daily-technews/</id>
   <link rel="self" type="application/atom+xml" href="https://ccak1.github.io/kiosque/daily-technews/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/?utm_source=rss"/>
-  <updated>2026-12-07T07:00:00+01:00</updated>
+  <updated>2026-12-08T07:00:00+01:00</updated>
   <author><name>Cyril Caritey</name></author>
   <icon>https://ccak1.github.io/kiosque/daily-technews/icone.png</icon>
   <logo>https://ccak1.github.io/kiosque/daily-technews/icone.png</logo>
+  <entry>
+    <author><name>Cyril Caritey</name></author>
+    <title>NHN Cloud déclare l&#39;intrusion d&#39;un attaquant dans le centre de données national d&#39;IA de Gwangju par une faille d&#39;un pilote de processeur graphique Nvidia</title>
+    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-08.html#a1</id>
+    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-08.html?a=1&amp;utm_source=rss#a1"/>
+    <published>2026-12-08T07:00:00+01:00</published>
+    <updated>2026-12-08T07:00:00+01:00</updated>
+    <category term="Corée du Sud"/>
+    <content type="html">
+&lt;p&gt;&lt;strong&gt;NHN Cloud, qui exploite le centre de données national d&#39;IA de Gwangju, en Corée du Sud, a annoncé le 6 décembre à ses clients une intrusion dans ses systèmes. Selon l&#39;entreprise, un attaquant est entré dans un environnement de conteneurs du centre en exploitant une vulnérabilité d&#39;un pilote de processeur graphique Nvidia, puis a installé un logiciel malveillant. NHN Cloud dit n&#39;avoir constaté à ce stade aucune fuite de données personnelles.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Selon l&#39;avis de l&#39;entreprise rapporté par Etnews et le Seoul Economic Daily, l&#39;attaque s&#39;est déroulée du 29 novembre au 5 décembre et NHN Cloud l&#39;a constatée le 5 décembre. Des logiciels malveillants ont été trouvés sur une partie des hyperviseurs, les couches logicielles qui font tourner les serveurs virtuels des clients, et des traces de communication vers l&#39;extérieur ont été relevées sur certains serveurs virtuels de clients. Le chemin exact de l&#39;intrusion, sa cause et l&#39;étendue des dégâts sont encore en cours d&#39;analyse, selon l&#39;entreprise.&lt;/p&gt;
+&lt;p&gt;NHN Cloud dit avoir bloqué les adresses IP de l&#39;attaquant, isolé les nœuds par lesquels il est passé et supprimé les droits d&#39;accès qu&#39;elle suppose dérobés. Elle a publié deux adresses IP externes liées à l&#39;attaque et demande à ses clients de vérifier dans leurs journaux s&#39;ils ont communiqué avec elles&amp;nbsp;; elle propose une analyse complémentaire à ceux qui en trouvent la trace. L&#39;incident a été déclaré à l&#39;agence coréenne de sécurité de l&#39;internet (KISA).&lt;/p&gt;
+&lt;p&gt;L&#39;entreprise ne nomme pas la vulnérabilité du pilote Nvidia exploitée, et les articles parus ne disent pas si un correctif existe. Selon le quotidien NewDaily, il s&#39;agit de la première intrusion déclarée dans le centre national d&#39;IA de Gwangju, qui loue de la puissance de calcul sur processeurs graphiques à des entreprises et à des organismes de recherche.&lt;/p&gt;
+&lt;p&gt;Selon Dailysecu, NHN Cloud a aussi signalé le 5 décembre une attaque par déni de service contre son offre d&#39;informatique en nuage réservée au secteur public, qui a coupé l&#39;accès pendant environ une heure cinquante dans la nuit du 4 au 5 décembre. Selon Boannews, une autre filiale du groupe NHN, l&#39;éditeur de logiciels de travail collaboratif NHN Dooray, avait subi en novembre une intrusion suivie d&#39;une fuite de documents et de données personnelles de clients.&lt;/p&gt;
+&lt;p&gt;Sources&amp;nbsp;: &lt;a href=&#34;https://www.etnews.com/20261207000050&#34;&gt;Etnews&lt;/a&gt;, &lt;a href=&#34;https://www.sedaily.com/article/20123433&#34;&gt;Seoul Economic Daily&lt;/a&gt;, &lt;a href=&#34;https://www.businesskorea.co.kr/news/articleView.html?idxno=283112&#34;&gt;BusinessKorea&lt;/a&gt;, &lt;a href=&#34;https://biz.newdaily.co.kr/site/data/html/2026/12/07/2026120750060.html&#34;&gt;NewDaily&lt;/a&gt;, &lt;a href=&#34;https://www.dailysecu.com/news/articleView.html?idxno=210011&#34;&gt;Dailysecu&lt;/a&gt;, &lt;a href=&#34;https://www.boannews.com/news/articleView.html?idxno=147808&#34;&gt;Boannews&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-08.html?a=1&amp;amp;utm_source=rss#a1&#34;&gt;Daily Technews n° 052, mardi 8 décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <author><name>Cyril Caritey</name></author>
+    <title>L&#39;opérateur portuaire sud-africain Transnet coupe le logiciel de cinq terminaux à conteneurs après la découverte d&#39;un programme malveillant</title>
+    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-08.html#a2</id>
+    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-08.html?a=2&amp;utm_source=rss#a2"/>
+    <published>2026-12-08T06:59:59+01:00</published>
+    <updated>2026-12-08T06:59:59+01:00</updated>
+    <category term="Afrique du Sud"/>
+    <content type="html">
+&lt;p&gt;Transnet Port Terminals, la branche de l&#39;entreprise publique sud-africaine Transnet qui exploite les terminaux portuaires du pays, a déclaré le 6 décembre un cas de force majeure après la détection, le vendredi 4 décembre dans l&#39;après-midi, d&#39;un logiciel malveillant dans l&#39;un des systèmes de ses terminaux à conteneurs. Selon Moneyweb, l&#39;entreprise a isolé les serveurs touchés et mis hors ligne Navis, le logiciel qui pilote le chargement et le déchargement des conteneurs, ce qui a perturbé cinq terminaux, dont ceux de Durban, du Cap et de Ngqura. Le terminal Durban Gateway, qui fonctionne sur un système séparé, n&#39;a pas été touché. Transnet dit qu&#39;aucune donnée de l&#39;entreprise n&#39;a été compromise selon ses dernières analyses. Selon TimesLIVE, le terminal à conteneurs de Durban (Pier 1) a repris son activité le lundi 7 décembre, premier d&#39;une remise en service par étapes, deux terminaux à la fois&amp;nbsp;; les accès des clients au système ne seront rétablis qu&#39;une fois tous les terminaux relancés. Selon Daily Maverick, une attaque par rançongiciel avait déjà arrêté les terminaux de Transnet en juillet 2021.&lt;/p&gt;
+&lt;p&gt;Sources&amp;nbsp;: &lt;a href=&#34;https://www.moneyweb.co.za/news/south-africa/transnet-declares-force-majeure-at-five-ports-after-cyber-incident/&#34;&gt;Moneyweb&lt;/a&gt;, &lt;a href=&#34;https://www.timeslive.co.za/news/south-africa/2026-12-07-transnet-begins-restoring-port-operations-after-cyberattack-disruption/&#34;&gt;TimesLIVE&lt;/a&gt;, &lt;a href=&#34;https://www.dailymaverick.co.za/article/2026-12-07-ports-cyberattack-and-how-troubled-durban-terminal-dodged-the-bullet-almost/&#34;&gt;Daily Maverick&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-08.html?a=2&amp;amp;utm_source=rss#a2&#34;&gt;Daily Technews n° 052, mardi 8 décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <author><name>Cyril Caritey</name></author>
+    <title>La clinique Bizet, à Paris, annule près de 150 opérations après une attaque informatique avec demande de rançon</title>
+    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-08.html#a3</id>
+    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-08.html?a=3&amp;utm_source=rss#a3"/>
+    <published>2026-12-08T06:59:58+01:00</published>
+    <updated>2026-12-08T06:59:58+01:00</updated>
+    <category term="France"/>
+    <content type="html">
+&lt;p&gt;La clinique Bizet, établissement privé du 16e arrondissement de Paris, a été touchée dans la nuit du dimanche 6 au lundi 7 décembre par une attaque informatique avec demande de rançon, selon franceinfo, qui cite Radio France. Les logiciels utilisés par les soignants et la téléphonie étaient encore inaccessibles lundi à la mi-journée. Toutes les opérations programmées, près de 150, ont été annulées par précaution&amp;nbsp;; les patients ont été prévenus par leur médecin et ceux dont l&#39;intervention ne pouvait pas être repoussée ont été transférés vers d&#39;autres établissements. Selon Quartz, la clinique a ouvert une cellule de crise et ne savait pas encore si ses sauvegardes permettaient de restaurer ses systèmes&amp;nbsp;; le montant de la rançon n&#39;a pas été communiqué et l&#39;attaque n&#39;avait pas été revendiquée lundi. La clinique appartient au groupe Hexagone Santé Paris. Selon Le Big Data, aucun vol de données de patients n&#39;avait été signalé lundi. L&#39;attaque survient moins d&#39;une semaine après la confirmation par le CHU de Bordeaux de la publication des données de santé de près de quatre millions de personnes.&lt;/p&gt;
+&lt;p&gt;Sources&amp;nbsp;: &lt;a href=&#34;https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/info-radio-france-une-clinique-privee-parisienne-victime-d-une-cyberattaque-pres-de-150-operations-annulees_8318238.html&#34;&gt;franceinfo&lt;/a&gt;, &lt;a href=&#34;https://fr.qz.com/clinique-bizet-paris-cyberattaque-operations-annulees-120726&#34;&gt;Quartz&lt;/a&gt;, &lt;a href=&#34;https://www.lebigdata.fr/une-cyberattaque-paralyse-une-clinique-parisienne-pres-de-150-operations-annulees&#34;&gt;Le Big Data&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-08.html?a=3&amp;amp;utm_source=rss#a3&#34;&gt;Daily Technews n° 052, mardi 8 décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <author><name>Cyril Caritey</name></author>
+    <title>Taïwan envisage d&#39;étendre ses contrôles à l&#39;exportation de puces avancées après des soupçons de serveurs Nvidia détournés vers la Chine</title>
+    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-08.html#a4</id>
+    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-08.html?a=4&amp;utm_source=rss#a4"/>
+    <published>2026-12-08T06:59:57+01:00</published>
+    <updated>2026-12-08T06:59:57+01:00</updated>
+    <category term="Taïwan"/>
+    <content type="html">
+&lt;p&gt;Le ministère taïwanais de l&#39;Économie a annoncé le 6 décembre étudier un élargissement des contrôles à l&#39;exportation sur les puces avancées et d&#39;autres technologies, selon le Taipei Times. Il invoque l&#39;accord commercial réciproque signé entre Taïwan et les États-Unis et les pouvoirs que lui donne la loi taïwanaise sur le commerce, et dit avoir commencé à consulter les industriels. Le ministère dit surveiller l&#39;expédition illégale vers la Chine, par des pays tiers, de serveurs d&#39;IA haut de gamme et coopérer avec les États-Unis sur ces dossiers. Selon DigiTimes, l&#39;annonce suit des soupçons de transbordement de puces et de serveurs Nvidia vers la Chine&amp;nbsp;; Nvidia a indiqué le 4 décembre réexaminer «&amp;nbsp;certaines expéditions de produits contrôlés à Taïwan&amp;nbsp;». Le ministère n&#39;a précisé ni les familles de produits visées, ni les destinations, ni le calendrier. Selon SBS, l&#39;objectif affiché est d&#39;aligner les règles taïwanaises sur les restrictions américaines visant la Chine.&lt;/p&gt;
+&lt;p&gt;Sources&amp;nbsp;: &lt;a href=&#34;https://www.taipeitimes.com/News/front/archives/2026/12/07/2003869007&#34;&gt;Taipei Times&lt;/a&gt;, &lt;a href=&#34;https://www.digitimes.com/news/a20261208PD204/taiwan-nvidia-high-end-chips-technology.html&#34;&gt;DigiTimes&lt;/a&gt;, &lt;a href=&#34;https://news.sbs.co.kr/english/article.do?news_id=N1008881530&#34;&gt;SBS&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-08.html?a=4&amp;amp;utm_source=rss#a4&#34;&gt;Daily Technews n° 052, mardi 8 décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <author><name>Cyril Caritey</name></author>
+    <title>Le service Have I Been Pwned compte 273,9 millions d&#39;adresses électroniques dans les données volées à DoorDash</title>
+    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-08.html#a5</id>
+    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-08.html?a=5&amp;utm_source=rss#a5"/>
+    <published>2026-12-08T06:59:56+01:00</published>
+    <updated>2026-12-08T06:59:56+01:00</updated>
+    <category term="États-Unis"/>
+    <content type="html">
+&lt;p&gt;Have I Been Pwned, le service qui permet de vérifier si une adresse électronique figure dans une fuite de données, a recensé 273,9 millions d&#39;adresses uniques dans les données dérobées à DoorDash, la plateforme américaine de livraison de repas, selon The Register le 7 décembre. DoorDash, qui n&#39;a pas donné de nombre de personnes concernées, avait annoncé début décembre que des attaquants avaient utilisé des outils d&#39;IA automatisés pour exploiter une vulnérabilité de ses systèmes. Selon Engadget, l&#39;intrusion a duré du 22 octobre au 25 novembre. Les données comprennent des noms, des adresses électroniques, des numéros de téléphone et des adresses de livraison&amp;nbsp;; selon l&#39;entreprise, aucun mot de passe, numéro de carte bancaire ni coordonnée bancaire complète n&#39;a été pris. DoorDash dit avoir coupé l&#39;accès des attaquants, corrigé les systèmes touchés et prévenu directement les personnes concernées. Selon Tom&#39;s Guide, Troy Hunt, le créateur de Have I Been Pwned, a indiqué que des membres de sa famille figuraient dans les données sans avoir reçu de notification. L&#39;identité des attaquants n&#39;est pas connue.&lt;/p&gt;
+&lt;p&gt;Sources&amp;nbsp;: &lt;a href=&#34;https://www.theregister.com/security/2026/12/07/doordash-data-haul-tops-273m-email-addresses/5314992&#34;&gt;The Register&lt;/a&gt;, &lt;a href=&#34;https://www.engadget.com/2338477/last-weeks-doordash-data-breach-reportedly-impacted-more-than-273-million-people/&#34;&gt;Engadget&lt;/a&gt;, &lt;a href=&#34;https://www.tomsguide.com/computing/online-security/doordash-suffers-massive-data-breach-in-ai-powered-cyberattack-273-million-users-exposed&#34;&gt;Tom&#39;s Guide&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-08.html?a=5&amp;amp;utm_source=rss#a5&#34;&gt;Daily Technews n° 052, mardi 8 décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <author><name>Cyril Caritey</name></author>
+    <title>L&#39;outil open source du jour : Transformers, la bibliothèque de Hugging Face qui charge et fait tourner les modèles d&#39;IA publiés en poids ouverts</title>
+    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-08.html#outil</id>
+    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-08.html?outil&amp;utm_source=rss#outil"/>
+    <published>2026-12-08T06:59:55+01:00</published>
+    <updated>2026-12-08T06:59:55+01:00</updated>
+    <category term="L&#39;outil open source du jour"/>
+    <content type="html">
+&lt;p&gt;Transformers est une bibliothèque Python qui fournit le code de centaines d&#39;architectures de modèles d&#39;IA (texte, image, son, vidéo) et des fonctions pour les télécharger depuis le Hugging Face Hub, les exécuter, les affiner et les exporter. Elle sert aussi de définition de référence des modèles pour d&#39;autres outils, comme le moteur d&#39;inférence vLLM, dont les tests sont lancés contre elle.&lt;/p&gt;
+&lt;p&gt;La version 5.27.0 a été publiée le 7 décembre 2026. Elle ajoute un second modèle de reconnaissance vocale de Cohere (intitulé «&amp;nbsp;Cohere ASR v2&amp;nbsp;» dans la modification), corrige le déchargement sur processeur et sur disque des modèles Qwen4 d&#39;Alibaba et de Molmo3, et modifie le choix par défaut du calcul des modèles à experts. Les modifications signalées comme incompatibles avec les versions précédentes portent notamment sur le nommage des modèles Granite Docling et sur une erreur désormais levée quand Flash Attention ignorerait un masque.&lt;/p&gt;
+&lt;p&gt;Dépôt&amp;nbsp;: &lt;a href=&#34;https://github.com/huggingface/transformers&#34;&gt;github.com/huggingface/transformers&lt;/a&gt;, consulté le 8 décembre.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Licence&lt;/strong&gt;&amp;nbsp;: Apache 2.0, vérifiée dans le fichier LICENSE du dépôt, licence reconnue OSI&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Activité&lt;/strong&gt;&amp;nbsp;: 25&amp;nbsp;263 commits au 8 décembre, dont 46 entre les versions 5.26.0 (4 décembre) et 5.27.0 (7 décembre 2026), signés par 25 auteurs, relevés dans le dépôt Git&amp;nbsp;; étoiles, forks, issues et pull requests ouvertes non relevés, l&#39;API de GitHub refusant les requêtes de l&#39;outil de fabrication ce jour&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Qui&lt;/strong&gt;&amp;nbsp;: Hugging Face, société franco-américaine fondée en 2016, qui emploie les mainteneurs principaux&amp;nbsp;; premier commit en octobre 2018, contributions extérieures acceptées&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;À savoir&lt;/strong&gt;&amp;nbsp;: Huit versions, correctifs compris, ont été publiées entre le 6 novembre et le 7 décembre, et plusieurs versions récentes contiennent des changements incompatibles signalés par l&#39;équipe. La bibliothèque est liée au Hugging Face Hub, service d&#39;une entreprise privée, pour le téléchargement des modèles. La licence des modèles chargés est propre à chaque modèle et ne découle pas de celle de la bibliothèque.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-08.html?outil&amp;amp;utm_source=rss#outil&#34;&gt;Daily Technews n° 052, mardi 8 décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <author><name>Cyril Caritey</name></author>
     <title>LGES, filiale du groupe LG, arrête la production de toutes ses usines de batteries dans le monde après une cyberattaque</title>
@@ -780,94 +869,5 @@
 &lt;li&gt;&lt;strong&gt;À savoir&lt;/strong&gt;&amp;nbsp;: Version destinée aux premiers testeurs&amp;nbsp;: certains sites ne fonctionnent pas et le navigateur plante parfois, selon l&#39;annonce, qui précise ne faire «&amp;nbsp;aucune promesse sur la sécurité&amp;nbsp;» à ce stade. Pas de version Windows. Le projet annonce l&#39;absence de revenus tirés des utilisateurs (pas d&#39;accord de moteur de recherche par défaut).&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-11-25.html?outil&amp;amp;utm_source=rss#outil&#34;&gt;Daily Technews n° 043, mercredi 25 novembre 2026&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <author><name>Cyril Caritey</name></author>
-    <title>Le CHU de la Guadeloupe travaille sur papier après une cyberattaque qui a chiffré ses bases de données</title>
-    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-11-24.html#a1</id>
-    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-11-24.html?a=1&amp;utm_source=rss#a1"/>
-    <published>2026-11-24T07:00:00+01:00</published>
-    <updated>2026-11-24T07:00:00+01:00</updated>
-    <category term="France"/>
-    <content type="html">
-&lt;p&gt;&lt;strong&gt;Le centre hospitalier universitaire de la Guadeloupe a déclenché son plan blanc le dimanche 22 novembre, après une cyberattaque survenue dans la nuit du samedi 21 au dimanche 22 novembre. Des bases de données ont été chiffrées, et le réseau, les logiciels et la téléphonie fixe de l&#39;hôpital ne fonctionnent plus. Les opérations, les examens d&#39;imagerie et les consultations non urgentes sont déprogrammés jusqu&#39;au 27 novembre, selon Next.&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Les soignants sont revenus aux dossiers papier, avec des coursiers entre les services, selon Clubic. Seuls les smartphones personnels fonctionnent&amp;nbsp;: les agents se sont échangé leurs numéros sur papier, selon Guadeloupe La 1ère. Le Samu n&#39;est pas touché&amp;nbsp;; les urgences restent ouvertes pour les urgences vitales, après un appel au 15. Cette semaine, l&#39;hôpital se concentre sur les urgences et les patients déjà hospitalisés. Un numéro vert, le 0590&amp;nbsp;360&amp;nbsp;360, renseigne les patients sur les rendez-vous annulés ou maintenus.&lt;/p&gt;
-&lt;p&gt;Le site historique de Chauvel, aux Abymes, est le plus touché, car son système informatique est plus ancien, selon La 1ère. Le nouveau site de Belle-Plaine, construit après l&#39;incendie de novembre 2017 et vers lequel le CHU transfère ses services depuis avril, l&#39;est moins. Le service informatique a coupé tout le réseau pour arrêter la propagation, et les autres hôpitaux de l&#39;île ont reçu la consigne de ne pas s&#39;y connecter. Le transfert des urgences pédiatriques vers Belle-Plaine est maintenu à partir de 0 h 01 le 24 novembre&amp;nbsp;; les urgences adultes restent à Chauvel jusqu&#39;en janvier 2027.&lt;/p&gt;
-&lt;p&gt;Selon le directeur général, Éric Guyader, les attaquants seraient passés par un prestataire informatique de l&#39;hôpital, lui-même piraté quelques mois plus tôt, qui détient des adresses d&#39;accès à distance et des mots de passe pour intervenir au CHU. Le prestataire n&#39;est pas nommé, et cette piste n&#39;est pas confirmée. L&#39;ANSSI «&amp;nbsp;confirme la gravité de l&#39;attaque&amp;nbsp;», selon Éric Guyader, cité par Clubic. Les équipes de cybersécurité d&#39;Orange assistent l&#39;hôpital, et la section cybercriminalité du parquet de Paris a ouvert une enquête le lundi 23 novembre, selon La 1ère.&lt;/p&gt;
-&lt;p&gt;Le directeur s&#39;attend à une demande de rançon, probablement liée à un rançongiciel, et dit que l&#39;hôpital ne paiera pas. Au moment des publications, aucune demande ni revendication n&#39;avait été reçue, et le CHU ne savait pas si des données de santé des patients avaient été copiées avant le chiffrement. Aucun délai de retour à la normale n&#39;est donné&amp;nbsp;; un diagnostic complet est attendu en fin de semaine. C&#39;est la première intrusion de ce type au CHU, selon La 1ère. Les établissements de santé français ont déclaré 764 incidents de sécurité en 2025, selon les chiffres du CERT Santé cités par Clubic.&lt;/p&gt;
-&lt;p&gt;Information des 22 et 23 novembre. Sources&amp;nbsp;: &lt;a href=&#34;https://la1ere.franceinfo.fr/guadeloupe/cyberattaque-au-chu-de-la-guadeloupe-l-impact-est-majeur-alors-que-medecins-et-agents-fonctionnent-en-mode-degrade-1760855.html&#34;&gt;Guadeloupe La 1ère&lt;/a&gt;, &lt;a href=&#34;https://www.clubic.com/actualite-640504-guadeloupe-le-chu-frappe-par-une-cyberattaque-massive-le-plan-blanc-declenche.html&#34;&gt;Clubic&lt;/a&gt;, &lt;a href=&#34;https://next.ink/brief-article/le-chu-de-guadeloupe-est-paralyse-par-une-cyberattaque/&#34;&gt;Next&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-11-24.html?a=1&amp;amp;utm_source=rss#a1&#34;&gt;Daily Technews n° 042, mardi 24 novembre 2026&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <author><name>Cyril Caritey</name></author>
-    <title>Anthropic lance Claude Ship, des agents qui relisent, corrigent et approuvent les pull requests sur GitHub</title>
-    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-11-24.html#a2</id>
-    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-11-24.html?a=2&amp;utm_source=rss#a2"/>
-    <published>2026-11-24T06:59:59+01:00</published>
-    <updated>2026-11-24T06:59:59+01:00</updated>
-    <category term="États-Unis"/>
-    <content type="html">
-&lt;p&gt;Anthropic a présenté le lundi 23 novembre Claude Ship, un ensemble de trois agents qui prennent en charge une pull request de la relecture à la décision de fusion. Code Review, déjà disponible, relit les modifications sous plusieurs angles et publie ses constats sur la pull request. PR Steward, en bêta, corrige les tests d&#39;intégration continue en échec, les conflits de fusion et les remarques de relecture, puis indique après chaque envoi ce qu&#39;il a modifié et comment l&#39;annuler&amp;nbsp;; il ne peut ni approuver ni fusionner. Claude Approvals, en bêta, applique une politique d&#39;approbation que l&#39;équipe rédige en langage naturel dans un fichier du dépôt&amp;nbsp;: il peut approuver seul les changements courants ou exiger un humain. Anthropic conseille de le lancer d&#39;abord en mode observation. La commande /ship de Claude Code pousse le code, ouvre la pull request, lance la relecture et traite les retours. Le service est réservé aux offres Team et Enterprise et aux dépôts GitHub, et il n&#39;est pas proposé aux organisations sous contrat de non-conservation des données ou de conformité HIPAA. Il est facturé à la consommation de jetons, avec des plafonds de dépense. Anthropic écrit que Claude Ship «&amp;nbsp;peut manquer des bugs, des failles de sécurité ou d&#39;autres problèmes&amp;nbsp;». Selon l&#39;entreprise, dans son équipe Claude Code, le nombre de pull requests fusionnées a plus que doublé de juin à septembre et la part de pull requests annulées a baissé de plus de 40&amp;nbsp;%&amp;nbsp;; ces chiffres ne sont pas vérifiés par un tiers.&lt;/p&gt;
-&lt;p&gt;Information du 23 novembre. Sources&amp;nbsp;: &lt;a href=&#34;https://claude.com/resources/articles/introducing-claude-ship&#34;&gt;Anthropic&lt;/a&gt;, &lt;a href=&#34;https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/&#34;&gt;TechCrunch&lt;/a&gt;, &lt;a href=&#34;https://9to5mac.com/2026/11/23/anthropic-launches-new-claude-ship-feature-for-builders/&#34;&gt;9to5Mac&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-11-24.html?a=2&amp;amp;utm_source=rss#a2&#34;&gt;Daily Technews n° 042, mardi 24 novembre 2026&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <author><name>Cyril Caritey</name></author>
-    <title>Une faille critique des passerelles Cisco Expressway en cluster est exploitée pour exécuter des commandes avec les droits root</title>
-    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-11-24.html#a3</id>
-    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-11-24.html?a=3&amp;utm_source=rss#a3"/>
-    <published>2026-11-24T06:59:58+01:00</published>
-    <updated>2026-11-24T06:59:58+01:00</updated>
-    <category term="Sécurité"/>
-    <content type="html">
-&lt;p&gt;La faille CVE-2026-76466, notée 9,8 sur 10, touche les passerelles de visioconférence Cisco Expressway-C et Expressway-E, physiques ou virtuelles, configurées en cluster. Elle vient de cookies persistants et d&#39;une validation insuffisante des certificats clients quand le mode «&amp;nbsp;TLS Verify&amp;nbsp;» est activé pour le clustering&amp;nbsp;: un attaquant sans identifiants, avec un accès réseau, peut appeler des fonctions à distance et exécuter des commandes avec les droits root, selon l&#39;avis de Cisco. Cisco l&#39;a publié le 21 octobre avec la version corrigée X15.5.20&amp;nbsp;; les versions X15.5.3 et antérieures sont vulnérables, et celles de la branche X14 doivent migrer. Il n&#39;existe pas de contournement. L&#39;agence américaine CISA a ajouté la faille à son catalogue des failles exploitées le 20 novembre. La société de sécurité F6 a confirmé des attaques et publié des indicateurs, selon heise&amp;nbsp;: après la publication d&#39;un code d&#39;exploitation, des attaquants ont compromis deux appareils exposés sur Internet puis deux nœuds internes, et préparé des scripts Python pour atteindre d&#39;autres machines du réseau (SMB, SQL Server, WinRM) et chercher des identifiants dans des dépôts GitLab, selon The Register. Une attaque réussie laisse l&#39;entrée «&amp;nbsp;nodeup &#39;wombat@127.0.0.1&#39;&amp;nbsp;» dans le journal erlang.log. En attendant la mise à jour, F6 recommande de réserver les ports TCP 4371 et 4372 aux nœuds du cluster. Cisco a mis à jour son avis le 23 novembre pour mentionner l&#39;inscription au catalogue de la CISA, en précisant ne pas avoir de preuve directe d&#39;exploitation.&lt;/p&gt;
-&lt;p&gt;Information du 23 novembre. Sources&amp;nbsp;: &lt;a href=&#34;https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-vcs-static-cred-hr7EWZ8t&#34;&gt;Cisco&lt;/a&gt;, &lt;a href=&#34;https://www.theregister.com/security/2026/11/23/critical-cisco-remote-code-execution-bug-under-attack/5311722&#34;&gt;The Register&lt;/a&gt;, &lt;a href=&#34;https://www.heise.de/news/Warnung-vor-Angriffen-auf-Cisco-Expressway-und-SAP-NetWeaver-11534049.html&#34;&gt;heise&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-11-24.html?a=3&amp;amp;utm_source=rss#a3&#34;&gt;Daily Technews n° 042, mardi 24 novembre 2026&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <author><name>Cyril Caritey</name></author>
-    <title>Les États-Unis inscrivent sur leur liste noire commerciale Megaspeed, loueur de puces Nvidia soupçonné de détournement vers la Chine</title>
-    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-11-24.html#a4</id>
-    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-11-24.html?a=4&amp;utm_source=rss#a4"/>
-    <published>2026-11-24T06:59:57+01:00</published>
-    <updated>2026-11-24T06:59:57+01:00</updated>
-    <category term="États-Unis, Asie"/>
-    <content type="html">
-&lt;p&gt;Le Bureau of Industry and Security, au département américain du Commerce, a rendu publique le lundi 23 novembre une règle qui ajoute sept entreprises à l&#39;Entity List&amp;nbsp;: MSFusion, PT Megaspeed International et Speedmatrix en Malaisie, trois sociétés à Singapour, dont Megaspeed International et Swiftdata, et Megaspeed (Thailand) en Thaïlande. Le texte invoque un «&amp;nbsp;risque important&amp;nbsp;» que ces entreprises participent au détournement de matériel de calcul avancé vers des utilisateurs ou des usages non autorisés. Toute exportation de biens soumis à la réglementation américaine vers elles exige désormais une licence, examinée avec une présomption de refus&amp;nbsp;; les envois déjà en route ont 30 jours pour arriver. Selon heise, Megaspeed installe des puces d&#39;IA dans des centres de données et loue leur puissance de calcul, notamment à des clients chinois. Nvidia lui a vendu des processeurs à partir de juin 2024 et a cessé en juin 2025&amp;nbsp;; le département de la Justice enquête sur une possible contrebande de puces vers la Chine, et Megaspeed dit avoir lancé une enquête interne. Le secrétaire au Trésor, Scott Bessent, a déclaré que le Trésor, le Pentagone, le département d&#39;État et le représentant au Commerce soutenaient cette inscription depuis des mois, selon Semafor. Le même jour, le conseil d&#39;administration de Nvidia a rappelé Jensen Huang à sa direction&amp;nbsp;; il avait démissionné moins de deux semaines plus tôt après des questions sur sa relation avec Alice Huang, cofondatrice de Megaspeed, qui dit avoir quitté l&#39;entreprise fin août 2025. Les services de renseignement américains la soupçonnent de travailler pour un service chinois, ce que Pékin dément, selon heise.&lt;/p&gt;
-&lt;p&gt;Information du 23 novembre. Sources&amp;nbsp;: &lt;a href=&#34;https://public-inspection.federalregister.gov/2026-23999.pdf&#34;&gt;Bureau of Industry and Security (Federal Register)&lt;/a&gt;, &lt;a href=&#34;https://www.semafor.com/article/11/23/2026/commerce-to-add-megaspeed-to-trade-blacklist&#34;&gt;Semafor&lt;/a&gt;, &lt;a href=&#34;https://www.heise.de/news/Nvidia-Affaere-USA-verhaengen-Handelsverbot-ueber-Megaspeed-11535434.html&#34;&gt;heise&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-11-24.html?a=4&amp;amp;utm_source=rss#a4&#34;&gt;Daily Technews n° 042, mardi 24 novembre 2026&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <author><name>Cyril Caritey</name></author>
-    <title>Amazon rachète à l&#39;israélien Decart son logiciel d&#39;optimisation des puces d&#39;IA et recrute ses fondateurs</title>
-    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-11-24.html#a5</id>
-    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-11-24.html?a=5&amp;utm_source=rss#a5"/>
-    <published>2026-11-24T06:59:56+01:00</published>
-    <updated>2026-11-24T06:59:56+01:00</updated>
-    <category term="États-Unis, Israël"/>
-    <content type="html">
-&lt;p&gt;Amazon a annoncé le lundi 23 novembre un accord pour acquérir le Decart Optimization Stack, la technologie de la jeune entreprise israélienne Decart, et recruter ses trois cofondateurs, Dean Leitersdorf, Orian Leitersdorf et Moshe Shalev, avec leurs chercheurs et ingénieurs. Le logiciel se place entre le modèle d&#39;IA et la puce&amp;nbsp;: il ajuste les noyaux de calcul, les compilateurs et les environnements d&#39;exécution au matériel pour occuper en permanence chaque cœur de calcul, et fonctionne sur les GPU de Nvidia, les TPU de Google et les puces Trainium d&#39;Amazon, selon The Register. Amazon dit vouloir améliorer l&#39;inférence et les performances de ses propres puces, Graviton et Trainium&amp;nbsp;; l&#39;accord passe par Annapurna Labs, sa filiale de conception de puces, selon GeekWire. Amazon n&#39;a pas donné de montant. Bloomberg l&#39;estime à environ 7,5 milliards de dollars, d&#39;après une source proche du dossier. Selon le quotidien israélien Globes, cité par GeekWire, les fondateurs, qui détiennent environ 64&amp;nbsp;% de Decart, s&#39;engagent à rester cinq ans chez Amazon et pourraient toucher environ 4,8 milliards de dollars. Les modèles de Decart, Lucy pour la vidéo en direct et Oasis pour les mondes virtuels, ne font pas partie de l&#39;accord, selon un porte-parole d&#39;Amazon cité par The Register. Anthropic avait négocié le rachat de Decart pour environ 6 milliards de dollars en août avant d&#39;y renoncer en septembre, selon Bloomberg. L&#39;opération doit être autorisée par les régulateurs.&lt;/p&gt;
-&lt;p&gt;Information du 23 novembre. Sources&amp;nbsp;: &lt;a href=&#34;https://www.aboutamazon.com/news/company-news/amazon-decart-ai-optimization&#34;&gt;Amazon&lt;/a&gt;, &lt;a href=&#34;https://www.theregister.com/ai-and-ml/2026/11/23/amazon-scoops-up-ai-accelerator-tech-to-keep-chips-busy-at-all-times/5311754&#34;&gt;The Register&lt;/a&gt;, &lt;a href=&#34;https://www.geekwire.com/2026/amazon-is-buying-decarts-ai-chip-software-for-a-reported-7-5b-and-bringing-its-founders-aboard/&#34;&gt;GeekWire&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-11-24.html?a=5&amp;amp;utm_source=rss#a5&#34;&gt;Daily Technews n° 042, mardi 24 novembre 2026&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <author><name>Cyril Caritey</name></author>
-    <title>L&#39;outil open source du jour : Cisco et OpenAI publient Shirudo, qui bloque une faille dans le noyau Linux en attendant le correctif</title>
-    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-11-24.html#outil</id>
-    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-11-24.html?outil&amp;utm_source=rss#outil"/>
-    <published>2026-11-24T06:59:55+01:00</published>
-    <updated>2026-11-24T06:59:55+01:00</updated>
-    <category term="L&#39;outil open source du jour"/>
-    <content type="html">
-&lt;p&gt;Shirudo est un logiciel de sécurité pour Linux publié le lundi 23 novembre par Cisco et OpenAI. Il applique des protections ciblées, appelées «&amp;nbsp;shields&amp;nbsp;» ou «&amp;nbsp;upatches&amp;nbsp;», qui bloquent le chemin d&#39;exploitation d&#39;une faille sur un système en marche, sans redémarrage, le temps que le correctif soit déployé. Les protections sont des programmes eBPF, une technologie qui exécute de petits programmes isolés dans le noyau Linux, ou des agents Java. Elles sont signées, distribuées par un registre de conteneurs OCI, vérifiées par le noyau avant chargement, et une puce TPM garde une trace vérifiable de celles qui ont été chargées ou retirées. Les équipes peuvent observer l&#39;effet d&#39;une protection avant de l&#39;activer. Le projet dérive de Tetragon, outil eBPF d&#39;Isovalent, société rachetée par Cisco, réécrit pour être piloté par des agents d&#39;IA.&lt;/p&gt;
-&lt;p&gt;Dans la démonstration publiée par les deux entreprises, l&#39;agent Codex d&#39;OpenAI a écrit une protection contre Java4Shell, la faille du décodeur Base64 de Java révélée le 18 novembre&amp;nbsp;: elle ajoute un contrôle des entrées à la fonction de décodage et a été attachée à un Elasticsearch 9.5.5 en cours d&#39;exécution, qui a rejeté l&#39;entrée malveillante sans interruption de service. OpenAI précise que ce test était contrôlé et ne donne pas de mesures détaillées.&lt;/p&gt;
-&lt;p&gt;Dépôt&amp;nbsp;: &lt;a href=&#34;https://github.com/shirudo-dev/shirudo&#34;&gt;github.com/shirudo-dev/shirudo&lt;/a&gt;, consulté le 24 novembre.&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Licence&lt;/strong&gt;&amp;nbsp;: BSD à deux clauses (BSD-2-Clause), vérifiée dans le fichier LICENSE du dépôt (licence reconnue OSI)&amp;nbsp;; les programmes BPF sont sous double licence BSD et GPL, selon OpenAI&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Activité&lt;/strong&gt;&amp;nbsp;: 170 étoiles, 12 forks, 1&amp;nbsp;769 commits, 37 issues et 19 pull requests ouvertes au 24 novembre&amp;nbsp;; aucune version stable, seulement des étiquettes de test&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Qui&lt;/strong&gt;&amp;nbsp;: Cisco, par son équipe Isovalent (annonce signée Thomas Graf, cocréateur de Cilium, et Liz Rice), et OpenAI&amp;nbsp;; premier commit du dépôt le 18 octobre 2026&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;À savoir&lt;/strong&gt;&amp;nbsp;: Le dépôt se déclare en préversion. En production, il faut un noyau Linux avec les correctifs propres au projet et une puce TPM 2.0. Les tests complets tournent sur x86-64, la validation sur riscv64 n&#39;est pas faite. Les deux entreprises prévoient qu&#39;un humain valide chaque protection écrite par un agent avant sa mise en production, selon The Register.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-11-24.html?outil&amp;amp;utm_source=rss#outil&#34;&gt;Daily Technews n° 042, mardi 24 novembre 2026&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

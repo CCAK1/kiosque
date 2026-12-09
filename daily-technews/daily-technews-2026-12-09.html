@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daily Technews, édition du 9 décembre 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@500;700&family=Abril+Fatface&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --paper: #E9E9E6;
+    --ink: #141414;
+    --muted: #5C5C59;
+    --hair: #B9B9B4;
+    --accent-rule: #141414;
+    --accent: #B3243F;
+    --band-bg: #141414;
+    --band-ink: #E9E9E6;
+    --mast: "Archivo Black", "Arial Black", Impact, sans-serif;
+    --grot: "Space Grotesk", "Helvetica Neue", Arial, sans-serif;
+    --didone: "Abril Fatface", "Bodoni 72", Didot, Georgia, serif;
+    --text: "Source Serif 4", Georgia, "Times New Roman", serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --paper: #161616; --ink: #ECECE8; --muted: #A3A39E; --hair: #3A3A37;
+      --accent-rule: #ECECE8; --accent: #F08CA0; --band-bg: #ECECE8; --band-ink: #161616;
+    }
+  }
+  :root[data-theme="dark"] {
+    --paper: #161616; --ink: #ECECE8; --muted: #A3A39E; --hair: #3A3A37;
+    --accent-rule: #ECECE8; --accent: #F08CA0; --band-bg: #ECECE8; --band-ink: #161616;
+  }
+
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--text); font-size: 1.1875rem; line-height: 1.62; }
+  .page { max-width: 1180px; margin: 0 auto; padding: 1rem 1.125rem 0; }
+
+  a { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+  a:hover { color: var(--accent); }
+  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+  /* Manchette */
+  .topline { display: flex; justify-content: flex-end; align-items: baseline; gap: 1rem; }
+  .issue { font-family: var(--didone); font-size: 1.75rem; line-height: 1; }
+  .price { font-family: var(--grot); font-weight: 700; font-size: 1.125rem; line-height: 1; margin: 0; }
+  .title {
+    font-family: var(--mast); font-weight: 400; text-transform: uppercase;
+    font-size: clamp(2.4rem, 13vw, 5.4rem); line-height: .88; letter-spacing: -.02em;
+    margin: .35rem 0 .6rem;
+  }
+  .title span { display: block; }
+  .dateline {
+    border-top: 2px solid var(--ink); padding: .55rem 0 0;
+    font-family: var(--text); font-size: .8125rem; letter-spacing: .14em; text-transform: uppercase;
+  }
+
+  /* Sommaire */
+  .contents {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 1rem 1.25rem;
+    margin: 1.1rem 0 0; padding: .9rem 0 1rem;
+    border-top: 1px solid var(--accent-rule); border-bottom: 1px solid var(--accent-rule);
+  }
+  .contents a { text-decoration: none; display: block; }
+  .contents .num { font-family: var(--grot); font-weight: 700; font-size: 1.0625rem; display: block; line-height: 1.1; }
+  .contents .what { font-family: var(--text); font-size: .875rem; line-height: 1.3; color: var(--muted); display: block; margin-top: .2rem; }
+  .contents a:hover .what { color: var(--accent); }
+
+  /* Rubriques et titres */
+  .zone, .tool-head {
+    font-family: var(--grot); font-weight: 500; font-size: .75rem; letter-spacing: .22em; text-transform: uppercase;
+    color: var(--muted); margin: 0 0 .6rem;
+  }
+  h2, h3 { font-family: var(--grot); font-weight: 700; letter-spacing: -.02em; margin: 0; }
+
+  main { display: block; }
+  .lead { padding: 1.6rem 0 1.8rem; border-bottom: 1px solid var(--ink); }
+  .lead h2 { font-size: clamp(2rem, 6.4vw, 3.1rem); line-height: 1.02; }
+  .lead .deck { font-size: 1.3125rem; line-height: 1.42; margin: .9rem 0 1.2rem; }
+  .lead .body p { margin: 0 0 1rem; }
+  .lead .body p:last-child { margin-bottom: 0; }
+
+  .meta { font-size: .9375rem; font-style: italic; color: var(--muted); margin: 1rem 0 0; line-height: 1.5; }
+
+  .briefs { display: block; }
+  .brief { padding: 1.5rem 0; border-bottom: 1px solid var(--hair); }
+  .brief h3 { font-size: 1.5rem; line-height: 1.08; margin-bottom: .65rem; }
+  .brief p:not(.zone):not(.meta) { margin: 0; font-size: 1.125rem; line-height: 1.6; }
+  .brief p.meta, .tool p.meta { font-size: .9375rem; line-height: 1.5; margin-top: 1rem; }
+
+  /* Outil */
+  .tool { padding: 1.6rem 0 2rem; }
+  .tool h2 { font-size: clamp(1.75rem, 5vw, 2.5rem); line-height: 1.04; margin-bottom: .8rem; }
+  .tool-grid { display: grid; grid-template-columns: 1fr; gap: 1.25rem; }
+  .tool p { margin: 0 0 .9rem; }
+  dl.facts { margin: 0; border-top: 1px solid var(--hair); }
+  dl.facts div { display: grid; grid-template-columns: 6.5rem 1fr; gap: .75rem; padding: .6rem 0; border-bottom: 1px solid var(--hair); }
+  dl.facts dt { font-family: var(--grot); font-weight: 700; font-size: 1rem; }
+  dl.facts dd { margin: 0; font-size: 1.0625rem; line-height: 1.45; }
+
+  /* Bandeau de pied */
+  .band { background: var(--band-bg); color: var(--band-ink); margin: 0 -1.125rem; padding: .7rem 1.125rem; font-family: var(--grot); font-size: .75rem; letter-spacing: .04em; }
+
+  @media (min-width: 900px) {
+    .page { padding: 1.5rem 2rem 0; }
+    .title span { display: inline; }
+    .title { font-size: clamp(4rem, 8.4vw, 6.2rem); }
+    .contents { grid-template-columns: repeat(6, 1fr); }
+    main { display: grid; grid-template-columns: repeat(12, 1fr); column-gap: 0; }
+    .briefs { display: contents; }
+    .lead { grid-column: 1 / 9; padding-right: 2rem; border-bottom: 0; }
+    .lead .body { column-count: 2; column-gap: 2rem; }
+    .lead .body p { break-inside: avoid; }
+    .brief { border-bottom: 0; }
+    .brief:nth-child(1) { grid-column: 9 / 13; border-left: 1px solid var(--hair); padding: 1.6rem 0 1.8rem 2rem; }
+    .brief:nth-child(n+2) { border-top: 1px solid var(--ink); padding: 1.6rem 1.75rem 1.8rem; border-left: 1px solid var(--hair); }
+    .brief:nth-child(2) { grid-column: 1 / 5; padding-left: 0; border-left: 0; }
+    .brief:nth-child(3) { grid-column: 5 / 9; }
+    .brief:nth-child(4) { grid-column: 9 / 13; padding-right: 0; }
+    .tool { grid-column: 1 / 13; border-top: 1px solid var(--ink); }
+    .tool-grid { grid-template-columns: 1.15fr 1fr; gap: 2.5rem; }
+    .band { margin: 0 -2rem; padding: .7rem 2rem; }
+  }
+</style>
+<style>code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.88em;background:rgba(0,0,0,.06);padding:0 .25em;border-radius:3px}</style>
+<style id="suite">
+  .title { margin-top: 0; }
+  .dateline { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: .25rem 1rem; }
+  .dateline .price { font: inherit; }
+  .dateline .price::before { content: "•"; margin: 0 .7em; }
+  /* Séparations entre articles en gris */
+  .lead { border-bottom-color: var(--hair); }
+  @media (min-width: 900px) {
+    .brief:nth-child(n+2), .tool { border-top-color: var(--hair); }
+  }
+  .dateline .issue { letter-spacing: 0; }
+  .suite { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 1.5rem; border-top: 1px solid var(--accent-rule); margin-top: .5rem; padding: .9rem 0 1.1rem; font-family: var(--grot); font-weight: 500; font-size: .9375rem; }
+  .suite a { text-decoration: none; }
+  .suite .num { font-family: var(--didone); font-weight: 400; }
+</style>
+<link rel="icon" type="image/png" href="icone.png">
+<link rel="apple-touch-icon" href="icone.png">
+<script defer src="https://basktide-umami.vercel.app/script.js" data-website-id="91da3e1b-784a-4d76-a1b7-6745da3ff092" data-domains="ccak1.github.io"></script>
+</head>
+<body>
+<div class="page">
+
+  <header>
+  <h1 class="title"><span>Daily </span><span>Technews</span></h1>
+  <div class="dateline"><span>Mercredi 9 décembre 2026<span class="price">3,52&nbsp;€</span></span><span class="issue" aria-label="Numéro 53">053</span></div>
+</header>
+<nav class="contents" aria-label="Sommaire">
+  <a href="#a1"><span class="num">1</span><span class="what">Anthropic interdit d'utiliser Claude pour mettre au point des attaques contre la cryptographie</span></a>
+  <a href="#a2"><span class="num">2</span><span class="what">La Commission européenne soumet AWS et Azure au règlement sur les marchés numériques</span></a>
+  <a href="#a3"><span class="num">3</span><span class="what">Hyundai Card déclare la fuite probable des données d'environ 800&nbsp;000 commerçants</span></a>
+  <a href="#a4"><span class="num">4</span><span class="what">Une faille du noyau Linux présente depuis 2017 permet de détourner des connexions TCP</span></a>
+  <a href="#a5"><span class="num">5</span><span class="what">Le Royaume-Uni fixe au 26 mai 2027 l'interdiction des réseaux sociaux aux moins de 16 ans</span></a>
+  <a href="#outil"><span class="num">+</span><span class="what">L'outil open source&nbsp;: MFlashKV</span></a>
+</nav>
+<main>
+  <article class="lead" id="a1">
+    <p class="zone">États-Unis</p>
+    <h2>Anthropic interdit d'utiliser ses modèles Claude pour mettre au point des attaques contre la cryptographie la plus répandue</h2>
+    <p class="deck">Anthropic a modifié le 8 décembre sa politique d'utilisation. Il est désormais interdit d'utiliser ses modèles Claude pour développer des méthodes nouvelles ou améliorées permettant de casser la cryptographie largement utilisée, ou pour résoudre les problèmes mathématiques sur lesquels repose sa sécurité. Selon l'entreprise, des protections techniques qui appliquent cette règle sont actives sur les modèles Claude Opus 5.5, Fable 5.2 et Mythos 5.2.</p>
+    <div class="body">
+      <p>Selon la note publiée par Anthropic, l'interdiction vise les recherches destinées à casser les algorithmes normalisés, leurs remplaçants post-quantiques et la conception des protocoles de communication sécurisés. Elle s'applique à tous les clients, y compris ceux du Cyber Verification Program, le programme de l'entreprise réservé aux chercheurs en sécurité. Restent permis, selon la même note, l'ajout de chiffrement dans une application, la recherche de bogues dans du code de cryptographie et la correction de défauts comme des suites de chiffrement obsolètes ou des graines aléatoires trop faibles. Selon The Register, la nouvelle règle prolonge une interdiction déjà en place de compromettre des ordinateurs ou des réseaux sans autorisation.</p>
+      <p>Anthropic écrit que ces protections peuvent bloquer des travaux légitimes, dont la conception de nouveaux procédés cryptographiques et des recherches en théorie des nombres et en théorie de la complexité. L'entreprise estime que moins de 0,006&nbsp;% des sessions sur Opus seront touchées, chiffre qu'elle fournit sans vérification par un tiers. Elle ne décrit pas de procédure d'exception&nbsp;; les blocages injustifiés peuvent être signalés par la commande /feedback de Claude Code.</p>
+      <p>Le 5 décembre, Anthropic et OpenAI avaient publié une déclaration commune. Les deux entreprises y indiquent que leurs chercheurs ont trouvé séparément, en testant des modèles non publiés, des faiblesses dans une partie de la cryptographie qui protège internet, situées dans les mathématiques sous-jacentes et non dans des logiciels. Elles ne nomment pas les algorithmes concernés, écartent une menace immédiate et précisent que les normes post-quantiques du NIST, l'institut américain de normalisation, ne sont pas touchées. Elles annonçaient avancer au premier semestre 2027 leur propre passage à la cryptographie post-quantique et ajouter à leurs modèles des protections contre l'aide à de nouvelles attaques.</p>
+      <p>Selon The Register, Brad Smith, président de Microsoft, a demandé le 8 décembre dans un billet des «&nbsp;limites claires&nbsp;» au déploiement par des acteurs privés d'applications d'IA conçues pour casser le chiffrement. Le chercheur en sécurité Lukasz Olejnik, cité par le même site, estime que cette politique «&nbsp;achète au mieux un délai bref et largement symbolique&nbsp;» et peut gêner les chercheurs indépendants. OpenAI et Google n'ont pas répondu à The Register, qui leur demandait s'ils prévoyaient des restrictions semblables.</p>
+    </div>
+    <p class="meta">Sources&nbsp;: <a href="https://claude.com/changelog/cyber-safeguards-cryptanalysis">Anthropic (note du 8 décembre)</a>, <a href="https://www.anthropic.com/news/joint-statement-cryptography">Anthropic et OpenAI (déclaration commune)</a>, <a href="https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/">TechCrunch</a>, <a href="https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/">BleepingComputer</a>, <a href="https://www.theregister.com/ai-and-ml/2026/12/08/anthropic-forbids-claude-from-being-used-to-conjure-hostile-math/5315434">The Register</a></p>
+  </article>
+
+  <section class="briefs" aria-label="Les autres infos du jour">
+    <article class="brief" id="a2">
+      <p class="zone">UE</p>
+      <h3>La Commission européenne désigne AWS et Microsoft Azure contrôleurs d'accès, premiers services de cloud soumis au règlement sur les marchés numériques</h3>
+      <p>La Commission européenne a désigné le 8 décembre Amazon Web Services (AWS) et Microsoft Azure comme contrôleurs d'accès au titre du règlement sur les marchés numériques (DMA), une première pour des services d'informatique en nuage. Aucun des deux n'atteint les seuils chiffrés du règlement&nbsp;: la Commission a retenu la voie qualitative, qui lui permet de prendre en compte d'autres critères, au terme de deux enquêtes ouvertes le 18 novembre 2025. Selon Silicon Republic, elle invoque la position de tête des deux services en Europe depuis près de vingt ans et la difficulté pour les clients de changer de fournisseur. Amazon et Microsoft ont six mois pour mettre AWS et Azure en conformité&nbsp;; la Commission n'a pas précisé les changements attendus. Une troisième enquête, toujours en cours, examine si les obligations actuelles du règlement suffisent pour le secteur du cloud. Selon The Register, AWS juge la décision «&nbsp;erronée en fait et en droit&nbsp;» et annonce un recours devant la justice de l'Union&nbsp;; Microsoft reproche à la Commission d'ignorer Google Cloud, qui n'est pas désigné.</p>
+      <p class="meta">Sources&nbsp;: <a href="https://digital-markets-act.ec.europa.eu/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act-2026-12-08_en">Commission européenne</a>, <a href="https://www.theregister.com/paas-and-iaas/2026/12/08/brussels-slaps-aws-and-azure-with-cloud-gatekeeper-status/5315268">The Register</a>, <a href="https://www.siliconrepublic.com/enterprise/aws-azure-face-strict-rules-as-eus-first-cloud-gatekeepers">Silicon Republic</a></p>
+    </article>
+    <article class="brief" id="a3">
+      <p class="zone">Corée du Sud</p>
+      <h3>Hyundai Card déclare la fuite probable des données personnelles d'environ 800&nbsp;000 commerçants par une page de son site consultable sans connexion</h3>
+      <p>La société sud-coréenne de cartes de paiement Hyundai Card a annoncé le 8 décembre la fuite présumée d'environ 800&nbsp;000 fiches de données personnelles de gérants de commerces affiliés, selon SBS et BizWatch. En examinant ses journaux de connexion, l'entreprise a constaté le 6 décembre vers midi un volume anormal de requêtes sur une page de son site qui affiche le taux de points accordé par chaque commerce et qui se consulte sans connexion. Outre le nom, l'adresse et le téléphone du commerce, déjà publics, ont pu fuiter le nom du gérant, ses numéros de téléphone mobile et fixe, son adresse personnelle, son adresse électronique et son numéro de compte bancaire chiffré. Hyundai Card dit que les numéros d'enregistrement des résidents et les données de paiement par carte n'ont pas été consultés et qu'aucun préjudice secondaire n'a été constaté. L'entreprise a bloqué l'adresse IP à l'origine des requêtes et celle du serveur mandataire utilisé pour contourner ses contrôles, a déclaré l'incident aux autorités le 8 décembre et prévoit de prévenir chaque gérant par courriel et par SMS et d'indemniser les pertes financières. Selon le Seoul Shinmun, l'enquête est confiée à la police de la province du Gyeonggi-Nord.</p>
+      <p class="meta">Sources&nbsp;: <a href="https://news.sbs.co.kr/news/endPage.do?news_id=N1008883580">SBS</a>, <a href="https://news.bizwatch.co.kr/article/finance/2026/12/09/0007">BizWatch</a>, <a href="https://seoul.co.kr/news/society/2026/12/09/20261209002003">Seoul Shinmun</a></p>
+    </article>
+    <article class="brief" id="a4">
+      <p class="zone">Open source</p>
+      <h3>Une faille du noyau Linux présente depuis 2017 permet à un utilisateur sans privilège de détourner les connexions TCP destinées à un autre service</h3>
+      <p>Le chercheur en sécurité Juan Agustin Niccolini a publié le 7 décembre sur la liste de diffusion oss-security la description d'une vulnérabilité du noyau Linux, CVE-2026-143532, qui permet à un utilisateur, à un processus ou à une application en bac à sable sans privilège de prendre un port TCP déjà utilisé par un autre utilisateur. Selon Tproger, l'erreur vient d'une optimisation ajoutée dans la version 4.11 du noyau, publiée en 2017, qui saute la vérification des conflits de ports pour certains sockets. L'attaque suppose que le service visé écoute sur toutes les adresses IPv4 (0.0.0.0) sans écouter aussi en IPv6 sur le même port&nbsp;; l'attaquant reçoit alors les nouvelles connexions destinées à ce service, qui continue de tourner. Selon The Register, qui donne un score de gravité CVSS de 7,8 sur 10, le chercheur dit avoir trouvé la faille avec l'aide d'une IA et n'avoir constaté aucune exploitation. Le correctif est entré dans la version de développement 7.4-rc4, puis dans les versions stables 6.1.194, 6.6.164, 6.12.121, 6.18.67 et 7.3.8 publiées le 6 décembre. Selon le chercheur, il n'existe pas de parade générale sans effets de bord et il recommande de mettre à jour le noyau.</p>
+      <p class="meta">Sources&nbsp;: <a href="https://www.openwall.com/lists/oss-security/2026/12/07/3">oss-security</a>, <a href="https://www.theregister.com/security/2026/12/08/nine-year-old-linux-kernel-bug-could-let-attackers-snoop-hijack-network-traffic/5315371">The Register</a>, <a href="https://tproger.ru/news/uyazvimost-v-yadre-linux-pozvolyaet-perehvatyvat-chuzhie-tcp-porty">Tproger</a></p>
+    </article>
+    <article class="brief" id="a5">
+      <p class="zone">Royaume-Uni</p>
+      <h3>Le Royaume-Uni fixe au 26 mai 2027 l'interdiction des réseaux sociaux aux moins de 16 ans et y inclut Discord et Pinterest</h3>
+      <p>Le gouvernement britannique a annoncé le 7 décembre que l'âge minimum pour détenir un compte sur un réseau social passera à 16 ans le 26 mai 2027&nbsp;; le règlement correspondant a été déposé au Parlement le 8 décembre. Sont visés les services où l'on voit les contenus d'autres utilisateurs et qui proposent un fil sans fin, ou des fonctions incitatives (mentions «&nbsp;j'aime&nbsp;» visibles, contenus éphémères, algorithmes de recommandation) associées à des échanges entre utilisateurs. Le gouvernement cite comme probablement concernés YouTube, X, Facebook, Instagram, Snapchat, TikTok, Reddit, Threads et Twitch, et pour la première fois Discord et Pinterest&nbsp;; les messageries, les jeux en ligne, l'éducation, la santé et la musique en flux sont exemptés, avec Duolingo, Strava, Spotify et Lego Play pour exemples. Les plus grands services doivent se signaler à l'Ofcom, le régulateur des communications, avant le 29 avril 2027, et l'Ofcom publiera la liste des grands services concernés d'ici le 7 mai. Les amendes peuvent atteindre 18 millions de livres ou 10&nbsp;% du chiffre d'affaires mondial, le montant le plus élevé étant retenu. Selon The Register, l'Ofcom a validé en octobre quatre méthodes de vérification de l'âge&nbsp;: comparaison d'un selfie avec une pièce d'identité, contrôle par la banque, services d'identité numérique et estimation de l'âge à partir du visage.</p>
+      <p class="meta">Sources&nbsp;: <a href="https://www.gov.uk/government/news/childhood-first-government-raises-social-media-age-to-16-from-may-2027">GOV.UK</a>, <a href="https://www.theregister.com/public-sector/2026/12/08/uk-gives-social-media-giants-until-may-26-to-boot-out-under-16s/5315248">The Register</a>, <a href="https://thenextweb.com/news/uk-under-16-social-media-ban-2027">The Next Web</a></p>
+    </article>
+  </section>
+
+  <section class="tool" id="outil" aria-labelledby="tool-title">
+    <p class="tool-head">L'outil open source du jour</p>
+    <h2 id="tool-title">MFlashKV, le code de MiniMax qui fait lire et écrire les accélérateurs d'IA directement sur des disques SSD</h2>
+    <div class="tool-grid">
+      <div>
+        <p>MFlashKV est une bibliothèque en C++ qui permet à des programmes exécutés sur un processeur graphique Nvidia ou sur un accélérateur Ascend 950 de Huawei de lire et d'écrire des blocs de 4 Kio sur un disque SSD NVMe. Un module du noyau Linux, installé sur la machine qui héberge le disque, prend le contrôle exclusif du contrôleur NVMe et met ses files de commandes à la disposition de l'accélérateur à travers le réseau (RoCEv2 pour Nvidia, UDMA pour Ascend).</p>
+        <p>Selon TechNode, l'entreprise chinoise MiniMax s'en sert pour son modèle M4 afin de garder sur SSD le cache clé-valeur, la mémoire de travail du modèle pour les longs contextes, au lieu de le conserver entier dans la mémoire HBM des accélérateurs. Dans un test qui rejoue 768 sessions simultanées, MiniMax annonce 99,3&nbsp;% du débit d'une configuration tout en HBM et le même temps médian de 14,2 millisecondes par jeton produit&nbsp;; chiffres de l'entreprise, non vérifiés par un tiers. Le code a été publié le 6 décembre 2026 avec l'article technique qui décrit le système.</p>
+        <p class="meta">Dépôt&nbsp;: <a href="https://github.com/MiniMax-AI/MFlashKV">github.com/MiniMax-AI/MFlashKV</a>, consulté le 9 décembre.</p>
+      </div>
+      <dl class="facts">
+        <div><dt>Licence</dt><dd>MIT, vérifiée dans le fichier LICENSE du dépôt, licence reconnue OSI</dd></div>
+        <div><dt>Activité</dt><dd>2&nbsp;143 étoiles, 175 forks, 5 commits, 5 issues et 3 pull requests ouvertes au 9 décembre, aucune version publiée&nbsp;; commits relevés dans le dépôt Git, autres compteurs relevés par des services tiers, l'API de GitHub refusant les requêtes de l'outil de fabrication ce jour</dd></div>
+        <div><dt>Qui</dt><dd>MiniMax, entreprise chinoise d'IA, titulaire des droits selon le fichier de licence&nbsp;; tous les commits datent du 6 décembre 2026</dd></div>
+        <div><dt>À savoir</dt><dd>Côté Nvidia, il faut un processeur graphique de génération Hopper ou plus récent et une carte réseau compatible avec la bibliothèque DOCA GPUNetIO&nbsp;; côté Huawei, un Ascend 950. Pendant l'utilisation, Linux perd l'accès au SSD et à ses systèmes de fichiers, et une écriture écrase le bloc visé&nbsp;: la documentation demande un disque dédié. Le dépôt fournit l'accès aux blocs du disque, pas d'intégration prête à l'emploi dans un moteur d'inférence. Projet publié par une seule entreprise, sans version numérotée.</dd></div>
+      </dl>
+    </div>
+  </section>
+</main>
+<nav class="suite" aria-label="Autres numéros">
+  <a href="daily-technews-2026-12-08.html" rel="prev">Numéro précédent&nbsp;: <span class="num">052</span></a>
+  <a href="archives.html">Tous les numéros</a>
+</nav>
+</div>
+</body>
+</html>

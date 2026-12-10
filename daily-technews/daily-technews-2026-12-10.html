@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daily Technews, édition du 10 décembre 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@500;700&family=Abril+Fatface&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --paper: #E9E9E6;
+    --ink: #141414;
+    --muted: #5C5C59;
+    --hair: #B9B9B4;
+    --accent-rule: #141414;
+    --accent: #B3243F;
+    --band-bg: #141414;
+    --band-ink: #E9E9E6;
+    --mast: "Archivo Black", "Arial Black", Impact, sans-serif;
+    --grot: "Space Grotesk", "Helvetica Neue", Arial, sans-serif;
+    --didone: "Abril Fatface", "Bodoni 72", Didot, Georgia, serif;
+    --text: "Source Serif 4", Georgia, "Times New Roman", serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --paper: #161616; --ink: #ECECE8; --muted: #A3A39E; --hair: #3A3A37;
+      --accent-rule: #ECECE8; --accent: #F08CA0; --band-bg: #ECECE8; --band-ink: #161616;
+    }
+  }
+  :root[data-theme="dark"] {
+    --paper: #161616; --ink: #ECECE8; --muted: #A3A39E; --hair: #3A3A37;
+    --accent-rule: #ECECE8; --accent: #F08CA0; --band-bg: #ECECE8; --band-ink: #161616;
+  }
+
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--text); font-size: 1.1875rem; line-height: 1.62; }
+  .page { max-width: 1180px; margin: 0 auto; padding: 1rem 1.125rem 0; }
+
+  a { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+  a:hover { color: var(--accent); }
+  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+  /* Manchette */
+  .topline { display: flex; justify-content: flex-end; align-items: baseline; gap: 1rem; }
+  .issue { font-family: var(--didone); font-size: 1.75rem; line-height: 1; }
+  .price { font-family: var(--grot); font-weight: 700; font-size: 1.125rem; line-height: 1; margin: 0; }
+  .title {
+    font-family: var(--mast); font-weight: 400; text-transform: uppercase;
+    font-size: clamp(2.4rem, 13vw, 5.4rem); line-height: .88; letter-spacing: -.02em;
+    margin: .35rem 0 .6rem;
+  }
+  .title span { display: block; }
+  .dateline {
+    border-top: 2px solid var(--ink); padding: .55rem 0 0;
+    font-family: var(--text); font-size: .8125rem; letter-spacing: .14em; text-transform: uppercase;
+  }
+
+  /* Sommaire */
+  .contents {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 1rem 1.25rem;
+    margin: 1.1rem 0 0; padding: .9rem 0 1rem;
+    border-top: 1px solid var(--accent-rule); border-bottom: 1px solid var(--accent-rule);
+  }
+  .contents a { text-decoration: none; display: block; }
+  .contents .num { font-family: var(--grot); font-weight: 700; font-size: 1.0625rem; display: block; line-height: 1.1; }
+  .contents .what { font-family: var(--text); font-size: .875rem; line-height: 1.3; color: var(--muted); display: block; margin-top: .2rem; }
+  .contents a:hover .what { color: var(--accent); }
+
+  /* Rubriques et titres */
+  .zone, .tool-head {
+    font-family: var(--grot); font-weight: 500; font-size: .75rem; letter-spacing: .22em; text-transform: uppercase;
+    color: var(--muted); margin: 0 0 .6rem;
+  }
+  h2, h3 { font-family: var(--grot); font-weight: 700; letter-spacing: -.02em; margin: 0; }
+
+  main { display: block; }
+  .lead { padding: 1.6rem 0 1.8rem; border-bottom: 1px solid var(--ink); }
+  .lead h2 { font-size: clamp(2rem, 6.4vw, 3.1rem); line-height: 1.02; }
+  .lead .deck { font-size: 1.3125rem; line-height: 1.42; margin: .9rem 0 1.2rem; }
+  .lead .body p { margin: 0 0 1rem; }
+  .lead .body p:last-child { margin-bottom: 0; }
+
+  .meta { font-size: .9375rem; font-style: italic; color: var(--muted); margin: 1rem 0 0; line-height: 1.5; }
+
+  .briefs { display: block; }
+  .brief { padding: 1.5rem 0; border-bottom: 1px solid var(--hair); }
+  .brief h3 { font-size: 1.5rem; line-height: 1.08; margin-bottom: .65rem; }
+  .brief p:not(.zone):not(.meta) { margin: 0; font-size: 1.125rem; line-height: 1.6; }
+  .brief p.meta, .tool p.meta { font-size: .9375rem; line-height: 1.5; margin-top: 1rem; }
+
+  /* Outil */
+  .tool { padding: 1.6rem 0 2rem; }
+  .tool h2 { font-size: clamp(1.75rem, 5vw, 2.5rem); line-height: 1.04; margin-bottom: .8rem; }
+  .tool-grid { display: grid; grid-template-columns: 1fr; gap: 1.25rem; }
+  .tool p { margin: 0 0 .9rem; }
+  dl.facts { margin: 0; border-top: 1px solid var(--hair); }
+  dl.facts div { display: grid; grid-template-columns: 6.5rem 1fr; gap: .75rem; padding: .6rem 0; border-bottom: 1px solid var(--hair); }
+  dl.facts dt { font-family: var(--grot); font-weight: 700; font-size: 1rem; }
+  dl.facts dd { margin: 0; font-size: 1.0625rem; line-height: 1.45; }
+
+  /* Bandeau de pied */
+  .band { background: var(--band-bg); color: var(--band-ink); margin: 0 -1.125rem; padding: .7rem 1.125rem; font-family: var(--grot); font-size: .75rem; letter-spacing: .04em; }
+
+  @media (min-width: 900px) {
+    .page { padding: 1.5rem 2rem 0; }
+    .title span { display: inline; }
+    .title { font-size: clamp(4rem, 8.4vw, 6.2rem); }
+    .contents { grid-template-columns: repeat(6, 1fr); }
+    main { display: grid; grid-template-columns: repeat(12, 1fr); column-gap: 0; }
+    .briefs { display: contents; }
+    .lead { grid-column: 1 / 9; padding-right: 2rem; border-bottom: 0; }
+    .lead .body { column-count: 2; column-gap: 2rem; }
+    .lead .body p { break-inside: avoid; }
+    .brief { border-bottom: 0; }
+    .brief:nth-child(1) { grid-column: 9 / 13; border-left: 1px solid var(--hair); padding: 1.6rem 0 1.8rem 2rem; }
+    .brief:nth-child(n+2) { border-top: 1px solid var(--ink); padding: 1.6rem 1.75rem 1.8rem; border-left: 1px solid var(--hair); }
+    .brief:nth-child(2) { grid-column: 1 / 5; padding-left: 0; border-left: 0; }
+    .brief:nth-child(3) { grid-column: 5 / 9; }
+    .brief:nth-child(4) { grid-column: 9 / 13; padding-right: 0; }
+    .tool { grid-column: 1 / 13; border-top: 1px solid var(--ink); }
+    .tool-grid { grid-template-columns: 1.15fr 1fr; gap: 2.5rem; }
+    .band { margin: 0 -2rem; padding: .7rem 2rem; }
+  }
+</style>
+<style>code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.88em;background:rgba(0,0,0,.06);padding:0 .25em;border-radius:3px}</style>
+<style id="suite">
+  .title { margin-top: 0; }
+  .dateline { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: .25rem 1rem; }
+  .dateline .price { font: inherit; }
+  .dateline .price::before { content: "•"; margin: 0 .7em; }
+  /* Séparations entre articles en gris */
+  .lead { border-bottom-color: var(--hair); }
+  @media (min-width: 900px) {
+    .brief:nth-child(n+2), .tool { border-top-color: var(--hair); }
+  }
+  .dateline .issue { letter-spacing: 0; }
+  .suite { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 1.5rem; border-top: 1px solid var(--accent-rule); margin-top: .5rem; padding: .9rem 0 1.1rem; font-family: var(--grot); font-weight: 500; font-size: .9375rem; }
+  .suite a { text-decoration: none; }
+  .suite .num { font-family: var(--didone); font-weight: 400; }
+</style>
+<link rel="icon" type="image/png" href="icone.png">
+<link rel="apple-touch-icon" href="icone.png">
+<script defer src="https://basktide-umami.vercel.app/script.js" data-website-id="91da3e1b-784a-4d76-a1b7-6745da3ff092" data-domains="ccak1.github.io"></script>
+</head>
+<body>
+<div class="page">
+
+  <header>
+  <h1 class="title"><span>Daily </span><span>Technews</span></h1>
+  <div class="dateline"><span>Jeudi 10 décembre 2026<span class="price">4,18&nbsp;€</span></span><span class="issue" aria-label="Numéro 54">054</span></div>
+</header>
+<nav class="contents" aria-label="Sommaire">
+  <a href="#a1"><span class="num">1</span><span class="what">La faille NemesIIS des serveurs web Windows exploitée dès le lendemain de son correctif</span></a>
+  <a href="#a2"><span class="num">2</span><span class="what">HashiCorp suspend HCP Terraform après un accès non autorisé</span></a>
+  <a href="#a3"><span class="num">3</span><span class="what">Le Tribunal de l'UE confirme l'interdiction de la publicité ciblée sans consentement chez Meta</span></a>
+  <a href="#a4"><span class="num">4</span><span class="what">Google publie Nano Banana 3, qui découpe une image en calques modifiables</span></a>
+  <a href="#a5"><span class="num">5</span><span class="what">Samsung rachète Modexus, fabricant de refroidissement pour centres de données, pour 14,5&nbsp;Md$</span></a>
+  <a href="#outil"><span class="num">+</span><span class="what">L'outil open source&nbsp;: PG Proxy</span></a>
+</nav>
+<main>
+  <article class="lead" id="a1">
+    <p class="zone">Sécurité</p>
+    <h2>Des attaquants exploitent la faille NemesIIS des serveurs web Windows dès le lendemain de son correctif, plus de 2&nbsp;200 serveurs touchés selon Huntress</h2>
+    <p class="deck">Microsoft a corrigé le 8 décembre une vulnérabilité de .NET Framework, CVE-2026-142748, surnommée NemesIIS, qui permet d'exécuter du code à distance sur un serveur web IIS avec une seule requête HTTP, sans authentification. Microsoft lui attribue un score de gravité de 9,8 sur 10. Le 9 décembre, le centre britannique de cybersécurité (NCSC) a signalé une exploitation active, et la société de sécurité Huntress a compté 2&nbsp;261 serveurs touchés au 10 décembre à 2 h 30 UTC.</p>
+    <div class="body">
+      <p>La faille se trouve dans la compilation à la volée des pages ASP.NET. Selon le NCSC, elle concerne les versions 3.5 et 4.6.2 à 4.8.1 de .NET Framework, les serveurs IIS sur lesquels ASP.NET est activé et les applications, de Microsoft ou d'autres éditeurs, qui utilisent cette compilation. Selon Huntress et heise, les serveurs Windows Server 2012 à 2025 sont exposés&nbsp;; ASP.NET Core et .NET 5 et suivants ne le sont pas. Le code s'exécute avec les droits du compte de l'application&nbsp;; selon BleepingComputer, il obtient les droits SYSTEM sur un serveur de messagerie Exchange. La faille a été signalée à Microsoft le 2 décembre par Adam Kues, de la société Searchlight Cyber, qui dit l'avoir trouvée avec l'aide des modèles Daybreak d'OpenAI.</p>
+      <p>La société VulnCheck a publié le 8 décembre une analyse de la cause du défaut et une preuve de concept, puis Searchlight Cyber une description technique complète le 9 décembre. Huntress a observé les premières exploitations le 9 décembre&nbsp;; à 21 h UTC, elle comptait 1&nbsp;579 serveurs touchés dans environ 1&nbsp;437 organisations. Sur la plupart, les attaquants ont seulement lancé des commandes de reconnaissance. Sur une partie, ils ont déposé des portes dérobées web, cherché les clés machine ASP.NET et des jetons d'accès AWS, Google Cloud et Azure, installé des logiciels de minage de cryptomonnaie ou l'outil GodPotato, qui donne les droits les plus élevés sur Windows. L'agence américaine de cybersécurité (CISA) a ajouté la faille à son catalogue des vulnérabilités exploitées.</p>
+      <p>Le même jour, Microsoft a corrigé une seconde faille d'IIS, CVE-2026-145705, surnommée iis2bleed, notée 7,5 sur 10. Selon heise, une requête HTTP/2 ou HTTP/3 sans authentification permet de lire de la mémoire du pilote http.sys, dont le fichier de configuration web.config, qui peut contenir les clés machine ASP.NET. Selon heise, Microsoft n'avait pas connaissance d'une exploitation de cette seconde faille.</p>
+      <p>Le NCSC demande d'installer les correctifs, d'isoler ou de remplacer les serveurs touchés et de chercher des traces de compromission. Selon The Register, Charles Carmakal, directeur technique de Mandiant, filiale de Google, prévient que «&nbsp;le correctif seul ne supprimera pas les accès obtenus après exploitation&nbsp;»&nbsp;; Mandiant et le NCSC recommandent de changer les clés machine et les secrets des applications exposées. Selon BleepingComputer, une recherche sur le moteur Shodan citée par le chercheur Kevin Beaumont recense plus de 3,5 millions de serveurs IIS accessibles depuis internet.</p>
+    </div>
+    <p class="meta">Sources&nbsp;: <a href="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748">Microsoft</a>, <a href="https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet">NCSC</a>, <a href="https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet">Huntress</a>, <a href="https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/">BleepingComputer</a>, <a href="https://www.theregister.com/security/2026/12/09/critical-microsoft-nemesiis-bug-under-widespread-attack-just-hours-after-disclosure/5315704">The Register</a>, <a href="https://www.heise.de/news/NemesIIS-und-iis2bleed-Admins-muessen-Microsoft-IIS-patchen-11554135.html">Heise</a></p>
+  </article>
+
+  <section class="briefs" aria-label="Les autres infos du jour">
+    <article class="brief" id="a2">
+      <p class="zone">États-Unis</p>
+      <h3>HashiCorp suspend son service HCP Terraform après un accès non autorisé, quatre jours après le vol de secrets dans ses chaînes de compilation</h3>
+      <p>HashiCorp, filiale d'IBM, a annoncé le 9 décembre avoir découvert un accès non autorisé à l'environnement de HCP Terraform, la version hébergée de son outil de gestion d'infrastructure Terraform, et en avoir suspendu les services. L'entreprise n'a pas dit si des données de clients ont été consultées ni combien de clients sont concernés&nbsp;; elle annonce qu'elle préviendra ceux qui sont touchés. Selon son bulletin de sécurité, les versions installées par les clients sur leurs propres serveurs de Vault, Terraform, Packer, Boundary, Consul et Nomad ne sont pas concernées. L'entreprise avait détecté le 5 décembre une activité malveillante dans ses systèmes d'intégration continue. Selon la société de sécurité Aikido, citée par BleepingComputer et The Register, deux comptes automatisés de HashiCorp ont servi ce jour-là à lancer, dans 12 dépôts GitHub, des tâches conçues pour voler des secrets&nbsp;; des identifiants ont été extraits d'au moins six dépôts, dont Vault, Packer et les extensions Terraform pour AWS, Google Cloud et Azure, parmi lesquels des clés de publication et des accès au service de signature des logiciels. HashiCorp dit n'avoir trouvé aucune preuve de compromission de sa clé de signature principale ni de signature non autorisée entre le 4 et le 8 décembre, et juge authentiques les versions publiées. Selon BleepingComputer, l'entreprise n'a pas dit si les deux incidents sont liés. Elle recommande de suspendre les mises à jour automatiques de Terraform et de ses extensions et de figer leurs versions.</p>
+      <p class="meta">Sources&nbsp;: <a href="https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844">HashiCorp (bulletin HCSEC-2026-64)</a>, <a href="https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/">BleepingComputer</a>, <a href="https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html">The Hacker News</a>, <a href="https://www.theregister.com/a/5314969">The Register</a></p>
+    </article>
+    <article class="brief" id="a3">
+      <p class="zone">UE</p>
+      <h3>Le Tribunal de l'Union européenne confirme l'interdiction faite à Meta d'utiliser sans consentement les données de Facebook et d'Instagram pour la publicité ciblée</h3>
+      <p>Le Tribunal de l'Union européenne a rejeté le 9 décembre le recours de Meta contre une décision d'urgence du Comité européen de la protection des données (CEPD), qui réunit les autorités nationales de protection des données (affaire T-8/24). Par cette décision du 27 octobre 2023, prise à la demande de l'autorité norvégienne, le CEPD avait demandé à l'autorité irlandaise d'interdire à Meta, dans tout l'Espace économique européen, de traiter les données collectées sur Facebook et Instagram pour la publicité comportementale en invoquant l'exécution du contrat avec les utilisateurs ou ses intérêts légitimes. Selon le communiqué du Tribunal, la personnalisation des publicités n'est pas «&nbsp;objectivement indispensable&nbsp;» à la fourniture des deux services, et Meta n'a pas démontré que ses intérêts ne pouvaient être atteints par des moyens moins intrusifs. Le Tribunal juge que le CEPD pouvait prescrire une interdiction valable dans tout l'Espace économique européen et non dans le seul pays qui l'avait saisi, et que la procédure d'urgence permet d'imposer des mesures définitives. Meta peut former un pourvoi, limité aux questions de droit, devant la Cour de justice dans un délai de deux mois et dix jours.</p>
+      <p class="meta">Sources&nbsp;: <a href="https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/cp260176fr.pdf">Tribunal de l'Union européenne (communiqué n° 176/26)</a>, <a href="https://www.heise.de/news/EU-Gericht-bestaetigt-Verbot-gezielter-Werbung-auf-Facebook-und-Instagram-11554753.html">Heise</a>, <a href="https://ppc.land/meta-loses-eu-court-fight-over-2023-ban-on-behavioural-advertising-data/">PPC Land</a></p>
+    </article>
+    <article class="brief" id="a4">
+      <p class="zone">États-Unis</p>
+      <h3>Google publie Nano Banana 3, un modèle qui découpe une image en calques modifiables et exporte au format SVG</h3>
+      <p>Google a publié le 8 décembre Nano Banana 3, son modèle de génération et de retouche d'images, construit sur Gemini 3.6 Flash selon sa fiche technique. Le modèle isole un objet désigné d'un geste, d'un tracé ou d'une description pour le modifier sans toucher au reste de l'image, sépare une image en calques (fond, objets, texte) en reconstituant les zones masquées, change une couleur à partir de son code hexadécimal et une police à partir de son nom. Par l'interface de programmation et l'outil Google Flow, il exporte des images au format SVG avec du texte modifiable. Les images sont produites en 1K et 2K, puis agrandies jusqu'en 4K et 8K. Le modèle est disponible dans l'application Gemini, la recherche Google et Gemini Notebook, dans Docs, Slides et Drive pour les abonnés payants, et dans l'interface de programmation au palier payant, de 0,034 dollar l'image en 1K à 0,34 dollar en 8K selon The Decoder. Dans ses tests internes, Google le classe devant GPT-Image-2.5 d'OpenAI pour la séparation en calques et derrière pour le contrôle des couleurs&nbsp;; chiffres de l'entreprise, non vérifiés par un tiers. La fiche technique signale du petit texte parfois flou en 1K et des confusions entre gauche et droite. Chaque image porte un filigrane invisible SynthID et des métadonnées d'origine C2PA.</p>
+      <p class="meta">Sources&nbsp;: <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/">Google</a>, <a href="https://the-decoder.com/google-takes-aim-at-photoshop-with-its-new-nano-banana-3-image-model/">The Decoder</a>, <a href="https://www.heise.de/news/Google-integriert-Photoshop-Funktionen-in-neuen-KI-Bildmodellierer-Nano-Banana-3-11554005.html">Heise</a></p>
+    </article>
+    <article class="brief" id="a5">
+      <p class="zone">Corée du Sud</p>
+      <h3>Samsung Electronics rachète pour 14,5 milliards de dollars l'américain Modexus, fabricant de systèmes de refroidissement pour centres de données</h3>
+      <p>Samsung Electronics a annoncé le 9 décembre un accord pour acquérir la totalité de l'entreprise américaine Modexus, cotée à New York, pour une valeur des capitaux propres d'environ 14,5 milliards de dollars. Fondée en 1916 sous le nom de Modine, rebaptisée en novembre 2026 selon heise et installée dans le Wisconsin, Modexus fabrique des systèmes de refroidissement par air et par liquide pour les centres de données, dont des refroidisseurs, les machines qui produisent l'eau froide évacuant la chaleur des serveurs&nbsp;; selon Samsung, ses clients sont surtout les grands opérateurs de cloud et de centres de données d'Amérique du Nord. L'entreprise compte 29 usines dans 10 pays et plus de 9&nbsp;000 salariés, selon le communiqué. Selon The Register, Samsung paie 267,35 dollars par action, 38&nbsp;% de plus que le cours d'ouverture du 8 décembre, et Modexus prévoit une croissance de son chiffre d'affaires de 40&nbsp;% à 55&nbsp;% sur 2027 à 2029, dont 60&nbsp;% à 80&nbsp;% issus des centres de données. Selon heise, c'est la plus importante acquisition de l'histoire de Samsung, devant celle de Harman pour environ 8 milliards de dollars, et l'activité centres de données de Modexus est passée de 167 millions de dollars de chiffre d'affaires au quatrième trimestre 2024 à 440 millions au troisième trimestre 2026. L'opération doit être approuvée par les deux tiers des actionnaires de Modexus et par les autorités&nbsp;; sa clôture est prévue mi-2027. Samsung en fera une filiale, à côté de l'allemand FläktGroup, racheté en 2025 pour 1,5 milliard d'euros selon heise.</p>
+      <p class="meta">Sources&nbsp;: <a href="https://news.samsung.com/global/samsung-electronics-to-acquire-modexus-solutions-expanding-ai-data-center-cooling-solutions-for-future-growth">Samsung Electronics</a>, <a href="https://www.theregister.com/off-prem/2026/12/09/samsung-takes-a-chill-bill-145-billion-for-datacenter-cooling-outfit-modexus/5315465">The Register</a>, <a href="https://www.heise.de/news/Samsungs-teuerstes-Uebernahmeziel-ist-ein-Kuehlungsspezialist-11555307.html">Heise</a></p>
+    </article>
+  </section>
+
+  <section class="tool" id="outil" aria-labelledby="tool-title">
+    <p class="tool-head">L'outil open source du jour</p>
+    <h2 id="tool-title">PG Proxy, le répartiteur de connexions PostgreSQL de Datadog, publié en open source</h2>
+    <div class="tool-grid">
+      <div>
+        <p>PG Proxy est un programme en Go placé entre des applications et une base PostgreSQL. Chaque connexion PostgreSQL occupe un processus et de la mémoire sur le serveur&nbsp;; PG Proxy fait partager aux sessions des clients un nombre réduit de connexions, chacune n'étant attribuée à une session que le temps d'une transaction. Il conserve le fonctionnement des requêtes préparées nommées d'une transaction à l'autre, peut envoyer les lectures vers des répliques, limiter le nombre de sessions et, utilisé comme bibliothèque Go, recopier le trafic vers une autre base pour des essais.</p>
+        <p>L'équipe de Datadog chargée de PostgreSQL l'a développé et l'utilise en production&nbsp;; selon heise, l'entreprise le fait tourner devant des milliers de serveurs de bases de données, chiffre de l'entreprise non vérifié par un tiers. La première version publiée, 0.1.0, date du 9 décembre 2026. La documentation du dépôt le compare à PgBouncer, Pgpool-II, Odyssey et PgDog.</p>
+        <p class="meta">Dépôt&nbsp;: <a href="https://github.com/DataDog/pg-proxy">github.com/DataDog/pg-proxy</a>, consulté le 10 décembre.</p>
+      </div>
+      <dl class="facts">
+        <div><dt>Licence</dt><dd>Apache 2.0, vérifiée dans le fichier LICENSE du dépôt, licence reconnue OSI</dd></div>
+        <div><dt>Activité</dt><dd>212 étoiles, 5 forks, 513 commits, 3 issues et 24 pull requests ouvertes au 10 décembre, dernière version 0.1.0 le 9 décembre 2026&nbsp;; commits et version relevés dans le dépôt Git, autres compteurs relevés par des services tiers, l'API de GitHub refusant les requêtes de l'outil de fabrication ce jour</dd></div>
+        <div><dt>Qui</dt><dd>Datadog, éditeur américain de logiciels de supervision, titulaire des droits selon le fichier de licence&nbsp;; premier commit le 20 octobre 2026</dd></div>
+        <div><dt>À savoir</dt><dd>Projet à ses débuts&nbsp;: selon heise, la configuration et les interfaces peuvent encore changer. La compilation demande Go 1.26 et un compilateur C. Selon heise, PG Proxy ne relit pas sa configuration à chaud, contrairement à PgBouncer, et ne gère pas encore la connexion TLS directe de PostgreSQL 17&nbsp;; les répliques peuvent renvoyer des données en retard sur la base principale. L'authentification interne de Datadog n'est pas incluse dans le code publié.</dd></div>
+      </dl>
+    </div>
+  </section>
+</main>
+<nav class="suite" aria-label="Autres numéros">
+  <a href="daily-technews-2026-12-09.html" rel="prev">Numéro précédent&nbsp;: <span class="num">053</span></a>
+  <a href="archives.html">Tous les numéros</a>
+</nav>
+</div>
+</body>
+</html>

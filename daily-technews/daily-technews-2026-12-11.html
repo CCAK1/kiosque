@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daily Technews, édition du 11 décembre 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@500;700&family=Abril+Fatface&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --paper: #E9E9E6;
+    --ink: #141414;
+    --muted: #5C5C59;
+    --hair: #B9B9B4;
+    --accent-rule: #141414;
+    --accent: #B3243F;
+    --band-bg: #141414;
+    --band-ink: #E9E9E6;
+    --mast: "Archivo Black", "Arial Black", Impact, sans-serif;
+    --grot: "Space Grotesk", "Helvetica Neue", Arial, sans-serif;
+    --didone: "Abril Fatface", "Bodoni 72", Didot, Georgia, serif;
+    --text: "Source Serif 4", Georgia, "Times New Roman", serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --paper: #161616; --ink: #ECECE8; --muted: #A3A39E; --hair: #3A3A37;
+      --accent-rule: #ECECE8; --accent: #F08CA0; --band-bg: #ECECE8; --band-ink: #161616;
+    }
+  }
+  :root[data-theme="dark"] {
+    --paper: #161616; --ink: #ECECE8; --muted: #A3A39E; --hair: #3A3A37;
+    --accent-rule: #ECECE8; --accent: #F08CA0; --band-bg: #ECECE8; --band-ink: #161616;
+  }
+
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--text); font-size: 1.1875rem; line-height: 1.62; }
+  .page { max-width: 1180px; margin: 0 auto; padding: 1rem 1.125rem 0; }
+
+  a { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+  a:hover { color: var(--accent); }
+  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+  /* Manchette */
+  .topline { display: flex; justify-content: flex-end; align-items: baseline; gap: 1rem; }
+  .issue { font-family: var(--didone); font-size: 1.75rem; line-height: 1; }
+  .price { font-family: var(--grot); font-weight: 700; font-size: 1.125rem; line-height: 1; margin: 0; }
+  .title {
+    font-family: var(--mast); font-weight: 400; text-transform: uppercase;
+    font-size: clamp(2.4rem, 13vw, 5.4rem); line-height: .88; letter-spacing: -.02em;
+    margin: .35rem 0 .6rem;
+  }
+  .title span { display: block; }
+  .dateline {
+    border-top: 2px solid var(--ink); padding: .55rem 0 0;
+    font-family: var(--text); font-size: .8125rem; letter-spacing: .14em; text-transform: uppercase;
+  }
+
+  /* Sommaire */
+  .contents {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 1rem 1.25rem;
+    margin: 1.1rem 0 0; padding: .9rem 0 1rem;
+    border-top: 1px solid var(--accent-rule); border-bottom: 1px solid var(--accent-rule);
+  }
+  .contents a { text-decoration: none; display: block; }
+  .contents .num { font-family: var(--grot); font-weight: 700; font-size: 1.0625rem; display: block; line-height: 1.1; }
+  .contents .what { font-family: var(--text); font-size: .875rem; line-height: 1.3; color: var(--muted); display: block; margin-top: .2rem; }
+  .contents a:hover .what { color: var(--accent); }
+
+  /* Rubriques et titres */
+  .zone, .tool-head {
+    font-family: var(--grot); font-weight: 500; font-size: .75rem; letter-spacing: .22em; text-transform: uppercase;
+    color: var(--muted); margin: 0 0 .6rem;
+  }
+  h2, h3 { font-family: var(--grot); font-weight: 700; letter-spacing: -.02em; margin: 0; }
+
+  main { display: block; }
+  .lead { padding: 1.6rem 0 1.8rem; border-bottom: 1px solid var(--ink); }
+  .lead h2 { font-size: clamp(2rem, 6.4vw, 3.1rem); line-height: 1.02; }
+  .lead .deck { font-size: 1.3125rem; line-height: 1.42; margin: .9rem 0 1.2rem; }
+  .lead .body p { margin: 0 0 1rem; }
+  .lead .body p:last-child { margin-bottom: 0; }
+
+  .meta { font-size: .9375rem; font-style: italic; color: var(--muted); margin: 1rem 0 0; line-height: 1.5; }
+
+  .briefs { display: block; }
+  .brief { padding: 1.5rem 0; border-bottom: 1px solid var(--hair); }
+  .brief h3 { font-size: 1.5rem; line-height: 1.08; margin-bottom: .65rem; }
+  .brief p:not(.zone):not(.meta) { margin: 0; font-size: 1.125rem; line-height: 1.6; }
+  .brief p.meta, .tool p.meta { font-size: .9375rem; line-height: 1.5; margin-top: 1rem; }
+
+  /* Outil */
+  .tool { padding: 1.6rem 0 2rem; }
+  .tool h2 { font-size: clamp(1.75rem, 5vw, 2.5rem); line-height: 1.04; margin-bottom: .8rem; }
+  .tool-grid { display: grid; grid-template-columns: 1fr; gap: 1.25rem; }
+  .tool p { margin: 0 0 .9rem; }
+  dl.facts { margin: 0; border-top: 1px solid var(--hair); }
+  dl.facts div { display: grid; grid-template-columns: 6.5rem 1fr; gap: .75rem; padding: .6rem 0; border-bottom: 1px solid var(--hair); }
+  dl.facts dt { font-family: var(--grot); font-weight: 700; font-size: 1rem; }
+  dl.facts dd { margin: 0; font-size: 1.0625rem; line-height: 1.45; }
+
+  /* Bandeau de pied */
+  .band { background: var(--band-bg); color: var(--band-ink); margin: 0 -1.125rem; padding: .7rem 1.125rem; font-family: var(--grot); font-size: .75rem; letter-spacing: .04em; }
+
+  @media (min-width: 900px) {
+    .page { padding: 1.5rem 2rem 0; }
+    .title span { display: inline; }
+    .title { font-size: clamp(4rem, 8.4vw, 6.2rem); }
+    .contents { grid-template-columns: repeat(6, 1fr); }
+    main { display: grid; grid-template-columns: repeat(12, 1fr); column-gap: 0; }
+    .briefs { display: contents; }
+    .lead { grid-column: 1 / 9; padding-right: 2rem; border-bottom: 0; }
+    .lead .body { column-count: 2; column-gap: 2rem; }
+    .lead .body p { break-inside: avoid; }
+    .brief { border-bottom: 0; }
+    .brief:nth-child(1) { grid-column: 9 / 13; border-left: 1px solid var(--hair); padding: 1.6rem 0 1.8rem 2rem; }
+    .brief:nth-child(n+2) { border-top: 1px solid var(--ink); padding: 1.6rem 1.75rem 1.8rem; border-left: 1px solid var(--hair); }
+    .brief:nth-child(2) { grid-column: 1 / 5; padding-left: 0; border-left: 0; }
+    .brief:nth-child(3) { grid-column: 5 / 9; }
+    .brief:nth-child(4) { grid-column: 9 / 13; padding-right: 0; }
+    .tool { grid-column: 1 / 13; border-top: 1px solid var(--ink); }
+    .tool-grid { grid-template-columns: 1.15fr 1fr; gap: 2.5rem; }
+    .band { margin: 0 -2rem; padding: .7rem 2rem; }
+  }
+</style>
+<style>code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.88em;background:rgba(0,0,0,.06);padding:0 .25em;border-radius:3px}</style>
+<style id="suite">
+  .title { margin-top: 0; }
+  .dateline { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: .25rem 1rem; }
+  .dateline .price { font: inherit; }
+  .dateline .price::before { content: "•"; margin: 0 .7em; }
+  /* Séparations entre articles en gris */
+  .lead { border-bottom-color: var(--hair); }
+  @media (min-width: 900px) {
+    .brief:nth-child(n+2), .tool { border-top-color: var(--hair); }
+  }
+  .dateline .issue { letter-spacing: 0; }
+  .suite { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 1.5rem; border-top: 1px solid var(--accent-rule); margin-top: .5rem; padding: .9rem 0 1.1rem; font-family: var(--grot); font-weight: 500; font-size: .9375rem; }
+  .suite a { text-decoration: none; }
+  .suite .num { font-family: var(--didone); font-weight: 400; }
+</style>
+<link rel="icon" type="image/png" href="icone.png">
+<link rel="apple-touch-icon" href="icone.png">
+<script defer src="https://basktide-umami.vercel.app/script.js" data-website-id="91da3e1b-784a-4d76-a1b7-6745da3ff092" data-domains="ccak1.github.io"></script>
+</head>
+<body>
+<div class="page">
+
+  <header>
+  <h1 class="title"><span>Daily </span><span>Technews</span></h1>
+  <div class="dateline"><span>Vendredi 11 décembre 2026<span class="price">2,68&nbsp;€</span></span><span class="issue" aria-label="Numéro 55">055</span></div>
+</header>
+<nav class="contents" aria-label="Sommaire">
+  <a href="#a1"><span class="num">1</span><span class="what">Cloudflare coupera son résolveur DNS 1.1.1.1 en Belgique le 2 janvier</span></a>
+  <a href="#a2"><span class="num">2</span><span class="what">La CNIL met en demeure le ministère des Comptes publics après le vol de données fiscales</span></a>
+  <a href="#a3"><span class="num">3</span><span class="what">Lotte On déclare le vol des données d'environ 7,14 millions de membres</span></a>
+  <a href="#a4"><span class="num">4</span><span class="what">Une faille des passerelles de messagerie Cisco exploitée</span></a>
+  <a href="#a5"><span class="num">5</span><span class="what">OpenAI publie la consommation d'électricité et d'eau d'une requête à ChatGPT et Codex</span></a>
+  <a href="#outil"><span class="num">+</span><span class="what">L'outil open source&nbsp;: TensorFlow</span></a>
+</nav>
+<main>
+  <article class="lead" id="a1">
+    <p class="zone">Belgique</p>
+    <h2>Cloudflare coupera son résolveur DNS 1.1.1.1 en Belgique le 2 janvier plutôt que d'y bloquer des sites de streaming sportif illégal</h2>
+    <p class="deck">Cloudflare a annoncé le 10 décembre qu'il cessera le 2 janvier 2027 de fournir son résolveur DNS public 1.1.1.1 aux internautes situés en Belgique. Le tribunal de l'entreprise francophone de Bruxelles lui ordonne de bloquer par ce service des sites accusés de diffuser illégalement des compétitions sportives, sous peine d'une astreinte de 100&nbsp;000 euros par jour. L'entreprise a fait appel, mais selon elle l'appel ne sera pas jugé avant que les astreintes commencent à courir en janvier.</p>
+    <div class="body">
+      <p>Un résolveur DNS traduit les noms de domaine en adresses IP&nbsp;: sans lui, un navigateur ou une application ne trouve pas le serveur à contacter. L'ordonnance a été rendue en mars 2025 à la demande de DAZN et de The 12th Player, diffuseurs du championnat de Belgique de football, sans que Cloudflare soit entendu&nbsp;; l'entreprise dit en avoir été informée en avril 2025. Selon Cloudflare, elle vise aussi les résolveurs publics de Google et de Cisco. Selon Next, le service belge de lutte contre le piratage a pris une décision d'exécution le 7 septembre 2026.</p>
+      <p>Selon le billet de Cloudflare, signé par Patrick Nemeroff, vice-président chargé des affaires juridiques, et Steve Goldsmith, vice-président chargé des produits, bloquer des sites par 1.1.1.1 demanderait des changements du service que l'entreprise juge irréalisables. À partir du 2 janvier, les requêtes venues d'adresses IP localisées en Belgique recevront une erreur au lieu d'une réponse. La localisation des adresses IP étant imprécise, Cloudflare prévient que des internautes du nord de la France ou du sud des Pays-Bas peuvent être touchés. Les appareils dans lesquels l'adresse 1.1.1.1 est inscrite en dur ne pourront plus trouver les sites, et certains devront être remplacés si leur fabricant ne publie pas de mise à jour. Les services Zero Trust et WARP de Cloudflare ne sont pas concernés.</p>
+      <p>Cloudflare ne peut pas prévenir les utilisateurs un par un, car le service ne conserve pas leur identité&nbsp;; il indique que 1.1.1.1 sert en Belgique des abonnés des principaux fournisseurs d'accès, des administrations, des hôpitaux, des universités, des opérateurs ferroviaires et énergétiques, des banques et des institutions européennes, sans donner de chiffre. Une page, one.one.one.one/help, permet de vérifier si un appareil utilise le résolveur. Selon The Register, Google a choisi de bloquer les domaines visés et son résolveur reste disponible&nbsp;; Cisco avait retiré son service OpenDNS de Belgique, l'avait rétabli, et a indiqué en septembre au tribunal qu'il s'attendait à le retirer de nouveau.</p>
+      <p>D'autres résolveurs publics ont quitté des pays européens pour la même raison. La fondation suisse Quad9 a retiré son résolveur 9.9.9.9 de France le 24 novembre, selon Next, après une ordonnance obtenue par beIN Sports&nbsp;; Cisco avait retiré OpenDNS de France en 2024 après une ordonnance obtenue par Canal+. Le 7 octobre, selon Next, le tribunal judiciaire de Paris a accepté que Cloudflare exécute une ordonnance de blocage par son réseau de diffusion de contenus plutôt que par son résolveur.</p>
+    </div>
+    <p class="meta">Sources&nbsp;: <a href="https://blog.cloudflare.com/1111-withdrawal-from-belgium/">Cloudflare</a>, <a href="https://www.theregister.com/networks/2026/12/10/cloudflare-to-ditch-belgian-dns-service-rather-than-play-copyright-cop/5315913">The Register</a>, <a href="https://next.ink/273515/cloudflare-annonce-le-retrait-de-son-resolveur-dns-1-1-1-1-de-belgique/">Next</a>, <a href="https://www.techzine.eu/news/infrastructure/146494/cloudflare-withdraws-1-1-1-1-from-belgium-following-dns-blocking-order/">Techzine</a></p>
+  </article>
+
+  <section class="briefs" aria-label="Les autres infos du jour">
+    <article class="brief" id="a2">
+      <p class="zone">France</p>
+      <h3>La CNIL met en demeure le ministère des Comptes publics après le vol de données fiscales et cadastrales de plus d'un million de personnes</h3>
+      <p>La Commission nationale de l'informatique et des libertés (CNIL) a rendu publique le 10 décembre la mise en demeure adressée le 26 novembre au ministère de l'Action et des Comptes publics, dont dépend la direction générale des finances publiques (DGFiP). Au cours de l'été 2026, deux attaques visant l'application de messagerie «&nbsp;e-contacts&nbsp;» et le serveur de données cadastrales destiné aux professionnels ont permis de voler les données fiscales et cadastrales de plus d'un million de particuliers et de professionnels, selon la CNIL. La commission relève sept manquements&nbsp;: aucune durée de conservation appliquée aux données d'e-contacts, gardées sans limite depuis 2016 selon Next&nbsp;; un accès à distance à deux portails sans authentification à plusieurs facteurs&nbsp;; des agents autorisés à se connecter depuis leur ordinateur personnel, où un logiciel espion a volé leurs identifiants&nbsp;; des droits d'accès trop larges&nbsp;; aucune séparation des données entre services locaux, ce qui a donné accès à des données de tout le pays&nbsp;; des requêtes non journalisées, qui ont retardé la détection&nbsp;; aucune alerte automatique sur les activités inhabituelles. Le ministère a six mois pour se mettre en conformité. À défaut, la présidente de la CNIL peut saisir la formation restreinte, qui peut prononcer une sanction.</p>
+      <p class="meta">Sources&nbsp;: <a href="https://cnil.fr/fr/mise-en-demeure-dgfip">CNIL</a>, <a href="https://next.ink/273425/vol-de-donnees-la-cnil-met-en-demeure-la-dgfip-pour-ses-nombreux-manquements/">Next</a>, <a href="https://www.lemondeinformatique.fr/actualites/lire-cyberattaques-contre-le-fisc-la-cnil-denonce-les-faiblesses-de-bercy.html">Le Monde Informatique</a></p>
+    </article>
+    <article class="brief" id="a3">
+      <p class="zone">Corée du Sud</p>
+      <h3>La plateforme de commerce en ligne Lotte On déclare le vol des données d'environ 7,14 millions de membres</h3>
+      <p>Lotte On, site de commerce en ligne du groupe sud-coréen Lotte Shopping, a annoncé le 10 décembre un accès extérieur non autorisé à ses systèmes, détecté le 5 décembre vers 10 heures. Selon l'entreprise, citée par le Korea Herald, ZDNet Korea et Newsis, environ 7,14 millions de membres sont concernés&nbsp;: pour 3,36 millions, seul leur identifiant CI a été volé, un code unique qui relie les données d'une personne d'un service à l'autre en Corée du Sud&nbsp;; pour 3,78 millions, d'autres informations ont aussi été volées, qui varient selon les clients. Les données exposées comprennent le numéro de membre, le nom, le numéro de téléphone mobile, le compte bancaire de remboursement et, selon ZDNet Korea, le code douanier personnel et le code d'accès à l'entrée de l'immeuble. L'entreprise dit avoir bloqué l'accès, prévenu l'Agence coréenne de l'internet et de la sécurité (KISA) et, selon ZDNet Korea, la commission de protection des données personnelles et la police. Elle annonce un examen de ses interfaces de programmation et de ses vulnérabilités, et prévient les clients concernés un par un.</p>
+      <p class="meta">Sources&nbsp;: <a href="https://www.koreaherald.com/article/10965995">Korea Herald</a>, <a href="https://zdnet.co.kr/view/?no=20261210162445">ZDNet Korea</a>, <a href="https://newsis.com/view/NISX20261210_0003903945">Newsis</a></p>
+    </article>
+    <article class="brief" id="a4">
+      <p class="zone">Sécurité</p>
+      <h3>Des attaquants exploitent une faille des passerelles de messagerie Cisco qui permet d'exécuter des commandes avec les droits les plus élevés</h3>
+      <p>Cisco a publié le 9 décembre un avis de sécurité sur la faille CVE-2026-131530 de Secure Email Gateway, sa passerelle qui filtre le courrier électronique entrant des entreprises. Le moteur antispam analyse mal les en-têtes des messages&nbsp;: un attaquant sans authentification peut y cacher du code et, par une chaîne de défauts, exécuter des commandes avec les droits root. Le score de gravité de la faille est de 6,5 sur 10, mais Cisco classe l'avis comme critique en raison de cette chaîne. Cisco indique avoir eu connaissance en décembre d'une exploitation active&nbsp;; l'agence américaine de cybersécurité (CISA) a ajouté la faille le 9 décembre à son catalogue des vulnérabilités exploitées. Toutes les passerelles physiques et virtuelles dont le moteur antispam est antérieur à la version 3.13.3-118 sont touchées, quelle que soit leur configuration&nbsp;; la mise à jour du moteur ne demande ni changement de version du système ni redémarrage, et il n'existe pas de mesure de contournement. Selon Cisco, le service hébergé a déjà été corrigé&nbsp;; selon The Register, l'entreprise a contacté les clients du service hébergé dont les instances ont pu être compromises. Cisco dit avoir trouvé la faille lors d'analyses de sécurité internes.</p>
+      <p class="meta">Sources&nbsp;: <a href="https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW">Cisco</a>, <a href="https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog">CISA</a>, <a href="https://www.theregister.com/patches/2026/12/10/cisco-secure-email-gateway-remote-code-execution-vuln-under-active-exploit-says-cisa/5315861">The Register</a>, <a href="https://www.heise.de/news/Luecken-in-F5-BIG-IP-Cisco-Secure-Email-NET-und-WhatsApp-attackiert-11555654.html">Heise</a></p>
+    </article>
+    <article class="brief" id="a5">
+      <p class="zone">États-Unis</p>
+      <h3>OpenAI publie la consommation d'électricité et d'eau d'une requête à ChatGPT et Codex&nbsp;: 0,33 Wh en médiane, 2,9 Wh en moyenne</h3>
+      <p>OpenAI a publié le 9 décembre une étude sur l'électricité et l'eau consommées pour répondre aux requêtes de ChatGPT et de Codex, mesurées en juillet 2026&nbsp;; chiffres de l'entreprise, non vérifiés par un tiers. Une requête consomme 0,33 Wh en médiane et 2,9 Wh en moyenne&nbsp;; 90&nbsp;% des requêtes consomment au plus 2,7 Wh. Selon OpenAI, la moyenne est tirée vers le haut par une petite part de tâches longues, comme une revue de code complète. La consommation d'eau sur le site des centres de données est de 0,002 ml en médiane et 0,97 ml en moyenne&nbsp;; en ajoutant l'eau utilisée pour produire l'électricité, calculée pour les seuls sites américains, elle atteint 0,91 ml en médiane et 11 ml en moyenne. Entre mars et juillet, la consommation moyenne d'électricité par requête a baissé de 27&nbsp;% et celle d'eau sur site de 49&nbsp;%, attribuées surtout à des améliorations logicielles. L'étude porte sur des centres de données représentant un peu plus d'un quart de la capacité d'inférence d'OpenAI et, selon heise, sur 0,1&nbsp;% des requêtes de juillet&nbsp;; elle exclut l'entraînement des modèles, l'usage par l'interface de programmation, la construction des centres de données et la fabrication des puces. Heise et Next relèvent que les données brutes ne sont pas publiées, ce qui empêche une vérification indépendante. En 2025, Sam Altman avait avancé 0,34 Wh par requête à ChatGPT, sans publier de méthode.</p>
+      <p class="meta">Sources&nbsp;: <a href="https://openai.com/index/how-much-water-and-electricity-does-ai-use/">OpenAI</a>, <a href="https://www.heise.de/news/OpenAI-Zehn-Prozent-der-KI-Anfragen-verbrauchen-mehr-als-die-Haelfte-des-Stroms-11555960.html">Heise</a>, <a href="https://next.ink/273514/29-wh-et-1-ml-par-requete-chatgpt-on-plonge-dans-les-eaux-troubles-dopenai/">Next</a>, <a href="https://www.lemondeinformatique.fr/donnees-ia/chatgpt-et-codex-openai-annonce-une-baisse-de-27-de-la-consommation-electrique-par-requete">Le Monde Informatique</a></p>
+    </article>
+  </section>
+
+  <section class="tool" id="outil" aria-labelledby="tool-title">
+    <p class="tool-head">L'outil open source du jour</p>
+    <h2 id="tool-title">TensorFlow, la bibliothèque d'apprentissage automatique de Google, ne recevra plus que des correctifs</h2>
+    <div class="tool-grid">
+      <div>
+        <p>TensorFlow est une bibliothèque de calcul pour entraîner et faire fonctionner des réseaux de neurones, sur processeur, carte graphique ou puce TPU de Google, utilisable surtout en Python. Google l'a publiée en open source en novembre 2015.</p>
+        <p>Avec la version 2.22, annoncée le 9 décembre, Google indique que l'équipe consacrera désormais ses moyens «&nbsp;exclusivement&nbsp;» à la correction des défauts critiques et à la mise à jour des dépendances, avec des versions mineures publiées au besoin, par exemple pour les nouvelles versions de Python&nbsp;; les correctifs critiques proposés par la communauté restent examinés. Pour les nouveaux travaux d'IA générative, Google recommande Keras 3, JAX et TorchTPU, et invite les utilisateurs de TensorFlow Lite à passer à LiteRT. La version 2.22 ajoute la prise en charge de Python 3.14 et des paquets pour CUDA 13&nbsp;; TensorBoard n'est plus installé par défaut.</p>
+        <p class="meta">Dépôt&nbsp;: <a href="https://github.com/tensorflow/tensorflow">github.com/tensorflow/tensorflow</a>, consulté le 11 décembre.</p>
+      </div>
+      <dl class="facts">
+        <div><dt>Licence</dt><dd>Apache 2.0, vérifiée dans le fichier LICENSE du dépôt, licence reconnue OSI</dd></div>
+        <div><dt>Activité</dt><dd>201&nbsp;390 étoiles, 77&nbsp;305 forks, 205&nbsp;206 commits et 414 issues ouvertes au 11 décembre, environ 3&nbsp;100 pull requests ouvertes (compteur arrondi par le service shields.io)&nbsp;; dernière version 2.22.0, étiquetée dans le dépôt le 30 novembre 2026 et annoncée le 9 décembre&nbsp;; commits et version relevés dans le dépôt Git, autres compteurs relevés par des services tiers, l'API de GitHub refusant les requêtes de l'outil de fabrication ce jour</dd></div>
+        <div><dt>Qui</dt><dd>Google, qui développe le projet&nbsp;; premier commit public le 6 novembre 2015</dd></div>
+        <div><dt>À savoir</dt><dd>Google ne dit pas jusqu'à quand il maintiendra la bibliothèque. La branche principale du dépôt prépare une version 2.23 qui change le système de compilation et met à jour des dépendances. Selon The Register, Hugging Face a retiré en janvier la prise en charge de TensorFlow dans sa bibliothèque Transformers.</dd></div>
+      </dl>
+    </div>
+  </section>
+</main>
+<nav class="suite" aria-label="Autres numéros">
+  <a href="daily-technews-2026-12-10.html" rel="prev">Numéro précédent&nbsp;: <span class="num">054</span></a>
+  <a href="archives.html">Tous les numéros</a>
+</nav>
+</div>
+</body>
+</html>

@@ -5,10 +5,99 @@
   <id>https://ccak1.github.io/kiosque/daily-technews/</id>
   <link rel="self" type="application/atom+xml" href="https://ccak1.github.io/kiosque/daily-technews/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/?utm_source=rss"/>
-  <updated>2026-12-10T07:00:00+01:00</updated>
+  <updated>2026-12-11T07:00:00+01:00</updated>
   <author><name>Cyril Caritey</name></author>
   <icon>https://ccak1.github.io/kiosque/daily-technews/icone.png</icon>
   <logo>https://ccak1.github.io/kiosque/daily-technews/icone.png</logo>
+  <entry>
+    <author><name>Cyril Caritey</name></author>
+    <title>Cloudflare coupera son résolveur DNS 1.1.1.1 en Belgique le 2 janvier plutôt que d&#39;y bloquer des sites de streaming sportif illégal</title>
+    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-11.html#a1</id>
+    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-11.html?a=1&amp;utm_source=rss#a1"/>
+    <published>2026-12-11T07:00:00+01:00</published>
+    <updated>2026-12-11T07:00:00+01:00</updated>
+    <category term="Belgique"/>
+    <content type="html">
+&lt;p&gt;&lt;strong&gt;Cloudflare a annoncé le 10 décembre qu&#39;il cessera le 2 janvier 2027 de fournir son résolveur DNS public 1.1.1.1 aux internautes situés en Belgique. Le tribunal de l&#39;entreprise francophone de Bruxelles lui ordonne de bloquer par ce service des sites accusés de diffuser illégalement des compétitions sportives, sous peine d&#39;une astreinte de 100&amp;nbsp;000 euros par jour. L&#39;entreprise a fait appel, mais selon elle l&#39;appel ne sera pas jugé avant que les astreintes commencent à courir en janvier.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Un résolveur DNS traduit les noms de domaine en adresses IP&amp;nbsp;: sans lui, un navigateur ou une application ne trouve pas le serveur à contacter. L&#39;ordonnance a été rendue en mars 2025 à la demande de DAZN et de The 12th Player, diffuseurs du championnat de Belgique de football, sans que Cloudflare soit entendu&amp;nbsp;; l&#39;entreprise dit en avoir été informée en avril 2025. Selon Cloudflare, elle vise aussi les résolveurs publics de Google et de Cisco. Selon Next, le service belge de lutte contre le piratage a pris une décision d&#39;exécution le 7 septembre 2026.&lt;/p&gt;
+&lt;p&gt;Selon le billet de Cloudflare, signé par Patrick Nemeroff, vice-président chargé des affaires juridiques, et Steve Goldsmith, vice-président chargé des produits, bloquer des sites par 1.1.1.1 demanderait des changements du service que l&#39;entreprise juge irréalisables. À partir du 2 janvier, les requêtes venues d&#39;adresses IP localisées en Belgique recevront une erreur au lieu d&#39;une réponse. La localisation des adresses IP étant imprécise, Cloudflare prévient que des internautes du nord de la France ou du sud des Pays-Bas peuvent être touchés. Les appareils dans lesquels l&#39;adresse 1.1.1.1 est inscrite en dur ne pourront plus trouver les sites, et certains devront être remplacés si leur fabricant ne publie pas de mise à jour. Les services Zero Trust et WARP de Cloudflare ne sont pas concernés.&lt;/p&gt;
+&lt;p&gt;Cloudflare ne peut pas prévenir les utilisateurs un par un, car le service ne conserve pas leur identité&amp;nbsp;; il indique que 1.1.1.1 sert en Belgique des abonnés des principaux fournisseurs d&#39;accès, des administrations, des hôpitaux, des universités, des opérateurs ferroviaires et énergétiques, des banques et des institutions européennes, sans donner de chiffre. Une page, one.one.one.one/help, permet de vérifier si un appareil utilise le résolveur. Selon The Register, Google a choisi de bloquer les domaines visés et son résolveur reste disponible&amp;nbsp;; Cisco avait retiré son service OpenDNS de Belgique, l&#39;avait rétabli, et a indiqué en septembre au tribunal qu&#39;il s&#39;attendait à le retirer de nouveau.&lt;/p&gt;
+&lt;p&gt;D&#39;autres résolveurs publics ont quitté des pays européens pour la même raison. La fondation suisse Quad9 a retiré son résolveur 9.9.9.9 de France le 24 novembre, selon Next, après une ordonnance obtenue par beIN Sports&amp;nbsp;; Cisco avait retiré OpenDNS de France en 2024 après une ordonnance obtenue par Canal+. Le 7 octobre, selon Next, le tribunal judiciaire de Paris a accepté que Cloudflare exécute une ordonnance de blocage par son réseau de diffusion de contenus plutôt que par son résolveur.&lt;/p&gt;
+&lt;p&gt;Sources&amp;nbsp;: &lt;a href=&#34;https://blog.cloudflare.com/1111-withdrawal-from-belgium/&#34;&gt;Cloudflare&lt;/a&gt;, &lt;a href=&#34;https://www.theregister.com/networks/2026/12/10/cloudflare-to-ditch-belgian-dns-service-rather-than-play-copyright-cop/5315913&#34;&gt;The Register&lt;/a&gt;, &lt;a href=&#34;https://next.ink/273515/cloudflare-annonce-le-retrait-de-son-resolveur-dns-1-1-1-1-de-belgique/&#34;&gt;Next&lt;/a&gt;, &lt;a href=&#34;https://www.techzine.eu/news/infrastructure/146494/cloudflare-withdraws-1-1-1-1-from-belgium-following-dns-blocking-order/&#34;&gt;Techzine&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-11.html?a=1&amp;amp;utm_source=rss#a1&#34;&gt;Daily Technews n° 055, vendredi 11 décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <author><name>Cyril Caritey</name></author>
+    <title>La CNIL met en demeure le ministère des Comptes publics après le vol de données fiscales et cadastrales de plus d&#39;un million de personnes</title>
+    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-11.html#a2</id>
+    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-11.html?a=2&amp;utm_source=rss#a2"/>
+    <published>2026-12-11T06:59:59+01:00</published>
+    <updated>2026-12-11T06:59:59+01:00</updated>
+    <category term="France"/>
+    <content type="html">
+&lt;p&gt;La Commission nationale de l&#39;informatique et des libertés (CNIL) a rendu publique le 10 décembre la mise en demeure adressée le 26 novembre au ministère de l&#39;Action et des Comptes publics, dont dépend la direction générale des finances publiques (DGFiP). Au cours de l&#39;été 2026, deux attaques visant l&#39;application de messagerie «&amp;nbsp;e-contacts&amp;nbsp;» et le serveur de données cadastrales destiné aux professionnels ont permis de voler les données fiscales et cadastrales de plus d&#39;un million de particuliers et de professionnels, selon la CNIL. La commission relève sept manquements&amp;nbsp;: aucune durée de conservation appliquée aux données d&#39;e-contacts, gardées sans limite depuis 2016 selon Next&amp;nbsp;; un accès à distance à deux portails sans authentification à plusieurs facteurs&amp;nbsp;; des agents autorisés à se connecter depuis leur ordinateur personnel, où un logiciel espion a volé leurs identifiants&amp;nbsp;; des droits d&#39;accès trop larges&amp;nbsp;; aucune séparation des données entre services locaux, ce qui a donné accès à des données de tout le pays&amp;nbsp;; des requêtes non journalisées, qui ont retardé la détection&amp;nbsp;; aucune alerte automatique sur les activités inhabituelles. Le ministère a six mois pour se mettre en conformité. À défaut, la présidente de la CNIL peut saisir la formation restreinte, qui peut prononcer une sanction.&lt;/p&gt;
+&lt;p&gt;Sources&amp;nbsp;: &lt;a href=&#34;https://cnil.fr/fr/mise-en-demeure-dgfip&#34;&gt;CNIL&lt;/a&gt;, &lt;a href=&#34;https://next.ink/273425/vol-de-donnees-la-cnil-met-en-demeure-la-dgfip-pour-ses-nombreux-manquements/&#34;&gt;Next&lt;/a&gt;, &lt;a href=&#34;https://www.lemondeinformatique.fr/actualites/lire-cyberattaques-contre-le-fisc-la-cnil-denonce-les-faiblesses-de-bercy.html&#34;&gt;Le Monde Informatique&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-11.html?a=2&amp;amp;utm_source=rss#a2&#34;&gt;Daily Technews n° 055, vendredi 11 décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <author><name>Cyril Caritey</name></author>
+    <title>La plateforme de commerce en ligne Lotte On déclare le vol des données d&#39;environ 7,14 millions de membres</title>
+    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-11.html#a3</id>
+    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-11.html?a=3&amp;utm_source=rss#a3"/>
+    <published>2026-12-11T06:59:58+01:00</published>
+    <updated>2026-12-11T06:59:58+01:00</updated>
+    <category term="Corée du Sud"/>
+    <content type="html">
+&lt;p&gt;Lotte On, site de commerce en ligne du groupe sud-coréen Lotte Shopping, a annoncé le 10 décembre un accès extérieur non autorisé à ses systèmes, détecté le 5 décembre vers 10 heures. Selon l&#39;entreprise, citée par le Korea Herald, ZDNet Korea et Newsis, environ 7,14 millions de membres sont concernés&amp;nbsp;: pour 3,36 millions, seul leur identifiant CI a été volé, un code unique qui relie les données d&#39;une personne d&#39;un service à l&#39;autre en Corée du Sud&amp;nbsp;; pour 3,78 millions, d&#39;autres informations ont aussi été volées, qui varient selon les clients. Les données exposées comprennent le numéro de membre, le nom, le numéro de téléphone mobile, le compte bancaire de remboursement et, selon ZDNet Korea, le code douanier personnel et le code d&#39;accès à l&#39;entrée de l&#39;immeuble. L&#39;entreprise dit avoir bloqué l&#39;accès, prévenu l&#39;Agence coréenne de l&#39;internet et de la sécurité (KISA) et, selon ZDNet Korea, la commission de protection des données personnelles et la police. Elle annonce un examen de ses interfaces de programmation et de ses vulnérabilités, et prévient les clients concernés un par un.&lt;/p&gt;
+&lt;p&gt;Sources&amp;nbsp;: &lt;a href=&#34;https://www.koreaherald.com/article/10965995&#34;&gt;Korea Herald&lt;/a&gt;, &lt;a href=&#34;https://zdnet.co.kr/view/?no=20261210162445&#34;&gt;ZDNet Korea&lt;/a&gt;, &lt;a href=&#34;https://newsis.com/view/NISX20261210_0003903945&#34;&gt;Newsis&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-11.html?a=3&amp;amp;utm_source=rss#a3&#34;&gt;Daily Technews n° 055, vendredi 11 décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <author><name>Cyril Caritey</name></author>
+    <title>Des attaquants exploitent une faille des passerelles de messagerie Cisco qui permet d&#39;exécuter des commandes avec les droits les plus élevés</title>
+    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-11.html#a4</id>
+    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-11.html?a=4&amp;utm_source=rss#a4"/>
+    <published>2026-12-11T06:59:57+01:00</published>
+    <updated>2026-12-11T06:59:57+01:00</updated>
+    <category term="Sécurité"/>
+    <content type="html">
+&lt;p&gt;Cisco a publié le 9 décembre un avis de sécurité sur la faille CVE-2026-131530 de Secure Email Gateway, sa passerelle qui filtre le courrier électronique entrant des entreprises. Le moteur antispam analyse mal les en-têtes des messages&amp;nbsp;: un attaquant sans authentification peut y cacher du code et, par une chaîne de défauts, exécuter des commandes avec les droits root. Le score de gravité de la faille est de 6,5 sur 10, mais Cisco classe l&#39;avis comme critique en raison de cette chaîne. Cisco indique avoir eu connaissance en décembre d&#39;une exploitation active&amp;nbsp;; l&#39;agence américaine de cybersécurité (CISA) a ajouté la faille le 9 décembre à son catalogue des vulnérabilités exploitées. Toutes les passerelles physiques et virtuelles dont le moteur antispam est antérieur à la version 3.13.3-118 sont touchées, quelle que soit leur configuration&amp;nbsp;; la mise à jour du moteur ne demande ni changement de version du système ni redémarrage, et il n&#39;existe pas de mesure de contournement. Selon Cisco, le service hébergé a déjà été corrigé&amp;nbsp;; selon The Register, l&#39;entreprise a contacté les clients du service hébergé dont les instances ont pu être compromises. Cisco dit avoir trouvé la faille lors d&#39;analyses de sécurité internes.&lt;/p&gt;
+&lt;p&gt;Sources&amp;nbsp;: &lt;a href=&#34;https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW&#34;&gt;Cisco&lt;/a&gt;, &lt;a href=&#34;https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog&#34;&gt;CISA&lt;/a&gt;, &lt;a href=&#34;https://www.theregister.com/patches/2026/12/10/cisco-secure-email-gateway-remote-code-execution-vuln-under-active-exploit-says-cisa/5315861&#34;&gt;The Register&lt;/a&gt;, &lt;a href=&#34;https://www.heise.de/news/Luecken-in-F5-BIG-IP-Cisco-Secure-Email-NET-und-WhatsApp-attackiert-11555654.html&#34;&gt;Heise&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-11.html?a=4&amp;amp;utm_source=rss#a4&#34;&gt;Daily Technews n° 055, vendredi 11 décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <author><name>Cyril Caritey</name></author>
+    <title>OpenAI publie la consommation d&#39;électricité et d&#39;eau d&#39;une requête à ChatGPT et Codex : 0,33 Wh en médiane, 2,9 Wh en moyenne</title>
+    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-11.html#a5</id>
+    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-11.html?a=5&amp;utm_source=rss#a5"/>
+    <published>2026-12-11T06:59:56+01:00</published>
+    <updated>2026-12-11T06:59:56+01:00</updated>
+    <category term="États-Unis"/>
+    <content type="html">
+&lt;p&gt;OpenAI a publié le 9 décembre une étude sur l&#39;électricité et l&#39;eau consommées pour répondre aux requêtes de ChatGPT et de Codex, mesurées en juillet 2026&amp;nbsp;; chiffres de l&#39;entreprise, non vérifiés par un tiers. Une requête consomme 0,33 Wh en médiane et 2,9 Wh en moyenne&amp;nbsp;; 90&amp;nbsp;% des requêtes consomment au plus 2,7 Wh. Selon OpenAI, la moyenne est tirée vers le haut par une petite part de tâches longues, comme une revue de code complète. La consommation d&#39;eau sur le site des centres de données est de 0,002 ml en médiane et 0,97 ml en moyenne&amp;nbsp;; en ajoutant l&#39;eau utilisée pour produire l&#39;électricité, calculée pour les seuls sites américains, elle atteint 0,91 ml en médiane et 11 ml en moyenne. Entre mars et juillet, la consommation moyenne d&#39;électricité par requête a baissé de 27&amp;nbsp;% et celle d&#39;eau sur site de 49&amp;nbsp;%, attribuées surtout à des améliorations logicielles. L&#39;étude porte sur des centres de données représentant un peu plus d&#39;un quart de la capacité d&#39;inférence d&#39;OpenAI et, selon heise, sur 0,1&amp;nbsp;% des requêtes de juillet&amp;nbsp;; elle exclut l&#39;entraînement des modèles, l&#39;usage par l&#39;interface de programmation, la construction des centres de données et la fabrication des puces. Heise et Next relèvent que les données brutes ne sont pas publiées, ce qui empêche une vérification indépendante. En 2025, Sam Altman avait avancé 0,34 Wh par requête à ChatGPT, sans publier de méthode.&lt;/p&gt;
+&lt;p&gt;Sources&amp;nbsp;: &lt;a href=&#34;https://openai.com/index/how-much-water-and-electricity-does-ai-use/&#34;&gt;OpenAI&lt;/a&gt;, &lt;a href=&#34;https://www.heise.de/news/OpenAI-Zehn-Prozent-der-KI-Anfragen-verbrauchen-mehr-als-die-Haelfte-des-Stroms-11555960.html&#34;&gt;Heise&lt;/a&gt;, &lt;a href=&#34;https://next.ink/273514/29-wh-et-1-ml-par-requete-chatgpt-on-plonge-dans-les-eaux-troubles-dopenai/&#34;&gt;Next&lt;/a&gt;, &lt;a href=&#34;https://www.lemondeinformatique.fr/donnees-ia/chatgpt-et-codex-openai-annonce-une-baisse-de-27-de-la-consommation-electrique-par-requete&#34;&gt;Le Monde Informatique&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-11.html?a=5&amp;amp;utm_source=rss#a5&#34;&gt;Daily Technews n° 055, vendredi 11 décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <author><name>Cyril Caritey</name></author>
+    <title>L&#39;outil open source du jour : TensorFlow, la bibliothèque d&#39;apprentissage automatique de Google, ne recevra plus que des correctifs</title>
+    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-11.html#outil</id>
+    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-11.html?outil&amp;utm_source=rss#outil"/>
+    <published>2026-12-11T06:59:55+01:00</published>
+    <updated>2026-12-11T06:59:55+01:00</updated>
+    <category term="L&#39;outil open source du jour"/>
+    <content type="html">
+&lt;p&gt;TensorFlow est une bibliothèque de calcul pour entraîner et faire fonctionner des réseaux de neurones, sur processeur, carte graphique ou puce TPU de Google, utilisable surtout en Python. Google l&#39;a publiée en open source en novembre 2015.&lt;/p&gt;
+&lt;p&gt;Avec la version 2.22, annoncée le 9 décembre, Google indique que l&#39;équipe consacrera désormais ses moyens «&amp;nbsp;exclusivement&amp;nbsp;» à la correction des défauts critiques et à la mise à jour des dépendances, avec des versions mineures publiées au besoin, par exemple pour les nouvelles versions de Python&amp;nbsp;; les correctifs critiques proposés par la communauté restent examinés. Pour les nouveaux travaux d&#39;IA générative, Google recommande Keras 3, JAX et TorchTPU, et invite les utilisateurs de TensorFlow Lite à passer à LiteRT. La version 2.22 ajoute la prise en charge de Python 3.14 et des paquets pour CUDA 13&amp;nbsp;; TensorBoard n&#39;est plus installé par défaut.&lt;/p&gt;
+&lt;p&gt;Dépôt&amp;nbsp;: &lt;a href=&#34;https://github.com/tensorflow/tensorflow&#34;&gt;github.com/tensorflow/tensorflow&lt;/a&gt;, consulté le 11 décembre.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Licence&lt;/strong&gt;&amp;nbsp;: Apache 2.0, vérifiée dans le fichier LICENSE du dépôt, licence reconnue OSI&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Activité&lt;/strong&gt;&amp;nbsp;: 201&amp;nbsp;390 étoiles, 77&amp;nbsp;305 forks, 205&amp;nbsp;206 commits et 414 issues ouvertes au 11 décembre, environ 3&amp;nbsp;100 pull requests ouvertes (compteur arrondi par le service shields.io)&amp;nbsp;; dernière version 2.22.0, étiquetée dans le dépôt le 30 novembre 2026 et annoncée le 9 décembre&amp;nbsp;; commits et version relevés dans le dépôt Git, autres compteurs relevés par des services tiers, l&#39;API de GitHub refusant les requêtes de l&#39;outil de fabrication ce jour&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Qui&lt;/strong&gt;&amp;nbsp;: Google, qui développe le projet&amp;nbsp;; premier commit public le 6 novembre 2015&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;À savoir&lt;/strong&gt;&amp;nbsp;: Google ne dit pas jusqu&#39;à quand il maintiendra la bibliothèque. La branche principale du dépôt prépare une version 2.23 qui change le système de compilation et met à jour des dépendances. Selon The Register, Hugging Face a retiré en janvier la prise en charge de TensorFlow dans sa bibliothèque Transformers.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-11.html?outil&amp;amp;utm_source=rss#outil&#34;&gt;Daily Technews n° 055, vendredi 11 décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <author><name>Cyril Caritey</name></author>
     <title>Des attaquants exploitent la faille NemesIIS des serveurs web Windows dès le lendemain de son correctif, plus de 2 200 serveurs touchés selon Huntress</title>
@@ -794,93 +883,5 @@
 &lt;li&gt;&lt;strong&gt;À savoir&lt;/strong&gt;&amp;nbsp;: La recherche en langage courant est facultative et peut être retirée à la compilation&amp;nbsp;; l&#39;annonce ne nomme pas le modèle utilisé ni le matériel nécessaire. Le paquet Linux est un AppImage 64 bits, Qt 5 n&#39;est plus pris en charge, et la prise en charge de PostgreSQL est repoussée à la version 9.3.0.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-11-30.html?outil&amp;amp;utm_source=rss#outil&#34;&gt;Daily Technews n° 046, lundi 30 novembre 2026&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <author><name>Cyril Caritey</name></author>
-    <title>1Password déclare le vol de noms, d&#39;adresses e-mail et de données de comptes clients par un attaquant entré par le compte GitHub d&#39;un employé</title>
-    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-11-27.html#a1</id>
-    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-11-27.html?a=1&amp;utm_source=rss#a1"/>
-    <published>2026-11-27T07:00:00+01:00</published>
-    <updated>2026-11-27T07:00:00+01:00</updated>
-    <category term="Canada"/>
-    <content type="html">
-&lt;p&gt;&lt;strong&gt;L&#39;éditeur canadien du gestionnaire de mots de passe 1Password a publié le 25 novembre un billet sur un incident de sécurité&amp;nbsp;: un attaquant a pris le contrôle du compte GitHub professionnel d&#39;un employé, a eu accès au code source et a poussé du code malveillant dans des services internes, qui ont téléchargé des données d&#39;administration des comptes d&#39;une partie des clients. Selon l&#39;entreprise, le contenu des coffres-forts des clients n&#39;a jamais été accessible à l&#39;attaquant.&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;L&#39;enquête a commencé le 19 novembre, quand 1Password a relevé des indices d&#39;accès au compte GitHub de l&#39;employé, selon le billet. Les données copiées comprennent les noms et adresses e-mail des clients concernés et des métadonnées internes de compte que l&#39;entreprise qualifie de non secrètes. Selon SecurityWeek et TechSpot, elles comprennent aussi des jetons de certains liens d&#39;invitation et de récupération de compte envoyés par e-mail.&lt;/p&gt;
-&lt;p&gt;Le billet indique que des paramètres du protocole d&#39;authentification SRP (Secure Remote Password) font partie des données copiées. Selon SecurityWeek, il s&#39;agit de vérificateurs SRP calculés à partir du mot de passe et de la clé secrète de chaque utilisateur, qui ne permettent pas de se connecter directement à un compte. 1Password n&#39;a pas donné le nombre de clients concernés ni expliqué comment le compte GitHub de l&#39;employé a été compromis.&lt;/p&gt;
-&lt;p&gt;L&#39;entreprise a désactivé le compte GitHub de l&#39;employé, révoqué le jeton volé et supprimé les accès créés par l&#39;attaquant. Les codes d&#39;invitation et de récupération passent de six chiffres à dix caractères. 1Password indique que ses clients n&#39;ont rien à modifier dans leur compte et annonce une analyse des causes dans les prochaines semaines, une fois l&#39;enquête terminée.&lt;/p&gt;
-&lt;p&gt;Sources&amp;nbsp;: &lt;a href=&#34;https://1password.com/blog/update-on-nov-2026-security-incident&#34;&gt;1Password&lt;/a&gt;, &lt;a href=&#34;https://www.securityweek.com/1password-breach-exposes-customer-data-internal-source-code/&#34;&gt;SecurityWeek&lt;/a&gt;, &lt;a href=&#34;https://www.techspot.com/news/114711-1password-confirms-data-breach-after-hacker-compromises-employee.html&#34;&gt;TechSpot&lt;/a&gt;, &lt;a href=&#34;https://heise.de/news/Donnerstag-Datenabfluss-bei-1Password-1-Million-Rechenzentren-im-All-erlaubt-11538479.html&#34;&gt;heise online&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-11-27.html?a=1&amp;amp;utm_source=rss#a1&#34;&gt;Daily Technews n° 045, vendredi 27 novembre 2026&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <author><name>Cyril Caritey</name></author>
-    <title>Le FinCEN, service du Trésor américain contre le blanchiment, coupe une partie de ses systèmes après un accès non autorisé</title>
-    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-11-27.html#a2</id>
-    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-11-27.html?a=2&amp;utm_source=rss#a2"/>
-    <published>2026-11-27T06:59:59+01:00</published>
-    <updated>2026-11-27T06:59:59+01:00</updated>
-    <category term="États-Unis"/>
-    <content type="html">
-&lt;p&gt;Le Financial Crimes Enforcement Network (FinCEN), le service du Trésor américain qui reçoit les déclarations des banques sur les opérations suspectes, a déclaré le 25 novembre enquêter sur un incident de cybersécurité qui a donné un accès non autorisé à une partie limitée de ses systèmes, et en avoir mis certains hors ligne par précaution, selon ABC News et The Record. Le site de dépôt des déclarations BSA E-Filing reste en ligne, mais certains services peuvent être indisponibles&amp;nbsp;; le canal de dépôt automatisé par lots SDTM (Secure Data Transfer Mode) est touché. Une ordonnance du FinCEN, FIN-2026-R002, datée du 24 novembre, accorde aux établissements qui utilisaient ce canal au 18 novembre un délai jusqu&#39;au 30 décembre pour les déclarations dues entre le 18 novembre et le 29 décembre. Le FinCEN travaille avec le FBI, l&#39;agence de cybersécurité CISA et des experts extérieurs, et n&#39;a dit ni quelles données ont été consultées ni qui est responsable, selon Government Executive. L&#39;incident suit l&#39;intrusion déclarée par la CIA et le bureau du directeur du renseignement national, rapportée le 24 novembre par le New York Times, selon Help Net Security.&lt;/p&gt;
-&lt;p&gt;Sources&amp;nbsp;: &lt;a href=&#34;https://www.fincen.gov/sites/default/files/100/ORDER-FIN-2026-R002.pdf&#34;&gt;FinCEN (ordonnance FIN-2026-R002)&lt;/a&gt;, &lt;a href=&#34;https://abcnews.com/US/treasurys-fincen-cybersecurity-incident-includes-unauthorized-access-systems/story?id=138432822&#34;&gt;ABC News&lt;/a&gt;, &lt;a href=&#34;https://therecord.media/treasury-fincen-takes-systems-offline-after-cyber-incident&#34;&gt;The Record&lt;/a&gt;, &lt;a href=&#34;https://www.govexec.com/technology/2026/11/treasurys-financial-crimes-bureau-takes-systems-offline-after-hack/417443/&#34;&gt;Government Executive&lt;/a&gt;, &lt;a href=&#34;https://www.helpnetsecurity.com/2026/11/26/fincen-breach-systems-offline/&#34;&gt;Help Net Security&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-11-27.html?a=2&amp;amp;utm_source=rss#a2&#34;&gt;Daily Technews n° 045, vendredi 27 novembre 2026&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <author><name>Cyril Caritey</name></author>
-    <title>L&#39;AFP coupe AFP Forum, la plateforme de téléchargement de ses dépêches, photos et vidéos, après une cyberattaque</title>
-    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-11-27.html#a3</id>
-    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-11-27.html?a=3&amp;utm_source=rss#a3"/>
-    <published>2026-11-27T06:59:58+01:00</published>
-    <updated>2026-11-27T06:59:58+01:00</updated>
-    <category term="France"/>
-    <content type="html">
-&lt;p&gt;L&#39;Agence France-Presse a été visée par une cyberattaque dans la nuit du 25 au 26 novembre, à partir de 1 h 30 heure de Paris, selon un courriel interne de la direction cité par Al Jazeera. L&#39;attaque visait AFP Forum, l&#39;une des plateformes sur lesquelles les clients de l&#39;agence consultent et téléchargent ses contenus. Les équipes de l&#39;AFP ont contenu l&#39;intrusion et mis AFP Forum hors ligne par précaution&amp;nbsp;; la plateforme reste indisponible jusqu&#39;à nouvel ordre, et l&#39;agence propose d&#39;autres moyens d&#39;accès à ses abonnés, selon Bernama, qui cite l&#39;agence Anadolu, et Clubic. Une enquête est en cours avec des experts extérieurs, et l&#39;AFP indique n&#39;avoir à ce stade aucune information sur les auteurs. L&#39;agence avait déjà subi une cyberattaque fin septembre 2024 contre une partie des systèmes qui livrent ses contenus aux clients.&lt;/p&gt;
-&lt;p&gt;Sources&amp;nbsp;: &lt;a href=&#34;https://www.aljazeera.com/news/2026/11/27/global-news-agency-afp-reports-cyberattack-shuts-down-content-platform&#34;&gt;Al Jazeera&lt;/a&gt;, &lt;a href=&#34;https://www.clubic.com/actualite-641320-l-afp-coupe-l-acces-a-sa-plateforme-apres-une-cyberattaque.html&#34;&gt;Clubic&lt;/a&gt;, &lt;a href=&#34;https://www.bernama.com/en/world/news.php?id=2640136&#34;&gt;Bernama&lt;/a&gt;, &lt;a href=&#34;https://fr.qz.com/afp-cyberattaque-plateforme-afp-forum-inaccessible-112626&#34;&gt;Quartz&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-11-27.html?a=3&amp;amp;utm_source=rss#a3&#34;&gt;Daily Technews n° 045, vendredi 27 novembre 2026&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <author><name>Cyril Caritey</name></author>
-    <title>Palo Alto Networks corrige dans ses pare-feu la faille Fragnesia du noyau Linux, utilisée pour en prendre le contrôle complet</title>
-    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-11-27.html#a4</id>
-    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-11-27.html?a=4&amp;utm_source=rss#a4"/>
-    <published>2026-11-27T06:59:57+01:00</published>
-    <updated>2026-11-27T06:59:57+01:00</updated>
-    <category term="Sécurité"/>
-    <content type="html">
-&lt;p&gt;Palo Alto Networks a publié le 25 novembre le bulletin PAN-SA-2026-0015, qui corrige dans PAN-OS, le système de ses pare-feu, la CVE-2026-46300, surnommée Fragnesia, une faille du noyau Linux qui permet d&#39;obtenir les droits root. Selon l&#39;éditeur, des attaquants l&#39;ont enchaînée avec PHP2Shell, deux failles du langage PHP (CVE-2026-109618 et CVE-2026-109619) qui permettent d&#39;exécuter du code à distance sans authentification, pour prendre le contrôle complet de pare-feu dont l&#39;interface d&#39;administration était exposée sur Internet. Fragnesia ne peut pas être exploitée seule à distance&amp;nbsp;: la seule méthode connue passe d&#39;abord par PHP2Shell, selon le bulletin. Les administrateurs qui ont appliqué les correctifs PHP2Shell d&#39;octobre sont protégés contre l&#39;enchaînement observé, indique Palo Alto, qui recommande d&#39;appliquer aussi les correctifs de Fragnesia et de retirer tout accès Internet aux interfaces d&#39;administration.&lt;/p&gt;
-&lt;p&gt;Sources&amp;nbsp;: &lt;a href=&#34;https://security.paloaltonetworks.com/PAN-SA-2026-0015&#34;&gt;Palo Alto Networks&lt;/a&gt;, &lt;a href=&#34;https://www.bleepingcomputer.com/news/security/palo-alto-networks-warns-of-fragnesia-flaw-exploited-in-pan-os-attacks/&#34;&gt;BleepingComputer&lt;/a&gt;, &lt;a href=&#34;https://www.securityweek.com/palo-alto-networks-patches-fragnesia-flaw-used-to-root-firewalls/&#34;&gt;SecurityWeek&lt;/a&gt;, &lt;a href=&#34;https://www.heise.de/en/news/Palo-Alto-Attacks-target-PAN-OS-firewalls-with-exposed-management-access-11538882.html&#34;&gt;heise online&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-11-27.html?a=4&amp;amp;utm_source=rss#a4&#34;&gt;Daily Technews n° 045, vendredi 27 novembre 2026&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <author><name>Cyril Caritey</name></author>
-    <title>La FIFA déclare un accès non autorisé à des données personnelles et professionnelles lors d&#39;une cyberattaque</title>
-    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-11-27.html#a5</id>
-    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-11-27.html?a=5&amp;utm_source=rss#a5"/>
-    <published>2026-11-27T06:59:56+01:00</published>
-    <updated>2026-11-27T06:59:56+01:00</updated>
-    <category term="Suisse"/>
-    <content type="html">
-&lt;p&gt;La Fédération internationale de football, dont le siège est à Zurich, a déclaré le 26 novembre avoir subi une cyberattaque criminelle qui a donné un accès non autorisé à «&amp;nbsp;un ensemble limité d&#39;informations personnelles et professionnelles&amp;nbsp;», et travailler avec les autorités, dont les services de police, selon l&#39;Associated Press, citée par le Washington Times, et UPI. La FIFA n&#39;a pas dit quand l&#39;attaque a eu lieu, combien de personnes sont concernées ni quelles informations ont été prises. Un groupe qui se nomme Handsome Boy Hacking Club a revendiqué l&#39;attaque, publié des captures d&#39;écran et affirme avoir pris plus de 12 Go de données&amp;nbsp;; ce chiffre est celui du groupe et n&#39;est pas vérifié, selon Inside World Football et UPI.&lt;/p&gt;
-&lt;p&gt;Sources&amp;nbsp;: &lt;a href=&#34;https://www.washingtontimes.com/news/2026/nov/26/cyberattack-accessed-personal-business-information-fifa-says/&#34;&gt;Associated Press, via le Washington Times&lt;/a&gt;, &lt;a href=&#34;https://www.upi.com/Sports_News/2026/11/26/FIFA-soccer-football-hack/3621795708514/&#34;&gt;UPI&lt;/a&gt;, &lt;a href=&#34;https://www.insideworldfootball.com/2026/11/27/fifa-hit-by-cyber-attack-personal-and-business-data-stolen&#34;&gt;Inside World Football&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-11-27.html?a=5&amp;amp;utm_source=rss#a5&#34;&gt;Daily Technews n° 045, vendredi 27 novembre 2026&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <author><name>Cyril Caritey</name></author>
-    <title>L&#39;outil open source du jour : zizmor, l&#39;analyseur de sécurité des chaînes d&#39;intégration continue, ajoute un contrôle des extractions de code dangereuses</title>
-    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-11-27.html#outil</id>
-    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-11-27.html?outil&amp;utm_source=rss#outil"/>
-    <published>2026-11-27T06:59:55+01:00</published>
-    <updated>2026-11-27T06:59:55+01:00</updated>
-    <category term="L&#39;outil open source du jour"/>
-    <content type="html">
-&lt;p&gt;zizmor est un outil d&#39;analyse statique, en ligne de commande, qui cherche et corrige des failles de sécurité dans les fichiers de configuration des chaînes d&#39;intégration et de déploiement continus&amp;nbsp;: GitHub Actions, Dependabot et pre-commit. Il détecte notamment les injections dans les modèles qui permettent à un attaquant d&#39;exécuter son code, les identifiants conservés ou divulgués par erreur, les permissions trop larges accordées aux machines d&#39;exécution et les références Git trompeuses.&lt;/p&gt;
-&lt;p&gt;La version 1.33.0, publiée le 22 novembre, ajoute le contrôle dangerous-checkout, qui repère les extractions de code Git dangereuses, pour l&#39;instant limité à l&#39;action actions/checkout&amp;nbsp;; la version 1.33.1 a suivi le même jour avec une correction. zizmor est écrit en Rust et s&#39;installe avec Homebrew, pip ou pipx, selon sa documentation.&lt;/p&gt;
-&lt;p&gt;Dépôt&amp;nbsp;: &lt;a href=&#34;https://github.com/zizmorcore/zizmor&#34;&gt;github.com/zizmorcore/zizmor&lt;/a&gt;, consulté le 27 novembre.&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Licence&lt;/strong&gt;&amp;nbsp;: MIT, vérifiée dans le fichier LICENSE du dépôt (licence reconnue OSI)&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Activité&lt;/strong&gt;&amp;nbsp;: 1&amp;nbsp;681 commits au 27 novembre, dernière release v1.33.1 le 22 novembre 2026, relevés dans le dépôt Git&amp;nbsp;; étoiles, forks, issues et pull requests ouvertes non relevés, la page du dépôt n&#39;étant pas accessible à l&#39;outil de fabrication ce jour&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Qui&lt;/strong&gt;&amp;nbsp;: William Woodruff, auteur de 1&amp;nbsp;164 commits sur 1&amp;nbsp;681 et titulaire du copyright de la licence, au sein de l&#39;organisation GitHub zizmorcore&amp;nbsp;; premier commit le 19 août 2024&amp;nbsp;; développement financé par des sponsors, dont Grafana Labs selon le README&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;À savoir&lt;/strong&gt;&amp;nbsp;: L&#39;outil analyse la configuration, pas les comptes&amp;nbsp;: il ne détecte pas le vol d&#39;un compte ou d&#39;un jeton GitHub. Il couvre GitHub Actions, Dependabot et pre-commit, pas les autres plateformes d&#39;intégration continue. Le projet repose pour l&#39;essentiel sur un seul développeur.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-11-27.html?outil&amp;amp;utm_source=rss#outil&#34;&gt;Daily Technews n° 045, vendredi 27 novembre 2026&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

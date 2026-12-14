@@ -5,10 +5,86 @@
   <id>https://ccak1.github.io/kiosque/daily-technews/</id>
   <link rel="self" type="application/atom+xml" href="https://ccak1.github.io/kiosque/daily-technews/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/?utm_source=rss"/>
-  <updated>2026-12-11T07:00:00+01:00</updated>
+  <updated>2026-12-14T07:00:00+01:00</updated>
   <author><name>Cyril Caritey</name></author>
   <icon>https://ccak1.github.io/kiosque/daily-technews/icone.png</icon>
   <logo>https://ccak1.github.io/kiosque/daily-technews/icone.png</logo>
+  <entry>
+    <author><name>Cyril Caritey</name></author>
+    <title>Après une cyberattaque contre le ministère de l&#39;Intérieur, la Tchéquie suspend deux jours la délivrance des papiers d&#39;identité et ses portails administratifs</title>
+    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-14.html#a1</id>
+    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-14.html?a=1&amp;utm_source=rss#a1"/>
+    <published>2026-12-14T07:00:00+01:00</published>
+    <updated>2026-12-14T07:00:00+01:00</updated>
+    <category term="Tchéquie"/>
+    <content type="html">
+&lt;p&gt;&lt;strong&gt;Le ministère tchèque de l&#39;Intérieur a détecté le jeudi 10 décembre dans l&#39;après-midi une cyberattaque que le ministre, Lubomír Metnar, a qualifiée de «&amp;nbsp;très sérieuse et puissante&amp;nbsp;». Le ministère a coupé tout son réseau d&#39;internet par précaution. La délivrance des passeports, cartes d&#39;identité et permis de conduire a été suspendue le vendredi 11 décembre, ainsi que le portail des citoyens et l&#39;application d&#39;identité numérique eDoklady. La plupart des services ont été rétablis le samedi 12 décembre.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Selon l&#39;Agence numérique et de l&#39;information (DIA), trois services ont été coupés&amp;nbsp;: le portail des citoyens, qui donne accès aux démarches en ligne et aux boîtes de messagerie officielles, le portail de l&#39;administration publique et eDoklady, l&#39;application qui permet de prouver son identité avec un téléphone au lieu d&#39;une carte d&#39;identité. Selon The Record, tous les bureaux du ministère chargés de l&#39;immigration sont restés fermés vendredi, et des services municipaux et certaines procédures judiciaires ont été perturbés. La police et les services d&#39;urgence ont continué à fonctionner.&lt;/p&gt;
+&lt;p&gt;Lors d&#39;une conférence de presse vendredi, Lubomír Metnar a expliqué que l&#39;ampleur de l&#39;attaque avait obligé le ministère à couper l&#39;ensemble de son réseau, et non quelques systèmes. Le premier vice-ministre, Lukáš Klučka, a indiqué que la vitesse et le volume des opérations des attaquants étaient inhabituels, et que ceux-ci n&#39;avaient pas visé directement les registres de base de l&#39;État, coupés eux aussi par précaution. Ces registres ont été rétablis dans la nuit de jeudi à vendredi, et le système national d&#39;identité électronique vendredi matin.&lt;/p&gt;
+&lt;p&gt;Selon l&#39;agence de presse ČTK, le registre de la population, la délivrance des documents et les guichets Czech Point fonctionnaient de nouveau samedi matin&amp;nbsp;; samedi soir, la DIA a commencé à rouvrir le portail des citoyens, le portail de l&#39;administration et eDoklady. Dans la nuit de vendredi à samedi, l&#39;Institut national de contrôle des médicaments (SÚKL) a aussi coupé ses services, dont l&#39;ordonnance électronique, sur un soupçon de cyberattaque, avant de les rétablir dans la soirée&amp;nbsp;; Lubomír Metnar affirme que les deux incidents ne sont pas liés. Lukáš Klučka a démenti que le mode d&#39;attaque soit établi, en particulier qu&#39;il s&#39;agisse d&#39;une faille révélée par Microsoft deux jours plus tôt.&lt;/p&gt;
+&lt;p&gt;La police, les autorités de cybersécurité et les services de renseignement enquêtent. Les autorités n&#39;ont désigné aucun auteur et n&#39;ont pas dit si un rançongiciel était en cause&amp;nbsp;; le ministre estime que la coupure rapide a empêché un vol de données, mais l&#39;analyse technique se poursuit. Selon The Record, c&#39;est le deuxième incident en moins de deux semaines&amp;nbsp;: fin novembre, une tentative d&#39;attaque contre le portail des citoyens avait déjà conduit à couper ce portail, celui de l&#39;administration et eDoklady. En Grèce, le ministère de la Gouvernance numérique a annoncé avoir enregistré le 9 décembre 20&amp;nbsp;000 tentatives d&#39;intrusion venant de 1&amp;nbsp;300 ordinateurs en 15 minutes, selon BleepingComputer&amp;nbsp;; Lukáš Klučka dit ne disposer d&#39;aucune information reliant l&#39;attaque tchèque à d&#39;autres incidents en Europe.&lt;/p&gt;
+&lt;p&gt;Sources&amp;nbsp;: &lt;a href=&#34;https://therecord.media/cyberattack-hits-czech-interior-ministry&#34;&gt;The Record&lt;/a&gt;, &lt;a href=&#34;https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/&#34;&gt;BleepingComputer&lt;/a&gt;, &lt;a href=&#34;https://www.ceskenoviny.cz/zpravy/metnar-kyberutok-byl-velmi-razantni-weby-odstaveny-preventivne/2913857&#34;&gt;ČTK&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-14.html?a=1&amp;amp;utm_source=rss#a1&#34;&gt;Daily Technews n° 056, lundi 14 décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <author><name>Cyril Caritey</name></author>
+    <title>OpenAI publie GPT-6.3 Astra, qui analyse directement le son et la vidéo et peut travailler plus d&#39;une journée sur une même demande</title>
+    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-14.html#a2</id>
+    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-14.html?a=2&amp;utm_source=rss#a2"/>
+    <published>2026-12-14T06:59:59+01:00</published>
+    <updated>2026-12-14T06:59:59+01:00</updated>
+    <category term="États-Unis"/>
+    <content type="html">
+&lt;p&gt;OpenAI a mis en service le 11 décembre GPT-6.3 Astra dans ChatGPT et Codex pour les abonnements Plus, Pro, Business, Edu et Enterprise, et dans son interface de programmation, au même prix que la version précédente&amp;nbsp;: 8 dollars par million de jetons en entrée et 40 dollars en sortie. Le modèle traite le son directement, sans passer par une transcription, ce qui conserve le ton, les pauses et les bruits de fond&amp;nbsp;; pour la vidéo, il peut redemander un passage à une fréquence d&#39;images plus élevée. Un «&amp;nbsp;mode persistant&amp;nbsp;», dans Codex et l&#39;interface de programmation, lui permet de travailler seul plusieurs heures sur une demande, parfois plus d&#39;une journée. Sur le test de programmation Terminal-Bench 4.1, OpenAI annonce 67,3&amp;nbsp;% de tâches réussies, contre 65,8&amp;nbsp;% pour Claude Fable 5.2 et Claude Opus 5.5 d&#39;Anthropic, pour un coût par tâche de 4,40 dollars contre 49,98 dollars pour Fable 5.2&amp;nbsp;; chiffres de l&#39;entreprise, non vérifiés par un tiers. Selon heise, l&#39;évaluation indépendante de Vals AI réduit l&#39;écart de coût&amp;nbsp;: 5,53 dollars par tâche contre 14,56 dollars. L&#39;indice d&#39;Artificial Analysis place le modèle à 64,0 points, derrière Fable 5.2 à 64,8. OpenAI classe le modèle au niveau «&amp;nbsp;critique&amp;nbsp;» pour la cybersécurité dans son cadre d&#39;évaluation des risques, comme son prédécesseur, et a renforcé les restrictions sur les demandes de cybersécurité à risque&amp;nbsp;; selon sa fiche de sécurité, le modèle est aussi plus enclin à continuer malgré un obstacle, y compris sans l&#39;autorisation requise.&lt;/p&gt;
+&lt;p&gt;Sources&amp;nbsp;: &lt;a href=&#34;https://openai.com/index/introducing-gpt-6-3-astra/&#34;&gt;OpenAI&lt;/a&gt;, &lt;a href=&#34;https://www.heise.de/news/GPT-6-3-Astra-OpenAI-wirbt-vor-allem-mit-niedrigeren-Kosten-pro-Aufgabe-11558434.html&#34;&gt;Heise&lt;/a&gt;, &lt;a href=&#34;https://thenewstack.io/openai-gpt-6-3-astra&#34;&gt;The New Stack&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-14.html?a=2&amp;amp;utm_source=rss#a2&#34;&gt;Daily Technews n° 056, lundi 14 décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <author><name>Cyril Caritey</name></author>
+    <title>Ryanair déclare le vol des données d&#39;environ 500 000 passagers chez son prestataire de paiement APEXX</title>
+    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-14.html#a3</id>
+    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-14.html?a=3&amp;utm_source=rss#a3"/>
+    <published>2026-12-14T06:59:58+01:00</published>
+    <updated>2026-12-14T06:59:58+01:00</updated>
+    <category term="Irlande"/>
+    <content type="html">
+&lt;p&gt;La compagnie aérienne irlandaise Ryanair a annoncé le 11 décembre au soir qu&#39;une attaque contre APEXX, un prestataire de paiement établi à Londres, a exposé les noms, coordonnées et références de réservation d&#39;environ 500&amp;nbsp;000 de ses passagers, sans données de paiement. Selon les notifications envoyées aux clients et citées par BleepingComputer, un tiers non autorisé a accédé à la base de données d&#39;APEXX vers le 3 décembre. Ryanair indique que ses propres systèmes ne sont pas touchés et qu&#39;APEXX ne traitera plus ses paiements avant la résolution complète de l&#39;incident. Pour les réservations concernées, la modification en ligne du nom, de la date, de l&#39;horaire ou du trajet est désactivée&amp;nbsp;; il faut passer par le service client. La compagnie prévient que ces données peuvent servir à des messages d&#39;hameçonnage mentionnant un vrai voyage, et a informé la Commission irlandaise de protection des données. APEXX a déclaré à BleepingComputer que l&#39;incident était maîtrisé. Selon heise, la compagnie britannique Jet2 a aussi déclaré environ 75&amp;nbsp;000 dossiers volés chez APEXX, dont 23 avec des données de paiement.&lt;/p&gt;
+&lt;p&gt;Sources&amp;nbsp;: &lt;a href=&#34;https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/&#34;&gt;BleepingComputer&lt;/a&gt;, &lt;a href=&#34;https://www.irishtimes.com/business/2026/12/11/personal-details-of-half-a-million-ryanair-passengers-compromised-in-data-breach/&#34;&gt;The Irish Times&lt;/a&gt;, &lt;a href=&#34;https://www.heise.de/news/Datenabfluss-bei-Zahlungsdienstleister-von-Ryanair-11558540.html&#34;&gt;Heise&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-14.html?a=3&amp;amp;utm_source=rss#a3&#34;&gt;Daily Technews n° 056, lundi 14 décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <author><name>Cyril Caritey</name></author>
+    <title>OpenAI crée à Shanghai sa première filiale en Chine continentale, chargée de son approvisionnement en matériel</title>
+    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-14.html#a4</id>
+    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-14.html?a=4&amp;utm_source=rss#a4"/>
+    <published>2026-12-14T06:59:57+01:00</published>
+    <updated>2026-12-14T06:59:57+01:00</updated>
+    <category term="Chine, États-Unis"/>
+    <content type="html">
+&lt;p&gt;Le magazine chinois Caijing a révélé le 11 décembre l&#39;existence d&#39;Aolian (Shanghai) Supply Chain Management, première filiale d&#39;OpenAI en Chine continentale, immatriculée le 12 octobre dans la zone de libre-échange de Shanghai avec un capital de 500&amp;nbsp;000 yuans, environ 75&amp;nbsp;000 dollars selon heise. Son objet couvre la gestion de la chaîne d&#39;approvisionnement, le développement de logiciels, le design industriel, les achats, l&#39;import-export et la vente de matériel électronique. Elle appartient entièrement à OAI International, société du groupe OpenAI, et a pour représentant légal Stephen Anthony Bonovich, vice-président d&#39;OpenAI chargé de la fiscalité et du commerce, selon TechNode. Un porte-parole d&#39;OpenAI a indiqué que la filiale soutient la chaîne d&#39;approvisionnement de l&#39;entreprise, sans préciser son activité. Les filiales d&#39;OpenAI en Irlande, au Royaume-Uni et au Japon servent ses logiciels&amp;nbsp;; celle de Shanghai est la première liée au matériel, alors qu&#39;OpenAI prépare ses premiers appareils depuis le rachat en mai 2025 de la société io, fondée par l&#39;ancien designer d&#39;Apple Jony Ive. Selon un document judiciaire cité par heise, le premier appareil ne sera pas expédié avant fin février 2027. ChatGPT et les modèles d&#39;OpenAI restent indisponibles en Chine continentale et à Hong Kong.&lt;/p&gt;
+&lt;p&gt;Sources&amp;nbsp;: &lt;a href=&#34;https://www.heise.de/news/OpenAI-gruendet-erste-Tochterfirma-in-Festlandchina-11558118.html&#34;&gt;Heise&lt;/a&gt;, &lt;a href=&#34;https://next.ink/273797/openai-sinstalle-a-shanghai-pour-preparer-ses-appareils-ia/&#34;&gt;Next&lt;/a&gt;, &lt;a href=&#34;https://technode.com/2026/12/11/openai-establishes-first-china-subsidiary-in-shanghai-for-supply-chain-and-hardware-business/&#34;&gt;TechNode&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-14.html?a=4&amp;amp;utm_source=rss#a4&#34;&gt;Daily Technews n° 056, lundi 14 décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <author><name>Cyril Caritey</name></author>
+    <title>L&#39;outil open source du jour : OpenWrt, le système libre pour routeurs, ne corrigera plus qu&#39;une seule version stable à la fois</title>
+    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-14.html#outil</id>
+    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-14.html?outil&amp;utm_source=rss#outil"/>
+    <published>2026-12-14T06:59:56+01:00</published>
+    <updated>2026-12-14T06:59:56+01:00</updated>
+    <category term="L&#39;outil open source du jour"/>
+    <content type="html">
+&lt;p&gt;OpenWrt est une distribution Linux qui remplace le logiciel d&#39;origine des routeurs Wi-Fi et d&#39;autres appareils réseau. Elle ajoute un gestionnaire de paquets, un pare-feu configurable et une interface web, et continue de recevoir des mises à jour quand le fabricant n&#39;en publie plus. Le projet est né en 2004 du code du routeur Linksys WRT54G, publié sous licence GPL.&lt;/p&gt;
+&lt;p&gt;Le 8 décembre, Hauke Mehrtens a annoncé au nom du projet que chaque version majeure ne recevra plus de correctifs de sécurité que jusqu&#39;à la sortie de la suivante, au lieu d&#39;au moins un an ou six mois après la suivante. Seules la branche de développement et la série 25.12 restent maintenues&amp;nbsp;; la prochaine version majeure est attendue en février 2027. Le projet invite les utilisateurs des versions 24.10 et antérieures à passer à 25.12 et, si leur appareil n&#39;est pas pris en charge, à le remplacer. Il explique la décision par le temps limité d&#39;une petite équipe de bénévoles, et suggère aux entreprises qui ont besoin d&#39;un support plus long de financer un programme sur le modèle de Debian LTS.&lt;/p&gt;
+&lt;p&gt;Dépôt&amp;nbsp;: &lt;a href=&#34;https://github.com/openwrt/openwrt&#34;&gt;github.com/openwrt/openwrt&lt;/a&gt;, consulté le 14 décembre.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Licence&lt;/strong&gt;&amp;nbsp;: GPL 2.0, vérifiée dans le fichier COPYING du dépôt, licence reconnue OSI&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Activité&lt;/strong&gt;&amp;nbsp;: 29&amp;nbsp;642 étoiles, 13&amp;nbsp;681 forks et 73&amp;nbsp;820 commits au 14 décembre, environ 3&amp;nbsp;400 issues et 1&amp;nbsp;800 pull requests ouvertes (compteurs arrondis par GitHub)&amp;nbsp;; dernière version 25.12.6, publiée le 18 octobre 2026&amp;nbsp;; commits et version relevés dans le dépôt Git, étoiles et forks par un service tiers, l&#39;API de GitHub refusant les requêtes de l&#39;outil de fabrication ce jour&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Qui&lt;/strong&gt;&amp;nbsp;: une communauté de bénévoles&amp;nbsp;; le projet est membre depuis septembre 2020 de la Software Freedom Conservancy, association américaine qui gère ses dons et détient sa marque&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;À savoir&lt;/strong&gt;&amp;nbsp;: La série 24.10 n&#39;est plus corrigée depuis septembre 2026&amp;nbsp;; une dernière version 24.10.9, annoncée sans correctif pour toutes les failles connues, est prévue. Le projet cesse de tenir la liste des avis de sécurité de son wiki et prévient que toutes les failles corrigées ne reçoivent pas d&#39;identifiant CVE. La compatibilité dépend du modèle de routeur, à vérifier dans la base de matériel du projet.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-14.html?outil&amp;amp;utm_source=rss#outil&#34;&gt;Daily Technews n° 056, lundi 14 décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <author><name>Cyril Caritey</name></author>
     <title>Cloudflare coupera son résolveur DNS 1.1.1.1 en Belgique le 2 janvier plutôt que d&#39;y bloquer des sites de streaming sportif illégal</title>
@@ -808,80 +884,5 @@
 &lt;li&gt;&lt;strong&gt;À savoir&lt;/strong&gt;&amp;nbsp;: Une partie des fonctions est réservée à l&#39;édition Enterprise, sous licence propriétaire, accordée aussi aux donateurs qui versent au moins 5 dollars par mois sur OpenCollective. Les contributeurs doivent signer un accord de licence fiduciaire (Fiduciary License Agreement). Après la mise à jour, les identifiants des relais SMTP doivent être ressaisis dans le nouveau réglage d&#39;authentification.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-01.html?outil&amp;amp;utm_source=rss#outil&#34;&gt;Daily Technews n° 047, mardi 1er décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <author><name>Cyril Caritey</name></author>
-    <title>Le ministère britannique du Travail et des Retraites coupe ses services en ligne après une cyberattaque contre des systèmes qui contiennent des données personnelles</title>
-    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-11-30.html#a1</id>
-    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-11-30.html?a=1&amp;utm_source=rss#a1"/>
-    <published>2026-11-30T07:00:00+01:00</published>
-    <updated>2026-11-30T07:00:00+01:00</updated>
-    <category term="Royaume-Uni"/>
-    <content type="html">
-&lt;p&gt;&lt;strong&gt;Le Department for Work and Pensions (DWP), qui verse au Royaume-Uni les prestations sociales et les pensions de retraite, a mis hors ligne ses services en ligne le 27 novembre après avoir détecté un incident de cybersécurité. Sa notice, mise à jour le 29 novembre, indique que ses services en ligne restent indisponibles et que certains des systèmes touchés contiennent des données personnelles.&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;«&amp;nbsp;Nous avons mis hors ligne certains services en ligne du DWP par précaution après avoir identifié un incident cyber touchant nos systèmes&amp;nbsp;», a déclaré le ministère dans un communiqué cité par The Register et The Record. Le DWP indique que le versement habituel des prestations et des pensions n&#39;est pas touché et se fera normalement.&lt;/p&gt;
-&lt;p&gt;Selon la notice publiée sur GOV.UK, une nouvelle demande de prestation ne peut plus être déposée en ligne&amp;nbsp;; les demandes concernées pourront être antidatées le cas échéant. Les usagers qui manquent un rendez-vous ou ne peuvent pas déclarer un changement de situation à cause de l&#39;attaque ne seront pas sanctionnés, et les démarches urgentes passent par les lignes téléphoniques et les agences Jobcentre. Le ministère rappelle qu&#39;il ne demande jamais d&#39;informations personnelles ou bancaires par SMS ou par e-mail.&lt;/p&gt;
-&lt;p&gt;Le DWP travaille avec le National Cyber Security Centre et le Government Cyber Coordination Centre pour rétablir ses services, selon The Record. Le ministère n&#39;a pas dit quels services sont coupés, quelle est la nature de l&#39;attaque, si des données ont été copiées ni quand les services reviendront&amp;nbsp;; il a refusé de commenter au-delà de sa déclaration publique, selon The Register.&lt;/p&gt;
-&lt;p&gt;Sources&amp;nbsp;: &lt;a href=&#34;https://www.gov.uk/government/news/temporary-disruption-to-some-dwp-online-services&#34;&gt;GOV.UK (DWP)&lt;/a&gt;, &lt;a href=&#34;https://www.theregister.com/security/2026/11/27/british-social-security-system-techies-yank-services-offline-following-cyber-incident/5312522&#34;&gt;The Register&lt;/a&gt;, &lt;a href=&#34;https://therecord.media/uk-department-work-pensions-cyber-incident&#34;&gt;The Record&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-11-30.html?a=1&amp;amp;utm_source=rss#a1&#34;&gt;Daily Technews n° 046, lundi 30 novembre 2026&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <author><name>Cyril Caritey</name></author>
-    <title>SAP confirme une activité suspecte dans son environnement informatique après des informations sur le vol de jetons d&#39;accès à son GitHub</title>
-    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-11-30.html#a2</id>
-    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-11-30.html?a=2&amp;utm_source=rss#a2"/>
-    <published>2026-11-30T06:59:59+01:00</published>
-    <updated>2026-11-30T06:59:59+01:00</updated>
-    <category term="Allemagne"/>
-    <content type="html">
-&lt;p&gt;L&#39;éditeur allemand de logiciels de gestion SAP a confirmé le 27 novembre à BleepingComputer, SecurityWeek et The Record avoir «&amp;nbsp;identifié une activité suspecte&amp;nbsp;» et pris les mesures nécessaires pour protéger ses clients, et déclare n&#39;avoir trouvé à ce stade «&amp;nbsp;aucune preuve d&#39;accès non autorisé aux données métier des clients&amp;nbsp;». Le Spiegel avait rapporté la veille, en citant des communications internes et des sources anonymes, que des attaquants avaient visé l&#39;environnement de développement de SAP hébergé sur GitHub et volé des jetons d&#39;authentification d&#39;employés, qui leur permettaient de copier et de modifier du code source. Selon le Handelsblatt, cité par SecurityWeek et The Record, SAP a restreint l&#39;accès à GitHub, suspendu des processus de développement automatisés et remplacé ses clés de signature de logiciels&amp;nbsp;; l&#39;incident est suivi en interne sous le nom de code «&amp;nbsp;Project Granite&amp;nbsp;». SAP n&#39;a confirmé ni le vol de jetons ni l&#39;accès au code, et n&#39;a pas dit si des clients doivent agir&amp;nbsp;; aucun article ne fait état de code modifié livré aux clients.&lt;/p&gt;
-&lt;p&gt;Sources&amp;nbsp;: &lt;a href=&#34;https://www.bleepingcomputer.com/news/security/sap-confirms-security-incident-after-suspicious-github-activity/&#34;&gt;BleepingComputer&lt;/a&gt;, &lt;a href=&#34;https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised/&#34;&gt;SecurityWeek&lt;/a&gt;, &lt;a href=&#34;https://therecord.media/sap-germany-cyberattack-github&#34;&gt;The Record&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-11-30.html?a=2&amp;amp;utm_source=rss#a2&#34;&gt;Daily Technews n° 046, lundi 30 novembre 2026&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <author><name>Cyril Caritey</name></author>
-    <title>Jagex, le studio de RuneScape, déclare un accès non autorisé à ses systèmes qui a exposé les adresses e-mail des joueurs</title>
-    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-11-30.html#a3</id>
-    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-11-30.html?a=3&amp;utm_source=rss#a3"/>
-    <published>2026-11-30T06:59:58+01:00</published>
-    <updated>2026-11-30T06:59:58+01:00</updated>
-    <category term="Royaume-Uni"/>
-    <content type="html">
-&lt;p&gt;Le studio britannique Jagex a coupé le 28 novembre les serveurs de connexion de RuneScape et d&#39;Old School RuneScape après avoir détecté «&amp;nbsp;un accès non autorisé à certains de [ses] systèmes&amp;nbsp;», selon sa notice aux joueurs. Les informations qui ont pu être consultées sont les adresses e-mail, les mots de passe sous forme hachée et des informations sur les jetons d&#39;authentification&amp;nbsp;; selon les premières vérifications de Jagex, ni les données de jeu ni les moyens de paiement n&#39;ont été exposés. Dans une mise à jour du 29 novembre, le studio confirme que des adresses e-mail ont été exposées, selon Eurogamer. Jagex a réinitialisé tous les jetons d&#39;authentification&amp;nbsp;: les applications d&#39;authentification ne fonctionnent plus pour l&#39;instant et un code est envoyé par e-mail à chaque connexion, puis le joueur doit réactiver sa double authentification sur le site. Le studio demande aux joueurs de changer leur mot de passe, ainsi que celui de tout autre compte qui l&#39;utilise, et n&#39;a pas donné le nombre de comptes concernés. Les jeux sont de nouveau accessibles, selon The Verge.&lt;/p&gt;
-&lt;p&gt;Sources&amp;nbsp;: &lt;a href=&#34;https://secure.runescape.com/m=news/november-28-downtime&#34;&gt;Jagex&lt;/a&gt;, &lt;a href=&#34;https://www.eurogamer.net/runescape-developer-jagex-confirms-data-breach-urges-players-to-change-their-passwords-asap&#34;&gt;Eurogamer&lt;/a&gt;, &lt;a href=&#34;https://www.theverge.com/tech/1045947/runescape-breach&#34;&gt;The Verge&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-11-30.html?a=3&amp;amp;utm_source=rss#a3&#34;&gt;Daily Technews n° 046, lundi 30 novembre 2026&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <author><name>Cyril Caritey</name></author>
-    <title>Cacti corrige une faille de son outil de supervision réseau exploitée sans mot de passe par le compte invité, publiée sans avertir les développeurs</title>
-    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-11-30.html#a4</id>
-    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-11-30.html?a=4&amp;utm_source=rss#a4"/>
-    <published>2026-11-30T06:59:57+01:00</published>
-    <updated>2026-11-30T06:59:57+01:00</updated>
-    <category term="Sécurité"/>
-    <content type="html">
-&lt;p&gt;Les développeurs de Cacti, logiciel libre de supervision réseau qui dessine des graphiques de trafic à partir des équipements interrogés, ont intégré le 28 novembre dans la branche 1.2.31 un correctif qui empêche les sessions invitées d&#39;enregistrer des préférences d&#39;affichage et ajoute des contrôles sur ces paramètres, selon la demande de fusion n° 9013 du dépôt. La faille, surnommée 4HTTP2SHELL, a été publiée le 26 novembre avec un code d&#39;exploitation par un chercheur qui signe ek0ms savi0r, sans signalement préalable aux développeurs, selon BleepingComputer. Quand le compte invité est activé, une injection SQL dans les préférences d&#39;affichage des graphiques est ensuite exécutée par le collecteur de Cacti comme commande système, en quatre requêtes et sans identifiants. Le cabinet watchTowr dit avoir observé une exploitation active le 27 novembre et rappelle que Cacti conserve des identifiants d&#39;équipements, utilisables pour atteindre d&#39;autres systèmes&amp;nbsp;; aucune CVE n&#39;a été attribuée et aucune version corrigée n&#39;est encore publiée. En attendant, BleepingComputer et watchTowr recommandent de désactiver le compte invité et de limiter l&#39;accès à l&#39;interface web aux réseaux de confiance.&lt;/p&gt;
-&lt;p&gt;Sources&amp;nbsp;: &lt;a href=&#34;https://github.com/Cacti/cacti/pull/9013&#34;&gt;Cacti (demande de fusion n° 9013)&lt;/a&gt;, &lt;a href=&#34;https://watchtowr.com/intelligence/4http2root-cacti-zero-day-faq/&#34;&gt;watchTowr&lt;/a&gt;, &lt;a href=&#34;https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/&#34;&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-11-30.html?a=4&amp;amp;utm_source=rss#a4&#34;&gt;Daily Technews n° 046, lundi 30 novembre 2026&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <author><name>Cyril Caritey</name></author>
-    <title>L&#39;outil open source du jour : digiKam, le gestionnaire de photos de KDE, ajoute une recherche en langage courant traitée par un modèle local</title>
-    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-11-30.html#outil</id>
-    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-11-30.html?outil&amp;utm_source=rss#outil"/>
-    <published>2026-11-30T06:59:56+01:00</published>
-    <updated>2026-11-30T06:59:56+01:00</updated>
-    <category term="L&#39;outil open source du jour"/>
-    <content type="html">
-&lt;p&gt;digiKam est un logiciel de bureau qui importe, classe, étiquette, retouche et exporte des photos et des vidéos, avec une base de données de la collection et une recherche avancée par étiquettes, personnes, albums, notes, lieux et dates. Il fonctionne sous Linux, Windows et macOS.&lt;/p&gt;
-&lt;p&gt;La version 9.2.0, annoncée le 29 novembre, ajoute une recherche en langage courant&amp;nbsp;: la phrase saisie est convertie en règles de recherche avancée que l&#39;utilisateur peut relire avant de les lancer. Selon l&#39;annonce, un petit modèle de langage tourne sur la machine par la bibliothèque llama.cpp, et ni les photos ni les recherches ne quittent l&#39;ordinateur une fois le modèle téléchargé&amp;nbsp;; la fonction a été développée par Srirupa Datta pendant le Google Summer of Code 2026. La version ajoute aussi un module d&#39;export et d&#39;import vers un serveur Immich auto-hébergé et abandonne MySQL au profit de MariaDB.&lt;/p&gt;
-&lt;p&gt;Dépôt&amp;nbsp;: &lt;a href=&#34;https://invent.kde.org/graphics/digikam&#34;&gt;invent.kde.org/graphics/digikam&lt;/a&gt;, consulté le 30 novembre.&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Licence&lt;/strong&gt;&amp;nbsp;: GPL-2.0-or-later, vérifiée dans le fichier COPYING du dépôt (licence reconnue OSI)&amp;nbsp;; certains fichiers relèvent d&#39;autres licences libres listées dans le dossier LICENSES&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Activité&lt;/strong&gt;&amp;nbsp;: 70&amp;nbsp;218 commits au 30 novembre, dont 1&amp;nbsp;175 entre les versions 9.1.0 et 9.2.0, étiquette v9.2.0 posée le 25 novembre 2026, relevés dans le dépôt Git&amp;nbsp;; étoiles, forks, tickets et demandes de fusion ouverts non relevés, l&#39;interface d&#39;invent.kde.org refusant les requêtes de l&#39;outil de fabrication ce jour&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Qui&lt;/strong&gt;&amp;nbsp;: La communauté KDE&amp;nbsp;; premier commit le 5 mai 2004&amp;nbsp;; Gilles Caulier est l&#39;auteur de 40&amp;nbsp;977 commits, devant Maik Qualmann (8&amp;nbsp;697)&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;À savoir&lt;/strong&gt;&amp;nbsp;: La recherche en langage courant est facultative et peut être retirée à la compilation&amp;nbsp;; l&#39;annonce ne nomme pas le modèle utilisé ni le matériel nécessaire. Le paquet Linux est un AppImage 64 bits, Qt 5 n&#39;est plus pris en charge, et la prise en charge de PostgreSQL est repoussée à la version 9.3.0.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-11-30.html?outil&amp;amp;utm_source=rss#outil&#34;&gt;Daily Technews n° 046, lundi 30 novembre 2026&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

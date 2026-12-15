@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daily Technews, édition du 15 décembre 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@500;700&family=Abril+Fatface&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --paper: #E9E9E6;
+    --ink: #141414;
+    --muted: #5C5C59;
+    --hair: #B9B9B4;
+    --accent-rule: #141414;
+    --accent: #B3243F;
+    --band-bg: #141414;
+    --band-ink: #E9E9E6;
+    --mast: "Archivo Black", "Arial Black", Impact, sans-serif;
+    --grot: "Space Grotesk", "Helvetica Neue", Arial, sans-serif;
+    --didone: "Abril Fatface", "Bodoni 72", Didot, Georgia, serif;
+    --text: "Source Serif 4", Georgia, "Times New Roman", serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --paper: #161616; --ink: #ECECE8; --muted: #A3A39E; --hair: #3A3A37;
+      --accent-rule: #ECECE8; --accent: #F08CA0; --band-bg: #ECECE8; --band-ink: #161616;
+    }
+  }
+  :root[data-theme="dark"] {
+    --paper: #161616; --ink: #ECECE8; --muted: #A3A39E; --hair: #3A3A37;
+    --accent-rule: #ECECE8; --accent: #F08CA0; --band-bg: #ECECE8; --band-ink: #161616;
+  }
+
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--text); font-size: 1.1875rem; line-height: 1.62; }
+  .page { max-width: 1180px; margin: 0 auto; padding: 1rem 1.125rem 0; }
+
+  a { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+  a:hover { color: var(--accent); }
+  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+  /* Manchette */
+  .topline { display: flex; justify-content: flex-end; align-items: baseline; gap: 1rem; }
+  .issue { font-family: var(--didone); font-size: 1.75rem; line-height: 1; }
+  .price { font-family: var(--grot); font-weight: 700; font-size: 1.125rem; line-height: 1; margin: 0; }
+  .title {
+    font-family: var(--mast); font-weight: 400; text-transform: uppercase;
+    font-size: clamp(2.4rem, 13vw, 5.4rem); line-height: .88; letter-spacing: -.02em;
+    margin: .35rem 0 .6rem;
+  }
+  .title span { display: block; }
+  .dateline {
+    border-top: 2px solid var(--ink); padding: .55rem 0 0;
+    font-family: var(--text); font-size: .8125rem; letter-spacing: .14em; text-transform: uppercase;
+  }
+
+  /* Sommaire */
+  .contents {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 1rem 1.25rem;
+    margin: 1.1rem 0 0; padding: .9rem 0 1rem;
+    border-top: 1px solid var(--accent-rule); border-bottom: 1px solid var(--accent-rule);
+  }
+  .contents a { text-decoration: none; display: block; }
+  .contents .num { font-family: var(--grot); font-weight: 700; font-size: 1.0625rem; display: block; line-height: 1.1; }
+  .contents .what { font-family: var(--text); font-size: .875rem; line-height: 1.3; color: var(--muted); display: block; margin-top: .2rem; }
+  .contents a:hover .what { color: var(--accent); }
+
+  /* Rubriques et titres */
+  .zone, .tool-head {
+    font-family: var(--grot); font-weight: 500; font-size: .75rem; letter-spacing: .22em; text-transform: uppercase;
+    color: var(--muted); margin: 0 0 .6rem;
+  }
+  h2, h3 { font-family: var(--grot); font-weight: 700; letter-spacing: -.02em; margin: 0; }
+
+  main { display: block; }
+  .lead { padding: 1.6rem 0 1.8rem; border-bottom: 1px solid var(--ink); }
+  .lead h2 { font-size: clamp(2rem, 6.4vw, 3.1rem); line-height: 1.02; }
+  .lead .deck { font-size: 1.3125rem; line-height: 1.42; margin: .9rem 0 1.2rem; }
+  .lead .body p { margin: 0 0 1rem; }
+  .lead .body p:last-child { margin-bottom: 0; }
+
+  .meta { font-size: .9375rem; font-style: italic; color: var(--muted); margin: 1rem 0 0; line-height: 1.5; }
+
+  .briefs { display: block; }
+  .brief { padding: 1.5rem 0; border-bottom: 1px solid var(--hair); }
+  .brief h3 { font-size: 1.5rem; line-height: 1.08; margin-bottom: .65rem; }
+  .brief p:not(.zone):not(.meta) { margin: 0; font-size: 1.125rem; line-height: 1.6; }
+  .brief p.meta, .tool p.meta { font-size: .9375rem; line-height: 1.5; margin-top: 1rem; }
+
+  /* Outil */
+  .tool { padding: 1.6rem 0 2rem; }
+  .tool h2 { font-size: clamp(1.75rem, 5vw, 2.5rem); line-height: 1.04; margin-bottom: .8rem; }
+  .tool-grid { display: grid; grid-template-columns: 1fr; gap: 1.25rem; }
+  .tool p { margin: 0 0 .9rem; }
+  dl.facts { margin: 0; border-top: 1px solid var(--hair); }
+  dl.facts div { display: grid; grid-template-columns: 6.5rem 1fr; gap: .75rem; padding: .6rem 0; border-bottom: 1px solid var(--hair); }
+  dl.facts dt { font-family: var(--grot); font-weight: 700; font-size: 1rem; }
+  dl.facts dd { margin: 0; font-size: 1.0625rem; line-height: 1.45; }
+
+  /* Bandeau de pied */
+  .band { background: var(--band-bg); color: var(--band-ink); margin: 0 -1.125rem; padding: .7rem 1.125rem; font-family: var(--grot); font-size: .75rem; letter-spacing: .04em; }
+
+  @media (min-width: 900px) {
+    .page { padding: 1.5rem 2rem 0; }
+    .title span { display: inline; }
+    .title { font-size: clamp(4rem, 8.4vw, 6.2rem); }
+    .contents { grid-template-columns: repeat(6, 1fr); }
+    main { display: grid; grid-template-columns: repeat(12, 1fr); column-gap: 0; }
+    .briefs { display: contents; }
+    .lead { grid-column: 1 / 9; padding-right: 2rem; border-bottom: 0; }
+    .lead .body { column-count: 2; column-gap: 2rem; }
+    .lead .body p { break-inside: avoid; }
+    .brief { border-bottom: 0; }
+    .brief:nth-child(1) { grid-column: 9 / 13; border-left: 1px solid var(--hair); padding: 1.6rem 0 1.8rem 2rem; }
+    .brief:nth-child(n+2) { border-top: 1px solid var(--ink); padding: 1.6rem 1.75rem 1.8rem; border-left: 1px solid var(--hair); }
+    .brief:nth-child(2) { grid-column: 1 / 5; padding-left: 0; border-left: 0; }
+    .brief:nth-child(3) { grid-column: 5 / 9; }
+    .brief:nth-child(4) { grid-column: 9 / 13; padding-right: 0; }
+    .tool { grid-column: 1 / 13; border-top: 1px solid var(--ink); }
+    .tool-grid { grid-template-columns: 1.15fr 1fr; gap: 2.5rem; }
+    .band { margin: 0 -2rem; padding: .7rem 2rem; }
+  }
+</style>
+<style>code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.88em;background:rgba(0,0,0,.06);padding:0 .25em;border-radius:3px}</style>
+<style id="suite">
+  .title { margin-top: 0; }
+  .dateline { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: .25rem 1rem; }
+  .dateline .price { font: inherit; }
+  .dateline .price::before { content: "•"; margin: 0 .7em; }
+  /* Séparations entre articles en gris */
+  .lead { border-bottom-color: var(--hair); }
+  @media (min-width: 900px) {
+    .brief:nth-child(n+2), .tool { border-top-color: var(--hair); }
+  }
+  .dateline .issue { letter-spacing: 0; }
+  .suite { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 1.5rem; border-top: 1px solid var(--accent-rule); margin-top: .5rem; padding: .9rem 0 1.1rem; font-family: var(--grot); font-weight: 500; font-size: .9375rem; }
+  .suite a { text-decoration: none; }
+  .suite .num { font-family: var(--didone); font-weight: 400; }
+</style>
+<link rel="icon" type="image/png" href="icone.png">
+<link rel="apple-touch-icon" href="icone.png">
+<script defer src="https://basktide-umami.vercel.app/script.js" data-website-id="91da3e1b-784a-4d76-a1b7-6745da3ff092" data-domains="ccak1.github.io"></script>
+</head>
+<body>
+<div class="page">
+
+  <header>
+  <h1 class="title"><span>Daily </span><span>Technews</span></h1>
+  <div class="dateline"><span>Mardi 15 décembre 2026<span class="price">3,60&nbsp;€</span></span><span class="issue" aria-label="Numéro 57">057</span></div>
+</header>
+<nav class="contents" aria-label="Sommaire">
+  <a href="#a1"><span class="num">1</span><span class="what">Une opération internationale contre le groupe de rançongiciel Akira met hors ligne plus de 300 serveurs</span></a>
+  <a href="#a2"><span class="num">2</span><span class="what">DeepSeek entraîne la mise à jour de V4.1-Flash sur des puces Nvidia et Huawei</span></a>
+  <a href="#a3"><span class="num">3</span><span class="what">OpenAI lance Skydive, qui pilote un Mac à partir d'un flux vidéo de l'écran</span></a>
+  <a href="#a4"><span class="num">4</span><span class="what">Amnesty désigne Kryptos Logic comme fournisseur de failles au fabricant du logiciel espion Predator</span></a>
+  <a href="#outil"><span class="num">+</span><span class="what">L'outil open source&nbsp;: nginx</span></a>
+</nav>
+<main>
+  <article class="lead" id="a1">
+    <p class="zone">Europe, États-Unis</p>
+    <h2>Une opération de police internationale contre le groupe de rançongiciel Akira met hors ligne plus de 300 serveurs et saisit 3 millions de dollars en cryptomonnaie</h2>
+    <p class="deck">Le ministère américain de la Justice a annoncé le 14 décembre une opération menée avec douze autres pays, Europol et Eurojust contre Akira, un groupe de rançongiciel actif depuis 2023. Les actions, conduites le 9 décembre, ont abouti à une arrestation en Roumanie, à la mise hors ligne de plus de 300 serveurs et domaines et à la saisie de plus de 3 millions de dollars en cryptomonnaie. L'opération porte le nom de Dystopia.</p>
+    <div class="body">
+      <p>Un rançongiciel chiffre les systèmes d'une organisation après en avoir copié les données, puis ses auteurs réclament un paiement en cryptomonnaie contre la restauration des fichiers et la promesse de ne rien publier. Selon le ministère de la Justice, Akira est responsable d'au moins 1&nbsp;830 attaques confirmées aux États-Unis, contre des districts scolaires, des hôpitaux, des établissements financiers et des infrastructures critiques. Le FBI estime que les victimes américaines ont versé environ 400 millions de dollars de rançons. Selon Europol, cité par The Record, le groupe a visé plus de 12&nbsp;000 organisations dans le monde depuis ses débuts, et moins de 20&nbsp;% des victimes identifiées sur ses serveurs avaient porté plainte.</p>
+      <p>D'après les documents judiciaires américains, Akira est une organisation basée en Russie et dirigée par d'anciens responsables du groupe Conti&nbsp;; ses demandes de rançon ont aussi été signées Conti, Karakurt, Royal, TommyLeaks ou SchoolBoys. Le groupe fonctionnait avec des équipes spécialisées et un réseau de sociétés en Russie, en Europe et aux États-Unis pour dissimuler ses opérations. Selon Europol, ses membres étaient recrutés, contrôlés et affectés à un rôle précis, et les revenus étaient mis en commun pour financer de nouvelles infrastructures. Un négociateur du groupe, Deniss Zolotarjovs, a été condamné aux États-Unis à 102 mois de prison.</p>
+      <p>La personne arrêtée en Roumanie n'a pas été nommée. Selon The Record, il s'agit d'un Ukrainien qui fournissait depuis la Roumanie à Akira un hébergement dit «&nbsp;bulletproof&nbsp;», qui ignore les plaintes et les demandes des autorités&nbsp;; des policiers britanniques et d'Europol ont participé aux opérations sur place. Selon The Register, les enquêteurs ont aussi copié plus de 750 serveurs pour analyse et adressé plus de 600 signalements à des hébergeurs. Le FBI a commencé en novembre 2025 à prévenir plus de 1&nbsp;650 victimes potentielles, dont plus de 1&nbsp;000 aux États-Unis, ce qui a permis à plusieurs dizaines d'entre elles d'éviter le chiffrement de leurs systèmes. Les 3 millions de dollars saisis proviennent de rançons déjà payées.</p>
+      <p>L'enquête américaine est partie d'une attaque contre une entreprise de l'Idaho. Ont participé les polices et parquets de Finlande, France, Allemagne, Italie, Japon, Pays-Bas, Pologne, Roumanie, Singapour, Suède, Suisse et Royaume-Uni. Selon The Register, les sociétés de sécurité Bitdefender, Intel 471, Group-IB et Qintel ont apporté leur aide.</p>
+    </div>
+    <p class="meta">Sources&nbsp;: <a href="https://www.justice.gov/opa/pr/us-and-foreign-partners-disrupt-one-worlds-largest-ransomware-networks">ministère américain de la Justice</a>, <a href="https://therecord.media/akira-ransomware-takedown">The Record</a>, <a href="https://www.theregister.com/cyber-crime/2026/12/14/cops-seize-3m-in-ransoms-disrupt-300-servers-and-domains-in-akira-crackdown-dubbed-operation-dystopia/5316494">The Register</a></p>
+  </article>
+
+  <section class="briefs" aria-label="Les autres infos du jour">
+    <article class="brief" id="a2">
+      <p class="zone">Chine</p>
+      <h3>DeepSeek publie une mise à jour de son modèle V4.1-Flash, entraînée sur des puces Nvidia et Huawei Ascend 950DT</h3>
+      <p>DeepSeek a mis en service le 14 décembre DeepSeek-V4.1-Flash-1214 sur son site, son application et son interface de programmation, sans changement de prix. Ses notes de version indiquent que le modèle a été «&nbsp;entraîné conjointement sur des GPU Nvidia et Ascend 950DT&nbsp;», les accélérateurs de Huawei&nbsp;; l'entreprise ne précise ni quelles puces Nvidia elle a utilisées, ni la part de chaque fabricant dans l'entraînement. Selon The Register, l'Ascend 950DT offre jusqu'à 2 pétaflops de calcul en précision FP4 et 144 Go de mémoire, et Huawei permet d'en relier jusqu'à 8&nbsp;192&nbsp;; les modèles V3 et R1 de DeepSeek, début 2025, avaient été entraînés sur 2&nbsp;048 puces Nvidia H800. Selon The Decoder, la principale nouveauté est la capacité du modèle à appeler plusieurs outils en même temps au lieu de l'un après l'autre, pour réduire les étapes intermédiaires&nbsp;; les poids sont publiés sur Hugging Face sous licence MIT. DeepSeek annonce 61,1 points sur le test de programmation Terminal Bench 4.1 et 83,3 sur un sous-ensemble de 82 tâches du test d'usage de l'ordinateur OSWorld V2.1&nbsp;; chiffres de l'entreprise, non vérifiés par un tiers. Selon The Decoder, DeepSeek reconnaît que le modèle reste derrière les modèles propriétaires comparables.</p>
+      <p class="meta">Sources&nbsp;: <a href="https://api-docs.deepseek.com/updates/">DeepSeek</a>, <a href="https://www.theregister.com/ai-and-ml/2026/12/14/deepseek-hasnt-kicked-its-nvidia-habit-yet-but-its-spreading-the-wealth-to-huawei-npus/5316510">The Register</a>, <a href="https://the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with-parallel-tool-calls-and-expanded-computer-control/">The Decoder</a></p>
+    </article>
+    <article class="brief" id="a3">
+      <p class="zone">États-Unis</p>
+      <h3>OpenAI lance Skydive, qui pilote un Mac à partir d'un flux vidéo continu de l'écran</h3>
+      <p>OpenAI a présenté le 14 décembre Skydive, un mode de ChatGPT qui commande l'ordinateur en temps réel sur instruction vocale ou écrite&nbsp;: il lit l'écran, déplace le pointeur, clique, tape du texte et passe d'une application à l'autre, et l'utilisateur peut reprendre la main à tout moment. Jusqu'ici, le modèle demandait une capture d'écran, l'analysait, agissait puis demandait une nouvelle capture&nbsp;; Skydive reçoit à la place un flux vidéo continu du bureau, y compris pendant ses actions, et la voix lui parvient directement sous forme de jetons audio. OpenAI affirme que les images, vidéos et sons transmis ne sont ni stockés ni conservés. L'entreprise annonce un fonctionnement plus de 10 fois plus rapide que la fonction précédente et environ deux minutes par tâche sur le test OSWorld 2.1, contre 11&nbsp;; chiffres de l'entreprise, non vérifiés par un tiers. Selon The Decoder, des contrôles de sécurité évaluent chaque action prévue en temps réel et doivent l'arrêter avant son exécution s'ils détectent un risque. Skydive est disponible dans l'application ChatGPT pour macOS pour les abonnés Business Premium dans le monde et pour les abonnés Pro hors de l'Espace économique européen, de la Suisse et du Royaume-Uni&nbsp;; OpenAI annonce une version Windows et l'ouverture à ces pays européens sans date. The Register relève qu'OpenAI sait quel compte est associé aux données transmises, et indique que l'entreprise n'a pas répondu à ses questions sur ce point.</p>
+      <p class="meta">Sources&nbsp;: <a href="https://openai.com/index/meet-skydive/">OpenAI</a>, <a href="https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/">The Decoder</a>, <a href="https://www.theregister.com/ai-and-ml/2026/12/15/pack-a-parachute-openai-skydive-aims-to-get-you-jumping-into-agentic-pc-ops/5316574">The Register</a></p>
+    </article>
+    <article class="brief" id="a4">
+      <p class="zone">États-Unis, Royaume-Uni</p>
+      <h3>Une enquête d'Amnesty International désigne l'américain Kryptos Logic comme fournisseur de failles au fabricant du logiciel espion Predator</h3>
+      <p>Amnesty International et Lighthouse Reports ont publié le 14 décembre l'enquête «&nbsp;Hidden Exploits&nbsp;», menée avec Inside Story, Haaretz et Mother Jones. Elle désigne Kryptos Logic, société américaine de cybersécurité connue pour avoir contribué à stopper le rançongiciel WannaCry en 2017, comme un fournisseur clé de failles «&nbsp;zero-day&nbsp;», des vulnérabilités inconnues des éditeurs, à Intellexa, la société qui commercialise le logiciel espion Predator pour iOS et Android. Selon Amnesty, ces livraisons ont continué après l'inscription d'Intellexa sur la liste noire du département américain du Commerce en juillet 2023, et des failles fournies par Kryptos Logic ont servi contre des journalistes en Grèce et en Angola et un militant politique égyptien. Amnesty relève des recoupements de code entre la chaîne d'attaque «&nbsp;Smack&nbsp;» livrée par Kryptos Logic et DarkSword, un outil d'attaque d'iPhone repéré par Google en mars 2026 puis publié sur GitHub. L'enquête indique aussi qu'une société britannique, Claritas Insight Services, a proposé à Intellexa début 2024 «&nbsp;ToughBrass&nbsp;», une faille permettant d'infecter les utilisateurs de Snapchat sur iOS et Android, qu'Amnesty pense développée par un tiers. Kryptos Logic déclare avoir cessé de travailler avec Intellexa après les sanctions du Trésor américain de mars 2024 et conteste les termes de «&nbsp;logiciel malveillant&nbsp;» et d'«&nbsp;outils de piratage&nbsp;» employés par l'enquête&nbsp;; elle n'a pas répondu aux questions de The Register.</p>
+      <p class="meta">Sources&nbsp;: <a href="https://www.amnesty.org/en/latest/news/2026/12/spyware-supply-chain-abuses/">Amnesty International</a>, <a href="https://www.lighthousereports.com/investigation/hidden-exploits/">Lighthouse Reports</a>, <a href="https://www.theregister.com/security/2026/12/14/without-them-predator-was-useless-researchers-finger-us-vendor-as-spyware-strains-0-day-source/5316424">The Register</a></p>
+    </article>
+  </section>
+
+  <section class="tool" id="outil" aria-labelledby="tool-title">
+    <p class="tool-head">L'outil open source du jour</p>
+    <h2 id="tool-title">nginx corrige six failles dans ses versions 1.30.9 et 1.31.11</h2>
+    <div class="tool-grid">
+      <div>
+        <p>nginx est un serveur web qui sert aussi de proxy inverse, de cache, de répartiteur de charge et de proxy TCP, UDP et courriel. Il place devant une application un point d'entrée unique qui reçoit les connexions, gère le chiffrement TLS et répartit les requêtes entre plusieurs serveurs. Igor Sysoev l'a écrit à partir de 2002 et l'a publié sous licence BSD.</p>
+        <p>Le 9 décembre, le projet a publié les versions 1.30.9, branche stable, et 1.31.11, branche principale, qui corrigent six vulnérabilités&nbsp;: deux utilisations de mémoire libérée, l'une à l'abandon du corps d'une requête et l'autre en HTTP/3 avec OCSP, deux dépassements de tampon, avec la directive underscores_in_headers et dans le module mp4, un plantage sur les connexions TLS 1.3 maintenues ouvertes et une fuite de mémoire par la variable&nbsp;$document_root. Le 10 décembre, le projet a publié njs 1.0.3, son module de scripts en JavaScript. Une séance de questions-réponses en ligne sur la sécurité de nginx est prévue le 16 décembre.</p>
+        <p class="meta">Dépôt&nbsp;: <a href="https://github.com/nginx/nginx">github.com/nginx/nginx</a>, consulté le 15 décembre.</p>
+      </div>
+      <dl class="facts">
+        <div><dt>Licence</dt><dd>BSD à 2 clauses, vérifiée dans le fichier LICENSE du dépôt, licence reconnue OSI</dd></div>
+        <div><dt>Activité</dt><dd>34&nbsp;503 étoiles, 8&nbsp;567 forks, 8&nbsp;842 commits, 176 issues et 375 pull requests ouvertes au 15 décembre&nbsp;; dernière version 1.30.9, publiée le 9 décembre 2026&nbsp;; commits et version relevés dans le dépôt Git, étoiles, forks, issues et pull requests par des services tiers, l'API de GitHub refusant les requêtes de l'outil de fabrication ce jour</dd></div>
+        <div><dt>Qui</dt><dd>F5, entreprise américaine propriétaire du projet, qui vend aussi des distributions et un support commerciaux&nbsp;; le code est développé sur GitHub</dd></div>
+        <div><dt>À savoir</dt><dd>Les correctifs de sécurité ne sont publiés que pour les deux branches en cours, stable et principale. Une partie des fonctions, dont certaines options de répartition de charge et de surveillance, est réservée à la version commerciale NGINX Plus. Le premier commit du dépôt remonte à août 2002.</dd></div>
+      </dl>
+    </div>
+  </section>
+</main>
+<nav class="suite" aria-label="Autres numéros">
+  <a href="daily-technews-2026-12-14.html" rel="prev">Numéro précédent&nbsp;: <span class="num">056</span></a>
+  <a href="archives.html">Tous les numéros</a>
+</nav>
+</div>
+</body>
+</html>

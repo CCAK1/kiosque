@@ -5,10 +5,86 @@
   <id>https://ccak1.github.io/kiosque/daily-technews/</id>
   <link rel="self" type="application/atom+xml" href="https://ccak1.github.io/kiosque/daily-technews/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/?utm_source=rss"/>
-  <updated>2026-12-14T07:00:00+01:00</updated>
+  <updated>2026-12-15T07:00:00+01:00</updated>
   <author><name>Cyril Caritey</name></author>
   <icon>https://ccak1.github.io/kiosque/daily-technews/icone.png</icon>
   <logo>https://ccak1.github.io/kiosque/daily-technews/icone.png</logo>
+  <entry>
+    <author><name>Cyril Caritey</name></author>
+    <title>Une opération de police internationale contre le groupe de rançongiciel Akira met hors ligne plus de 300 serveurs et saisit 3 millions de dollars en cryptomonnaie</title>
+    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-15.html#a1</id>
+    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-15.html?a=1&amp;utm_source=rss#a1"/>
+    <published>2026-12-15T07:00:00+01:00</published>
+    <updated>2026-12-15T07:00:00+01:00</updated>
+    <category term="Europe, États-Unis"/>
+    <content type="html">
+&lt;p&gt;&lt;strong&gt;Le ministère américain de la Justice a annoncé le 14 décembre une opération menée avec douze autres pays, Europol et Eurojust contre Akira, un groupe de rançongiciel actif depuis 2023. Les actions, conduites le 9 décembre, ont abouti à une arrestation en Roumanie, à la mise hors ligne de plus de 300 serveurs et domaines et à la saisie de plus de 3 millions de dollars en cryptomonnaie. L&#39;opération porte le nom de Dystopia.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Un rançongiciel chiffre les systèmes d&#39;une organisation après en avoir copié les données, puis ses auteurs réclament un paiement en cryptomonnaie contre la restauration des fichiers et la promesse de ne rien publier. Selon le ministère de la Justice, Akira est responsable d&#39;au moins 1&amp;nbsp;830 attaques confirmées aux États-Unis, contre des districts scolaires, des hôpitaux, des établissements financiers et des infrastructures critiques. Le FBI estime que les victimes américaines ont versé environ 400 millions de dollars de rançons. Selon Europol, cité par The Record, le groupe a visé plus de 12&amp;nbsp;000 organisations dans le monde depuis ses débuts, et moins de 20&amp;nbsp;% des victimes identifiées sur ses serveurs avaient porté plainte.&lt;/p&gt;
+&lt;p&gt;D&#39;après les documents judiciaires américains, Akira est une organisation basée en Russie et dirigée par d&#39;anciens responsables du groupe Conti&amp;nbsp;; ses demandes de rançon ont aussi été signées Conti, Karakurt, Royal, TommyLeaks ou SchoolBoys. Le groupe fonctionnait avec des équipes spécialisées et un réseau de sociétés en Russie, en Europe et aux États-Unis pour dissimuler ses opérations. Selon Europol, ses membres étaient recrutés, contrôlés et affectés à un rôle précis, et les revenus étaient mis en commun pour financer de nouvelles infrastructures. Un négociateur du groupe, Deniss Zolotarjovs, a été condamné aux États-Unis à 102 mois de prison.&lt;/p&gt;
+&lt;p&gt;La personne arrêtée en Roumanie n&#39;a pas été nommée. Selon The Record, il s&#39;agit d&#39;un Ukrainien qui fournissait depuis la Roumanie à Akira un hébergement dit «&amp;nbsp;bulletproof&amp;nbsp;», qui ignore les plaintes et les demandes des autorités&amp;nbsp;; des policiers britanniques et d&#39;Europol ont participé aux opérations sur place. Selon The Register, les enquêteurs ont aussi copié plus de 750 serveurs pour analyse et adressé plus de 600 signalements à des hébergeurs. Le FBI a commencé en novembre 2025 à prévenir plus de 1&amp;nbsp;650 victimes potentielles, dont plus de 1&amp;nbsp;000 aux États-Unis, ce qui a permis à plusieurs dizaines d&#39;entre elles d&#39;éviter le chiffrement de leurs systèmes. Les 3 millions de dollars saisis proviennent de rançons déjà payées.&lt;/p&gt;
+&lt;p&gt;L&#39;enquête américaine est partie d&#39;une attaque contre une entreprise de l&#39;Idaho. Ont participé les polices et parquets de Finlande, France, Allemagne, Italie, Japon, Pays-Bas, Pologne, Roumanie, Singapour, Suède, Suisse et Royaume-Uni. Selon The Register, les sociétés de sécurité Bitdefender, Intel 471, Group-IB et Qintel ont apporté leur aide.&lt;/p&gt;
+&lt;p&gt;Sources&amp;nbsp;: &lt;a href=&#34;https://www.justice.gov/opa/pr/us-and-foreign-partners-disrupt-one-worlds-largest-ransomware-networks&#34;&gt;ministère américain de la Justice&lt;/a&gt;, &lt;a href=&#34;https://therecord.media/akira-ransomware-takedown&#34;&gt;The Record&lt;/a&gt;, &lt;a href=&#34;https://www.theregister.com/cyber-crime/2026/12/14/cops-seize-3m-in-ransoms-disrupt-300-servers-and-domains-in-akira-crackdown-dubbed-operation-dystopia/5316494&#34;&gt;The Register&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-15.html?a=1&amp;amp;utm_source=rss#a1&#34;&gt;Daily Technews n° 057, mardi 15 décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <author><name>Cyril Caritey</name></author>
+    <title>DeepSeek publie une mise à jour de son modèle V4.1-Flash, entraînée sur des puces Nvidia et Huawei Ascend 950DT</title>
+    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-15.html#a2</id>
+    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-15.html?a=2&amp;utm_source=rss#a2"/>
+    <published>2026-12-15T06:59:59+01:00</published>
+    <updated>2026-12-15T06:59:59+01:00</updated>
+    <category term="Chine"/>
+    <content type="html">
+&lt;p&gt;DeepSeek a mis en service le 14 décembre DeepSeek-V4.1-Flash-1214 sur son site, son application et son interface de programmation, sans changement de prix. Ses notes de version indiquent que le modèle a été «&amp;nbsp;entraîné conjointement sur des GPU Nvidia et Ascend 950DT&amp;nbsp;», les accélérateurs de Huawei&amp;nbsp;; l&#39;entreprise ne précise ni quelles puces Nvidia elle a utilisées, ni la part de chaque fabricant dans l&#39;entraînement. Selon The Register, l&#39;Ascend 950DT offre jusqu&#39;à 2 pétaflops de calcul en précision FP4 et 144 Go de mémoire, et Huawei permet d&#39;en relier jusqu&#39;à 8&amp;nbsp;192&amp;nbsp;; les modèles V3 et R1 de DeepSeek, début 2025, avaient été entraînés sur 2&amp;nbsp;048 puces Nvidia H800. Selon The Decoder, la principale nouveauté est la capacité du modèle à appeler plusieurs outils en même temps au lieu de l&#39;un après l&#39;autre, pour réduire les étapes intermédiaires&amp;nbsp;; les poids sont publiés sur Hugging Face sous licence MIT. DeepSeek annonce 61,1 points sur le test de programmation Terminal Bench 4.1 et 83,3 sur un sous-ensemble de 82 tâches du test d&#39;usage de l&#39;ordinateur OSWorld V2.1&amp;nbsp;; chiffres de l&#39;entreprise, non vérifiés par un tiers. Selon The Decoder, DeepSeek reconnaît que le modèle reste derrière les modèles propriétaires comparables.&lt;/p&gt;
+&lt;p&gt;Sources&amp;nbsp;: &lt;a href=&#34;https://api-docs.deepseek.com/updates/&#34;&gt;DeepSeek&lt;/a&gt;, &lt;a href=&#34;https://www.theregister.com/ai-and-ml/2026/12/14/deepseek-hasnt-kicked-its-nvidia-habit-yet-but-its-spreading-the-wealth-to-huawei-npus/5316510&#34;&gt;The Register&lt;/a&gt;, &lt;a href=&#34;https://the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with-parallel-tool-calls-and-expanded-computer-control/&#34;&gt;The Decoder&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-15.html?a=2&amp;amp;utm_source=rss#a2&#34;&gt;Daily Technews n° 057, mardi 15 décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <author><name>Cyril Caritey</name></author>
+    <title>OpenAI lance Skydive, qui pilote un Mac à partir d&#39;un flux vidéo continu de l&#39;écran</title>
+    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-15.html#a3</id>
+    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-15.html?a=3&amp;utm_source=rss#a3"/>
+    <published>2026-12-15T06:59:58+01:00</published>
+    <updated>2026-12-15T06:59:58+01:00</updated>
+    <category term="États-Unis"/>
+    <content type="html">
+&lt;p&gt;OpenAI a présenté le 14 décembre Skydive, un mode de ChatGPT qui commande l&#39;ordinateur en temps réel sur instruction vocale ou écrite&amp;nbsp;: il lit l&#39;écran, déplace le pointeur, clique, tape du texte et passe d&#39;une application à l&#39;autre, et l&#39;utilisateur peut reprendre la main à tout moment. Jusqu&#39;ici, le modèle demandait une capture d&#39;écran, l&#39;analysait, agissait puis demandait une nouvelle capture&amp;nbsp;; Skydive reçoit à la place un flux vidéo continu du bureau, y compris pendant ses actions, et la voix lui parvient directement sous forme de jetons audio. OpenAI affirme que les images, vidéos et sons transmis ne sont ni stockés ni conservés. L&#39;entreprise annonce un fonctionnement plus de 10 fois plus rapide que la fonction précédente et environ deux minutes par tâche sur le test OSWorld 2.1, contre 11&amp;nbsp;; chiffres de l&#39;entreprise, non vérifiés par un tiers. Selon The Decoder, des contrôles de sécurité évaluent chaque action prévue en temps réel et doivent l&#39;arrêter avant son exécution s&#39;ils détectent un risque. Skydive est disponible dans l&#39;application ChatGPT pour macOS pour les abonnés Business Premium dans le monde et pour les abonnés Pro hors de l&#39;Espace économique européen, de la Suisse et du Royaume-Uni&amp;nbsp;; OpenAI annonce une version Windows et l&#39;ouverture à ces pays européens sans date. The Register relève qu&#39;OpenAI sait quel compte est associé aux données transmises, et indique que l&#39;entreprise n&#39;a pas répondu à ses questions sur ce point.&lt;/p&gt;
+&lt;p&gt;Sources&amp;nbsp;: &lt;a href=&#34;https://openai.com/index/meet-skydive/&#34;&gt;OpenAI&lt;/a&gt;, &lt;a href=&#34;https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/&#34;&gt;The Decoder&lt;/a&gt;, &lt;a href=&#34;https://www.theregister.com/ai-and-ml/2026/12/15/pack-a-parachute-openai-skydive-aims-to-get-you-jumping-into-agentic-pc-ops/5316574&#34;&gt;The Register&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-15.html?a=3&amp;amp;utm_source=rss#a3&#34;&gt;Daily Technews n° 057, mardi 15 décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <author><name>Cyril Caritey</name></author>
+    <title>Une enquête d&#39;Amnesty International désigne l&#39;américain Kryptos Logic comme fournisseur de failles au fabricant du logiciel espion Predator</title>
+    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-15.html#a4</id>
+    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-15.html?a=4&amp;utm_source=rss#a4"/>
+    <published>2026-12-15T06:59:57+01:00</published>
+    <updated>2026-12-15T06:59:57+01:00</updated>
+    <category term="États-Unis, Royaume-Uni"/>
+    <content type="html">
+&lt;p&gt;Amnesty International et Lighthouse Reports ont publié le 14 décembre l&#39;enquête «&amp;nbsp;Hidden Exploits&amp;nbsp;», menée avec Inside Story, Haaretz et Mother Jones. Elle désigne Kryptos Logic, société américaine de cybersécurité connue pour avoir contribué à stopper le rançongiciel WannaCry en 2017, comme un fournisseur clé de failles «&amp;nbsp;zero-day&amp;nbsp;», des vulnérabilités inconnues des éditeurs, à Intellexa, la société qui commercialise le logiciel espion Predator pour iOS et Android. Selon Amnesty, ces livraisons ont continué après l&#39;inscription d&#39;Intellexa sur la liste noire du département américain du Commerce en juillet 2023, et des failles fournies par Kryptos Logic ont servi contre des journalistes en Grèce et en Angola et un militant politique égyptien. Amnesty relève des recoupements de code entre la chaîne d&#39;attaque «&amp;nbsp;Smack&amp;nbsp;» livrée par Kryptos Logic et DarkSword, un outil d&#39;attaque d&#39;iPhone repéré par Google en mars 2026 puis publié sur GitHub. L&#39;enquête indique aussi qu&#39;une société britannique, Claritas Insight Services, a proposé à Intellexa début 2024 «&amp;nbsp;ToughBrass&amp;nbsp;», une faille permettant d&#39;infecter les utilisateurs de Snapchat sur iOS et Android, qu&#39;Amnesty pense développée par un tiers. Kryptos Logic déclare avoir cessé de travailler avec Intellexa après les sanctions du Trésor américain de mars 2024 et conteste les termes de «&amp;nbsp;logiciel malveillant&amp;nbsp;» et d&#39;«&amp;nbsp;outils de piratage&amp;nbsp;» employés par l&#39;enquête&amp;nbsp;; elle n&#39;a pas répondu aux questions de The Register.&lt;/p&gt;
+&lt;p&gt;Sources&amp;nbsp;: &lt;a href=&#34;https://www.amnesty.org/en/latest/news/2026/12/spyware-supply-chain-abuses/&#34;&gt;Amnesty International&lt;/a&gt;, &lt;a href=&#34;https://www.lighthousereports.com/investigation/hidden-exploits/&#34;&gt;Lighthouse Reports&lt;/a&gt;, &lt;a href=&#34;https://www.theregister.com/security/2026/12/14/without-them-predator-was-useless-researchers-finger-us-vendor-as-spyware-strains-0-day-source/5316424&#34;&gt;The Register&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-15.html?a=4&amp;amp;utm_source=rss#a4&#34;&gt;Daily Technews n° 057, mardi 15 décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <author><name>Cyril Caritey</name></author>
+    <title>L&#39;outil open source du jour : nginx corrige six failles dans ses versions 1.30.9 et 1.31.11</title>
+    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-15.html#outil</id>
+    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-15.html?outil&amp;utm_source=rss#outil"/>
+    <published>2026-12-15T06:59:56+01:00</published>
+    <updated>2026-12-15T06:59:56+01:00</updated>
+    <category term="L&#39;outil open source du jour"/>
+    <content type="html">
+&lt;p&gt;nginx est un serveur web qui sert aussi de proxy inverse, de cache, de répartiteur de charge et de proxy TCP, UDP et courriel. Il place devant une application un point d&#39;entrée unique qui reçoit les connexions, gère le chiffrement TLS et répartit les requêtes entre plusieurs serveurs. Igor Sysoev l&#39;a écrit à partir de 2002 et l&#39;a publié sous licence BSD.&lt;/p&gt;
+&lt;p&gt;Le 9 décembre, le projet a publié les versions 1.30.9, branche stable, et 1.31.11, branche principale, qui corrigent six vulnérabilités&amp;nbsp;: deux utilisations de mémoire libérée, l&#39;une à l&#39;abandon du corps d&#39;une requête et l&#39;autre en HTTP/3 avec OCSP, deux dépassements de tampon, avec la directive underscores_in_headers et dans le module mp4, un plantage sur les connexions TLS 1.3 maintenues ouvertes et une fuite de mémoire par la variable&amp;nbsp;$document_root. Le 10 décembre, le projet a publié njs 1.0.3, son module de scripts en JavaScript. Une séance de questions-réponses en ligne sur la sécurité de nginx est prévue le 16 décembre.&lt;/p&gt;
+&lt;p&gt;Dépôt&amp;nbsp;: &lt;a href=&#34;https://github.com/nginx/nginx&#34;&gt;github.com/nginx/nginx&lt;/a&gt;, consulté le 15 décembre.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Licence&lt;/strong&gt;&amp;nbsp;: BSD à 2 clauses, vérifiée dans le fichier LICENSE du dépôt, licence reconnue OSI&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Activité&lt;/strong&gt;&amp;nbsp;: 34&amp;nbsp;503 étoiles, 8&amp;nbsp;567 forks, 8&amp;nbsp;842 commits, 176 issues et 375 pull requests ouvertes au 15 décembre&amp;nbsp;; dernière version 1.30.9, publiée le 9 décembre 2026&amp;nbsp;; commits et version relevés dans le dépôt Git, étoiles, forks, issues et pull requests par des services tiers, l&#39;API de GitHub refusant les requêtes de l&#39;outil de fabrication ce jour&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Qui&lt;/strong&gt;&amp;nbsp;: F5, entreprise américaine propriétaire du projet, qui vend aussi des distributions et un support commerciaux&amp;nbsp;; le code est développé sur GitHub&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;À savoir&lt;/strong&gt;&amp;nbsp;: Les correctifs de sécurité ne sont publiés que pour les deux branches en cours, stable et principale. Une partie des fonctions, dont certaines options de répartition de charge et de surveillance, est réservée à la version commerciale NGINX Plus. Le premier commit du dépôt remonte à août 2002.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-15.html?outil&amp;amp;utm_source=rss#outil&#34;&gt;Daily Technews n° 057, mardi 15 décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <author><name>Cyril Caritey</name></author>
     <title>Après une cyberattaque contre le ministère de l&#39;Intérieur, la Tchéquie suspend deux jours la délivrance des papiers d&#39;identité et ses portails administratifs</title>
@@ -795,94 +871,5 @@
 &lt;li&gt;&lt;strong&gt;À savoir&lt;/strong&gt;&amp;nbsp;: Linux Mint 27 est en version bêta, que l&#39;annonce du 27 novembre dit susceptible de contenir des bogues critiques. Le projet publie ses versions sous forme d&#39;étiquettes Git, sans page de releases sur GitHub. Le dépôt compte 809 issues ouvertes.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-02.html?outil&amp;amp;utm_source=rss#outil&#34;&gt;Daily Technews n° 048, mercredi 2 décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <author><name>Cyril Caritey</name></author>
-    <title>Nvidia impose aux opérateurs de cloud hors des États-Unis un service qui vérifie l&#39;identité et l&#39;emplacement de ses processeurs graphiques</title>
-    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-01.html#a1</id>
-    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-01.html?a=1&amp;utm_source=rss#a1"/>
-    <published>2026-12-01T07:00:00+01:00</published>
-    <updated>2026-12-01T07:00:00+01:00</updated>
-    <category term="États-Unis"/>
-    <content type="html">
-&lt;p&gt;&lt;strong&gt;Nvidia a annoncé le 30 novembre qu&#39;il exigera des «&amp;nbsp;neoclouds&amp;nbsp;» situés hors des États-Unis, les opérateurs qui louent de la puissance de calcul sur ses processeurs graphiques, l&#39;utilisation de Fleet Intelligence, un service qui permet de vérifier l&#39;identité et l&#39;emplacement de chaque puce. L&#39;entreprise présente la mesure comme un moyen de lutter contre la contrebande et le détournement de ses puces, dans le cadre d&#39;un renforcement de ses programmes de conformité aux contrôles américains à l&#39;exportation.&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Selon le communiqué de Nvidia, Fleet Intelligence permet aux clients de vérifier l&#39;identité et la localisation de leurs produits pour les audits du Bureau of Industry and Security, le service du département américain du Commerce chargé des contrôles à l&#39;exportation. Le service, lancé en 2025, couvre «&amp;nbsp;plus de 100&amp;nbsp;000&amp;nbsp;» processeurs graphiques de centres de données, selon l&#39;entreprise. Nvidia ajoute qu&#39;il continuera de mener des vérifications après livraison sur les sites des clients et qu&#39;il applique dans le monde entier les nouvelles règles du département du Commerce sur l&#39;accès à distance aux puces par le cloud.&lt;/p&gt;
-&lt;p&gt;Le dispositif ne repose pas sur une balise intégrée aux puces, explique The Register. Fleet Intelligence fonctionne avec le kit d&#39;attestation de Nvidia&amp;nbsp;: le logiciel relève des mesures sur les processeurs graphiques en fonctionnement, les signe avec des certificats propres à chaque puce et les envoie au service d&#39;attestation à distance de Nvidia, qui les compare aux identifiants de l&#39;appareil. Selon The Register, les fonctions d&#39;attestation sont limitées aux générations Blackwell, Rubin et suivantes. Nvidia n&#39;a pas répondu aux questions du site sur l&#39;application de la mesure aux équipements déjà installés ni sur son éventuel coût&amp;nbsp;; CRN décrit l&#39;outil comme gratuit.&lt;/p&gt;
-&lt;p&gt;Le même communiqué annonce de nouveaux postes de direction chargés de la conformité, de la sécurité et de la sécurité nationale, après la création par le conseil d&#39;administration d&#39;un comité de surveillance de la sécurité nationale et des contrôles à l&#39;exportation. Selon CRN, les mesures concernent en particulier les partenaires de Nvidia en Malaisie et à Singapour, pays visés par les nouvelles règles sur l&#39;accès à distance. Un distributeur interrogé par CRN dit ne pas savoir encore si la mesure ralentira ses ventes à des clients déjà contrôlés.&lt;/p&gt;
-&lt;p&gt;L&#39;annonce intervient alors que le gouvernement américain examine de près le respect des contrôles à l&#39;exportation par Nvidia, et que son PDG Jensen Huang doit être entendu cette semaine par le Congrès sur l&#39;accès de la Chine aux processeurs de l&#39;entreprise, selon CRN.&lt;/p&gt;
-&lt;p&gt;Sources&amp;nbsp;: &lt;a href=&#34;https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs&#34;&gt;Nvidia&lt;/a&gt;, &lt;a href=&#34;https://www.theregister.com/public-sector/2026/11/30/nvidia-cracks-down-on-chinese-chip-smuggling-with-new-gpu-tracking-mandate/5313464&#34;&gt;The Register&lt;/a&gt;, &lt;a href=&#34;https://www.crn.com/events/2026/nvidia-to-use-fleet-intelligence-tool-to-combat-gpu-smuggling-in-new-compliance-push&#34;&gt;CRN&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-01.html?a=1&amp;amp;utm_source=rss#a1&#34;&gt;Daily Technews n° 047, mardi 1er décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <author><name>Cyril Caritey</name></author>
-    <title>JERA, premier producteur d&#39;électricité japonais, déclare la fuite de 428 éléments d&#39;information après un accès non autorisé à ses systèmes</title>
-    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-01.html#a2</id>
-    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-01.html?a=2&amp;utm_source=rss#a2"/>
-    <published>2026-12-01T06:59:59+01:00</published>
-    <updated>2026-12-01T06:59:59+01:00</updated>
-    <category term="Japon"/>
-    <content type="html">
-&lt;p&gt;JERA, premier producteur d&#39;électricité du Japon, a publié le 29 novembre un avis indiquant avoir constaté le 28 novembre vers 23 h qu&#39;un accès non autorisé à un système qu&#39;elle utilise avait permis la sortie de «&amp;nbsp;428 éléments&amp;nbsp;» d&#39;information qu&#39;elle détient. L&#39;entreprise dit n&#39;avoir constaté ni panne de système ni effet sur le fonctionnement de ses centrales et sur l&#39;approvisionnement en électricité, et avoir pris des mesures pour limiter les dégâts. Dans un second avis publié le 30 novembre, JERA indique que les données peuvent comprendre des adresses e-mail et des informations sur des partenaires commerciaux, qu&#39;aucune fuite d&#39;information susceptible d&#39;affecter gravement l&#39;approvisionnement ou le fonctionnement des centrales n&#39;a été constatée, et qu&#39;aucune donnée de carte bancaire n&#39;a été trouvée parmi les éléments sortis. Selon The Record et innovaTopia, l&#39;entreprise n&#39;a pas expliqué ce que recouvre le décompte de 428 éléments&amp;nbsp;; aucun des deux avis ne mentionne de rançongiciel ni de demande de rançon, et aucun groupe n&#39;a revendiqué l&#39;attaque.&lt;/p&gt;
-&lt;p&gt;Sources&amp;nbsp;: &lt;a href=&#34;https://www.jera.co.jp/news/notice/20261130_2616&#34;&gt;JERA&lt;/a&gt;, &lt;a href=&#34;https://therecord.media/japan-jera-cyberattack-energy&#34;&gt;The Record&lt;/a&gt;, &lt;a href=&#34;https://innovatopia.jp/cyber-security/cyber-security-news/121855/&#34;&gt;innovaTopia&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-01.html?a=2&amp;amp;utm_source=rss#a2&#34;&gt;Daily Technews n° 047, mardi 1er décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <author><name>Cyril Caritey</name></author>
-    <title>Amazon ajoute à son service AWS Quick un traitement de texte, un tableur et un logiciel de présentation où des agents d&#39;IA modifient les fichiers</title>
-    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-01.html#a3</id>
-    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-01.html?a=3&amp;utm_source=rss#a3"/>
-    <published>2026-12-01T06:59:58+01:00</published>
-    <updated>2026-12-01T06:59:58+01:00</updated>
-    <category term="États-Unis"/>
-    <content type="html">
-&lt;p&gt;Amazon Web Services a présenté le 30 novembre Quick Docs, Quick Sheets et Quick Slides, trois applications de bureautique en ligne intégrées à AWS Quick, son assistant d&#39;IA pour les entreprises lancé en octobre 2025. Selon l&#39;annonce citée par Ars Technica, les agents d&#39;IA du service peuvent mettre à jour des données, laisser des commentaires ou y répondre et faire des modifications en mode suivi, avec leur propre curseur visible par les employés. Un utilisateur peut par exemple demander à son agent de reporter dans une diapositive une remarque reçue d&#39;un client par e-mail. The Verge rapporte qu&#39;Amazon a utilisé des agents de programmation pour développer une partie de ces applications. Quick Docs sera disponible en préversion en décembre, Quick Sheets et Quick Slides en janvier&amp;nbsp;; il faut un abonnement à AWS Quick, à partir de 3 dollars par utilisateur et par mois, selon Ars Technica. Amazon avait déjà proposé un service de documents en ligne, WorkDocs, lancé en 2014, qui avait peiné à trouver des utilisateurs selon Ars Technica.&lt;/p&gt;
-&lt;p&gt;Sources&amp;nbsp;: &lt;a href=&#34;https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides&#34;&gt;The Verge&lt;/a&gt;, &lt;a href=&#34;https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/&#34;&gt;Ars Technica&lt;/a&gt;, &lt;a href=&#34;https://www.cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html&#34;&gt;CNBC&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-01.html?a=3&amp;amp;utm_source=rss#a3&#34;&gt;Daily Technews n° 047, mardi 1er décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <author><name>Cyril Caritey</name></author>
-    <title>L&#39;envoyé spécial de l&#39;UE pour l&#39;IA industrielle remet à Ursula von der Leyen un plan de dix chantiers d&#39;ici 2030</title>
-    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-01.html#a4</id>
-    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-01.html?a=4&amp;utm_source=rss#a4"/>
-    <published>2026-12-01T06:59:57+01:00</published>
-    <updated>2026-12-01T06:59:57+01:00</updated>
-    <category term="UE"/>
-    <content type="html">
-&lt;p&gt;Jim Hagemann Snabe, envoyé spécial de la Commission européenne pour l&#39;IA industrielle et président du conseil de surveillance de Siemens, a remis le 30 novembre à Ursula von der Leyen un rapport intitulé «&amp;nbsp;Europe&#39;s industrial AI opportunity&amp;nbsp;». Selon la Commission, le texte propose dix chantiers, dont six portent sur des secteurs économiques prioritaires et quatre sur des couches techniques de l&#39;IA industrielle&amp;nbsp;; la Commission cite la santé, l&#39;industrie manufacturière et l&#39;agriculture parmi les secteurs où accélérer l&#39;adoption. Selon Heise, le document d&#39;environ 300 pages recommande la construction en Europe d&#39;usines de semi-conducteurs pour les puces les plus avancées et vise 36 gigawatts de capacité de calcul d&#39;ici 2030&amp;nbsp;; EUobserver écrit que le plan demande de tripler la puissance de calcul de l&#39;Union d&#39;ici 2030 et que les chantiers devraient produire des résultats sous 12 à 18 mois. La Commission dit qu&#39;elle va examiner les recommandations, ouvre une consultation jusqu&#39;au 22 janvier 2027 et envisage un forum sur leur mise en œuvre en mars 2027.&lt;/p&gt;
-&lt;p&gt;Sources&amp;nbsp;: &lt;a href=&#34;https://commission.europa.eu/topics/artificial-intelligence/industrial-ai-blueprint_en&#34;&gt;Commission européenne&lt;/a&gt;, &lt;a href=&#34;https://www.heise.de/news/EU-Blaupause-Europa-soll-36-Gigawatt-Rechenkapazitaet-bis-2030-aufbauen-11543491.html&#34;&gt;Heise&lt;/a&gt;, &lt;a href=&#34;https://euobserver.com/252497/eus-conflict-of-interest-ai-envoy-wants-tripling-of-blocs-computing-power-by-2030-in-new-blueprint/&#34;&gt;EUobserver&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-01.html?a=4&amp;amp;utm_source=rss#a4&#34;&gt;Daily Technews n° 047, mardi 1er décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <author><name>Cyril Caritey</name></author>
-    <title>Riverlane, qui corrige en temps réel les erreurs des ordinateurs quantiques, lève 140 millions de dollars avec Nvidia et AMD parmi les investisseurs</title>
-    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-01.html#a5</id>
-    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-01.html?a=5&amp;utm_source=rss#a5"/>
-    <published>2026-12-01T06:59:56+01:00</published>
-    <updated>2026-12-01T06:59:56+01:00</updated>
-    <category term="Royaume-Uni"/>
-    <content type="html">
-&lt;p&gt;La société de Cambridge Riverlane a annoncé le 30 novembre une levée de fonds de série D de 140 millions de dollars menée par Planet First Partners, avec Nvidia, AMD Ventures et le fabricant d&#39;ordinateurs quantiques Rigetti Computing parmi les participants&amp;nbsp;; l&#39;entreprise dit être valorisée à plus de 1,2 milliard de dollars. Les qubits, unités de calcul des ordinateurs quantiques, commettent des erreurs qu&#39;il faut détecter et corriger pendant le calcul pour mener des opérations longues. Riverlane développe pour cela un matériel de décodage, Deltaflow, et un logiciel, Deltakit, conçus pour fonctionner avec les principales technologies de qubits. Selon l&#39;entreprise, son système permet d&#39;obtenir jusqu&#39;à 10&amp;nbsp;000 fois plus d&#39;opérations sans erreur avec les mêmes qubits physiques, un chiffre non vérifié par un tiers. Les fonds doivent servir au développement de ces produits, à l&#39;expansion aux États-Unis et en Asie-Pacifique et au recrutement, selon BusinessCloud. Riverlane, fondée en 2016, a aussi des bureaux à Boston, à College Park dans le Maryland et à Delft aux Pays-Bas.&lt;/p&gt;
-&lt;p&gt;Sources&amp;nbsp;: &lt;a href=&#34;https://thequantuminsider.com/2026/11/30/riverlane-raises-140-million-series-d-funding/&#34;&gt;Riverlane, via The Quantum Insider&lt;/a&gt;, &lt;a href=&#34;https://tech.eu/2026/11/30/riverlane-secures-140m-series-d-to-scale-its-quantum-error-correction-technology/&#34;&gt;Tech.eu&lt;/a&gt;, &lt;a href=&#34;https://businesscloud.co.uk/news/riverlane-valued-at-1-2bn-by-140m-series-d-investment/&#34;&gt;BusinessCloud&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-01.html?a=5&amp;amp;utm_source=rss#a5&#34;&gt;Daily Technews n° 047, mardi 1er décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <author><name>Cyril Caritey</name></author>
-    <title>L&#39;outil open source du jour : Stalwart, serveur de messagerie et d&#39;agendas écrit en Rust, ajoute les sauvegardes à chaud et l&#39;authentification OAuth pour les relais</title>
-    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-01.html#outil</id>
-    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-01.html?outil&amp;utm_source=rss#outil"/>
-    <published>2026-12-01T06:59:55+01:00</published>
-    <updated>2026-12-01T06:59:55+01:00</updated>
-    <category term="L&#39;outil open source du jour"/>
-    <content type="html">
-&lt;p&gt;Stalwart est un serveur de messagerie et de travail collaboratif qui regroupe dans un seul programme les protocoles de courrier (SMTP, IMAP, POP3, JMAP), d&#39;agendas et de contacts (CalDAV, CardDAV), de fichiers (WebDAV) et les protocoles de Microsoft Exchange utilisés par Outlook et les téléphones (MAPI sur HTTP, EWS, ActiveSync). Il intègre un filtre antispam, les mécanismes d&#39;authentification des messages DKIM, SPF, DMARC et ARC, et il est écrit en Rust.&lt;/p&gt;
-&lt;p&gt;La version 1.2.2, publiée le 30 novembre, ajoute selon le journal des modifications des sauvegardes en ligne des bases RocksDB et SQLite, programmées ou à la demande, vers un dossier ou un stockage compatible S3, éventuellement chiffrées. Elle ajoute aussi un stockage miroir des pièces dans deux espaces de stockage, le décodage des QR codes dans les images pour le filtre antispam, l&#39;authentification OAuth 2.0 pour les relais SMTP, le rechargement des certificats TLS sans redémarrage et l&#39;accès aux boîtes partagées de groupe par EWS et ActiveSync.&lt;/p&gt;
-&lt;p&gt;Dépôt&amp;nbsp;: &lt;a href=&#34;https://github.com/stalwartlabs/stalwart&#34;&gt;github.com/stalwartlabs/stalwart&lt;/a&gt;, consulté le 1er décembre.&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Licence&lt;/strong&gt;&amp;nbsp;: Double licence vérifiée dans le README et le dossier LICENSES du dépôt&amp;nbsp;: AGPL-3.0 (licence reconnue OSI) ou Stalwart Enterprise License v2, licence propriétaire qui donne accès à des fonctions supplémentaires&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Activité&lt;/strong&gt;&amp;nbsp;: 16&amp;nbsp;582 étoiles, 1&amp;nbsp;112 forks, 1&amp;nbsp;861 commits, 26 issues et 3 pull requests ouvertes au 1er décembre, dernière release v1.2.2 le 30 novembre 2026&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Qui&lt;/strong&gt;&amp;nbsp;: Stalwart Labs LLC&amp;nbsp;; premier commit du dépôt le 6 mars 2023&amp;nbsp;; le README cite un financement du fonds NGI0 Entrust de NLnet, alimenté par le programme Next Generation Internet de la Commission européenne&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;À savoir&lt;/strong&gt;&amp;nbsp;: Une partie des fonctions est réservée à l&#39;édition Enterprise, sous licence propriétaire, accordée aussi aux donateurs qui versent au moins 5 dollars par mois sur OpenCollective. Les contributeurs doivent signer un accord de licence fiduciaire (Fiduciary License Agreement). Après la mise à jour, les identifiants des relais SMTP doivent être ressaisis dans le nouveau réglage d&#39;authentification.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-01.html?outil&amp;amp;utm_source=rss#outil&#34;&gt;Daily Technews n° 047, mardi 1er décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

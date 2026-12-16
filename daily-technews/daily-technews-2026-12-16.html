@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daily Technews, édition du 16 décembre 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@500;700&family=Abril+Fatface&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --paper: #E9E9E6;
+    --ink: #141414;
+    --muted: #5C5C59;
+    --hair: #B9B9B4;
+    --accent-rule: #141414;
+    --accent: #B3243F;
+    --band-bg: #141414;
+    --band-ink: #E9E9E6;
+    --mast: "Archivo Black", "Arial Black", Impact, sans-serif;
+    --grot: "Space Grotesk", "Helvetica Neue", Arial, sans-serif;
+    --didone: "Abril Fatface", "Bodoni 72", Didot, Georgia, serif;
+    --text: "Source Serif 4", Georgia, "Times New Roman", serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --paper: #161616; --ink: #ECECE8; --muted: #A3A39E; --hair: #3A3A37;
+      --accent-rule: #ECECE8; --accent: #F08CA0; --band-bg: #ECECE8; --band-ink: #161616;
+    }
+  }
+  :root[data-theme="dark"] {
+    --paper: #161616; --ink: #ECECE8; --muted: #A3A39E; --hair: #3A3A37;
+    --accent-rule: #ECECE8; --accent: #F08CA0; --band-bg: #ECECE8; --band-ink: #161616;
+  }
+
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--text); font-size: 1.1875rem; line-height: 1.62; }
+  .page { max-width: 1180px; margin: 0 auto; padding: 1rem 1.125rem 0; }
+
+  a { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+  a:hover { color: var(--accent); }
+  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+  /* Manchette */
+  .topline { display: flex; justify-content: flex-end; align-items: baseline; gap: 1rem; }
+  .issue { font-family: var(--didone); font-size: 1.75rem; line-height: 1; }
+  .price { font-family: var(--grot); font-weight: 700; font-size: 1.125rem; line-height: 1; margin: 0; }
+  .title {
+    font-family: var(--mast); font-weight: 400; text-transform: uppercase;
+    font-size: clamp(2.4rem, 13vw, 5.4rem); line-height: .88; letter-spacing: -.02em;
+    margin: .35rem 0 .6rem;
+  }
+  .title span { display: block; }
+  .dateline {
+    border-top: 2px solid var(--ink); padding: .55rem 0 0;
+    font-family: var(--text); font-size: .8125rem; letter-spacing: .14em; text-transform: uppercase;
+  }
+
+  /* Sommaire */
+  .contents {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 1rem 1.25rem;
+    margin: 1.1rem 0 0; padding: .9rem 0 1rem;
+    border-top: 1px solid var(--accent-rule); border-bottom: 1px solid var(--accent-rule);
+  }
+  .contents a { text-decoration: none; display: block; }
+  .contents .num { font-family: var(--grot); font-weight: 700; font-size: 1.0625rem; display: block; line-height: 1.1; }
+  .contents .what { font-family: var(--text); font-size: .875rem; line-height: 1.3; color: var(--muted); display: block; margin-top: .2rem; }
+  .contents a:hover .what { color: var(--accent); }
+
+  /* Rubriques et titres */
+  .zone, .tool-head {
+    font-family: var(--grot); font-weight: 500; font-size: .75rem; letter-spacing: .22em; text-transform: uppercase;
+    color: var(--muted); margin: 0 0 .6rem;
+  }
+  h2, h3 { font-family: var(--grot); font-weight: 700; letter-spacing: -.02em; margin: 0; }
+
+  main { display: block; }
+  .lead { padding: 1.6rem 0 1.8rem; border-bottom: 1px solid var(--ink); }
+  .lead h2 { font-size: clamp(2rem, 6.4vw, 3.1rem); line-height: 1.02; }
+  .lead .deck { font-size: 1.3125rem; line-height: 1.42; margin: .9rem 0 1.2rem; }
+  .lead .body p { margin: 0 0 1rem; }
+  .lead .body p:last-child { margin-bottom: 0; }
+
+  .meta { font-size: .9375rem; font-style: italic; color: var(--muted); margin: 1rem 0 0; line-height: 1.5; }
+
+  .briefs { display: block; }
+  .brief { padding: 1.5rem 0; border-bottom: 1px solid var(--hair); }
+  .brief h3 { font-size: 1.5rem; line-height: 1.08; margin-bottom: .65rem; }
+  .brief p:not(.zone):not(.meta) { margin: 0; font-size: 1.125rem; line-height: 1.6; }
+  .brief p.meta, .tool p.meta { font-size: .9375rem; line-height: 1.5; margin-top: 1rem; }
+
+  /* Outil */
+  .tool { padding: 1.6rem 0 2rem; }
+  .tool h2 { font-size: clamp(1.75rem, 5vw, 2.5rem); line-height: 1.04; margin-bottom: .8rem; }
+  .tool-grid { display: grid; grid-template-columns: 1fr; gap: 1.25rem; }
+  .tool p { margin: 0 0 .9rem; }
+  dl.facts { margin: 0; border-top: 1px solid var(--hair); }
+  dl.facts div { display: grid; grid-template-columns: 6.5rem 1fr; gap: .75rem; padding: .6rem 0; border-bottom: 1px solid var(--hair); }
+  dl.facts dt { font-family: var(--grot); font-weight: 700; font-size: 1rem; }
+  dl.facts dd { margin: 0; font-size: 1.0625rem; line-height: 1.45; }
+
+  /* Bandeau de pied */
+  .band { background: var(--band-bg); color: var(--band-ink); margin: 0 -1.125rem; padding: .7rem 1.125rem; font-family: var(--grot); font-size: .75rem; letter-spacing: .04em; }
+
+  @media (min-width: 900px) {
+    .page { padding: 1.5rem 2rem 0; }
+    .title span { display: inline; }
+    .title { font-size: clamp(4rem, 8.4vw, 6.2rem); }
+    .contents { grid-template-columns: repeat(6, 1fr); }
+    main { display: grid; grid-template-columns: repeat(12, 1fr); column-gap: 0; }
+    .briefs { display: contents; }
+    .lead { grid-column: 1 / 9; padding-right: 2rem; border-bottom: 0; }
+    .lead .body { column-count: 2; column-gap: 2rem; }
+    .lead .body p { break-inside: avoid; }
+    .brief { border-bottom: 0; }
+    .brief:nth-child(1) { grid-column: 9 / 13; border-left: 1px solid var(--hair); padding: 1.6rem 0 1.8rem 2rem; }
+    .brief:nth-child(n+2) { border-top: 1px solid var(--ink); padding: 1.6rem 1.75rem 1.8rem; border-left: 1px solid var(--hair); }
+    .brief:nth-child(2) { grid-column: 1 / 5; padding-left: 0; border-left: 0; }
+    .brief:nth-child(3) { grid-column: 5 / 9; }
+    .brief:nth-child(4) { grid-column: 9 / 13; padding-right: 0; }
+    .tool { grid-column: 1 / 13; border-top: 1px solid var(--ink); }
+    .tool-grid { grid-template-columns: 1.15fr 1fr; gap: 2.5rem; }
+    .band { margin: 0 -2rem; padding: .7rem 2rem; }
+  }
+</style>
+<style>code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.88em;background:rgba(0,0,0,.06);padding:0 .25em;border-radius:3px}</style>
+<style id="suite">
+  .title { margin-top: 0; }
+  .dateline { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: .25rem 1rem; }
+  .dateline .price { font: inherit; }
+  .dateline .price::before { content: "•"; margin: 0 .7em; }
+  /* Séparations entre articles en gris */
+  .lead { border-bottom-color: var(--hair); }
+  @media (min-width: 900px) {
+    .brief:nth-child(n+2), .tool { border-top-color: var(--hair); }
+  }
+  .dateline .issue { letter-spacing: 0; }
+  .suite { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 1.5rem; border-top: 1px solid var(--accent-rule); margin-top: .5rem; padding: .9rem 0 1.1rem; font-family: var(--grot); font-weight: 500; font-size: .9375rem; }
+  .suite a { text-decoration: none; }
+  .suite .num { font-family: var(--didone); font-weight: 400; }
+</style>
+<link rel="icon" type="image/png" href="icone.png">
+<link rel="apple-touch-icon" href="icone.png">
+<script defer src="https://basktide-umami.vercel.app/script.js" data-website-id="91da3e1b-784a-4d76-a1b7-6745da3ff092" data-domains="ccak1.github.io"></script>
+</head>
+<body>
+<div class="page">
+
+  <header>
+  <h1 class="title"><span>Daily </span><span>Technews</span></h1>
+  <div class="dateline"><span>Mercredi 16 décembre 2026<span class="price">3,87&nbsp;€</span></span><span class="issue" aria-label="Numéro 58">058</span></div>
+</header>
+<nav class="contents" aria-label="Sommaire">
+  <a href="#a1"><span class="num">1</span><span class="what">Les États de l'UE votent l'autorisation dans toute l'Union du système d'aide à la conduite de Tesla</span></a>
+  <a href="#a2"><span class="num">2</span><span class="what">L'autorité britannique de la concurrence ordonne à Meta de rouvrir WhatsApp aux assistants d'IA concurrents</span></a>
+  <a href="#a3"><span class="num">3</span><span class="what">Naver lance Bird, un agent d'IA qui réserve et achète à partir des services du portail</span></a>
+  <a href="#a4"><span class="num">4</span><span class="what">Allstate attribue sa panne informatique de novembre à des cyberattaques menées avec l'IA</span></a>
+  <a href="#a5"><span class="num">5</span><span class="what">275 millions d'euros d'amende pour Meta, qui avait écarté un vérificateur de publicité indépendant</span></a>
+  <a href="#outil"><span class="num">+</span><span class="what">L'outil open source&nbsp;: FreeBSD</span></a>
+</nav>
+<main>
+  <article class="lead" id="a1">
+    <p class="zone">UE</p>
+    <h2>Les États de l'Union européenne votent l'extension à toute l'UE de l'autorisation néerlandaise du système d'aide à la conduite de Tesla</h2>
+    <p class="deck">Les États membres de l'Union européenne, réunis le 15 décembre au sein du comité technique pour les véhicules à moteur (TCMV), ont voté la reconnaissance dans toute l'UE de l'autorisation accordée par l'autorité néerlandaise RDW au système «&nbsp;Tesla Assisted Driving&nbsp;». Ce système d'aide à la conduite tient le volant, accélère et freine, sous la surveillance permanente du conducteur. La Commission européenne doit encore adopter un acte d'exécution&nbsp;; selon un porte-parole cité par le Wall Street Journal et repris par Next, elle le fera en janvier.</p>
+    <div class="body">
+      <p>Selon TechCrunch, le système dirige la voiture, freine et change de voie en ville comme sur autoroute, et peut garer le véhicule. Next le classe au niveau 2 de l'échelle SAE, celui de l'aide à la conduite&nbsp;: le conducteur doit rester attentif et pouvoir reprendre la main à tout moment. Le ministère fédéral allemand des Transports précise que le conducteur reste responsable à tout moment et que les limitations de vitesse s'appliquent. Tesla le vend par abonnement, 99 euros par mois selon heise et Next. Aux États-Unis, il s'appelle «&nbsp;Full Self-Driving (Supervised)&nbsp;»&nbsp;; il a été renommé en Europe en octobre à la demande du ministère allemand, qui jugeait ce nom trompeur. Selon heise, Tesla n'utilise que des caméras, sans radar ni capteur à ultrasons.</p>
+      <p>La RDW a délivré en avril 2026 une autorisation provisoire au titre de l'article 39 du règlement (UE) 2018/858, qui permet d'homologuer une technologie que les règles en vigueur ne prévoient pas. Selon heise, onze États l'avaient ensuite reconnue sur leur territoire&nbsp;: Lituanie, Estonie, Danemark, Belgique, Slovénie, Tchéquie, Croatie, Slovaquie, Lettonie, Finlande et Italie. Le vote du 15 décembre demandait une majorité qualifiée, soit au moins 15 des 27 États représentant au moins 65&nbsp;% de la population de l'Union, selon Next. Une fois l'acte d'exécution adopté, la RDW pourra délivrer une réception par type valable dans toute l'UE, indique le ministère allemand.</p>
+      <p>Le ministère allemand détaille les conditions posées. La marge de dépassement de la vitesse autorisée, que le conducteur peut régler, est plafonnée à 10&nbsp;% et doit être activée avant chaque trajet. La fonction qui adapte la vitesse maximale au contexte doit demander une confirmation et signaler chaque changement de vitesse. La surveillance de l'attention du conducteur est renforcée. Selon Next, la France a d'abord hésité, puis a voté pour après des essais sur route&nbsp;; son ministère des Transports s'inquiétait de dépassements temporaires de la vitesse et de l'attention du conducteur lors des changements de voie et dans les ronds-points.</p>
+      <p>Selon heise, la RDW a indiqué fin novembre n'avoir relevé «&nbsp;aucun incident particulier&nbsp;» depuis l'autorisation néerlandaise. Tesla affirme que la version 15 de son logiciel est 25 fois plus sûre que la version 14, sans préciser la méthode de comparaison&nbsp;; chiffre de l'entreprise, non vérifié par un tiers. Le système est déjà autorisé aux États-Unis, au Canada, au Mexique, en Australie, en Corée du Sud et en Chine, selon heise. Le ministre allemand des Transports, Steffen Bilger, a qualifié la décision d'«&nbsp;étape importante pour la mobilité de demain en Europe&nbsp;».</p>
+    </div>
+    <p class="meta">Sources&nbsp;: <a href="https://bmv.de/SharedDocs/DE/Pressemitteilungen/2026/118-bilger-wichtiger-schritt-fuer-die-mobilitaet-der-zukunft-in-europa.html">ministère fédéral allemand des Transports</a>, <a href="https://next.ink/274115/la-conduite-assistee-de-tesla-obtient-le-feu-vert-des-etats-membres-de-lue/">Next</a>, <a href="https://www.heise.de/news/EU-gruenes-Licht-fuer-Teslas-neues-Fahrassistenzsystem-11561397.html">heise</a>, <a href="https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/">TechCrunch</a></p>
+  </article>
+
+  <section class="briefs" aria-label="Les autres infos du jour">
+    <article class="brief" id="a2">
+      <p class="zone">Royaume-Uni</p>
+      <h3>L'autorité britannique de la concurrence ordonne à Meta de laisser les assistants d'IA concurrents écrire aux utilisateurs de WhatsApp</h3>
+      <p>La Competition and Markets Authority (CMA) a imposé le 14 décembre des mesures provisoires à Meta, cinq jours après avoir ouvert une enquête pour abus de position dominante. Meta doit cesser immédiatement de bloquer les assistants et agents d'IA d'autres entreprises sur WhatsApp. Selon The Register, l'entreprise a cinq jours ouvrés pour modifier les conditions de sa plateforme WhatsApp Business afin qu'ils puissent écrire aux utilisateurs dont le numéro est britannique, et quinze jours ouvrés pour rendre compte de leur application. Selon la CMA, leurs conditions, prix compris, ne doivent pas être moins favorables que celles des autres entreprises clientes de la plateforme au 8 décembre. Les fournisseurs coupés peuvent prévenir leurs anciens utilisateurs de leur retour. Meta s'expose à une amende allant jusqu'à 5&nbsp;% de son chiffre d'affaires mondial en cas de refus. Depuis une modification de ses conditions annoncée en octobre 2025, Meta interdit d'utiliser l'interface WhatsApp Business pour proposer des assistants généralistes, alors que son propre agent, Muse, fonctionne dans WhatsApp. Selon TechCrunch, l'assistant Instinct, créé par Noah Shinn, était bloqué depuis le 14 décembre. Meta a déclaré à TechCrunch qu'il n'y avait «&nbsp;aucune raison pour la CMA d'intervenir&nbsp;» et que Muse n'utilise pas cette interface. La directrice générale de la CMA, Sarah Cardell, dit avoir agi vite face à la «&nbsp;menace imminente&nbsp;» de retrait des agents concurrents. La Commission européenne avait imposé des mesures provisoires du même type à Meta en juin 2026.</p>
+      <p class="meta">Sources&nbsp;: <a href="https://www.gov.uk/cma-cases/suspected-abuse-of-a-dominant-position-by-meta-in-relation-to-its-treatment-of-third-party-ai-assistants-and-agents-on-its-whatsapp-platform-in-the-uk">CMA</a>, <a href="https://www.theregister.com/applications/2026/12/15/brit-competition-cops-order-meta-to-let-rival-ai-agents-back-into-whatsapp/5316672">The Register</a>, <a href="https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/">TechCrunch</a></p>
+    </article>
+    <article class="brief" id="a3">
+      <p class="zone">Corée du Sud</p>
+      <h3>Naver lance Bird, un agent d'IA qui compare les prix, réserve et prépare les achats à partir des services du portail</h3>
+      <p>Le portail internet sud-coréen Naver a mis en ligne le 16 décembre Bird, une application d'agent d'IA pour Android et iOS. Elle est réservée aux membres de Naver âgés de 19 ans et plus, après vérification de leur identité, et s'ouvre progressivement par invitations. Selon ZDNet Korea et Money Today, Bird passe par les interfaces de programmation internes de Naver pour utiliser ses services de commerce, de réservation, de cartes, d'agenda et de messagerie. Il peut comparer des prix en tenant compte des bons de réduction, consulter les chambres libres d'un hôtel, proposer un rendez-vous chez le coiffeur, l'inscrire à l'agenda avec l'itinéraire, résumer un cahier de liaison scolaire et ajouter les fournitures au panier, ou suivre le prix d'un billet d'avion. Le paiement, la confirmation d'une réservation, la connexion à un compte et la vérification d'identité demandent toujours l'accord final de l'utilisateur. Naver affirme que Bird est jusqu'à 8 fois plus rapide que d'autres agents sur certaines tâches, parce qu'il appelle directement ses interfaces au lieu de piloter un navigateur&nbsp;; chiffre de l'entreprise, non vérifié par un tiers. Selon le Korea Herald, Bird repose sur le modèle HyperClova X de Naver et doit aussi agir sur des sites extérieurs au portail. Le journal rapporte que la part des Sud-Coréens citant Naver comme premier service de recherche est passée de 49,1&nbsp;% à 38,8&nbsp;% entre mars 2025 et juillet 2026, selon l'institut Opensurvey. Bird arrive après Muse de Meta, Pickle et Dots d'OpenAI sur le marché sud-coréen.</p>
+      <p class="meta">Sources&nbsp;: <a href="https://zdnet.co.kr/view/?no=20261216092911">ZDNet Korea</a>, <a href="https://www.mt.co.kr/tech/2026/12/16/2026121608542431889">Money Today</a>, <a href="https://www.koreaherald.com/article/10967822">Korea Herald</a></p>
+    </article>
+    <article class="brief" id="a4">
+      <p class="zone">États-Unis</p>
+      <h3>L'assureur Allstate attribue la panne de ses systèmes informatiques de novembre à des cyberattaques menées avec l'IA</h3>
+      <p>L'assureur américain Allstate a déclaré le 15 décembre à la SEC, le régulateur boursier, avoir repéré à partir du 18 novembre des activités suspectes dans ses systèmes, qu'il «&nbsp;pense désormais&nbsp;» être des «&nbsp;cyberattaques menées par l'intelligence artificielle&nbsp;». L'entreprise indique avoir mis des applications hors ligne et suspendu l'accès à certains systèmes, ce qui a interrompu le service client, l'assistance aux agents et la vente de nouveaux contrats. Selon la station de radio publique WGCU, la panne a touché les téléphones, la messagerie, les systèmes de paiement et l'application mobile. Les déclarations de sinistres et l'assistance routière ont fonctionné grâce à des dispositifs de secours, et Allstate s'engage à ce qu'aucun client ne perde sa couverture ni ne paie de pénalité de retard. Le document ne précise pas comment l'IA a été utilisée ni si des données de clients ont été consultées, relève TechCrunch. Allstate dit avoir prévenu les forces de l'ordre, répondre aux questions des régulateurs et ne pas connaître encore l'étendue de l'incident. L'entreprise estime que l'incident n'a pas d'effet significatif sur sa situation financière&nbsp;; elle l'a déclaré dans une rubrique générale de son formulaire 8-K et non dans celle réservée aux incidents de cybersécurité significatifs, qui doit être remplie dans les quatre jours ouvrés. Le 7 décembre, son directeur général avait dit aux salariés que l'arrêt des systèmes était volontaire et nécessaire, selon TechCrunch. Le même jour que la déclaration d'Allstate, l'assureur MetLife a confirmé une fuite de données après une cyberattaque en novembre.</p>
+      <p class="meta">Sources&nbsp;: <a href="https://www.sec.gov/Archives/edgar/data/0000899051/000089905126000166/all-20261215.htm">Allstate (formulaire 8-K)</a>, <a href="https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/">TechCrunch</a>, <a href="https://www.wgcu.org/science-tech/2026-12-15/allstate-says-ai-sourced-attack-behind-november-outage-issues">WGCU</a></p>
+    </article>
+    <article class="brief" id="a5">
+      <p class="zone">France</p>
+      <h3>L'Autorité de la concurrence inflige 275 millions d'euros d'amende à Meta pour avoir écarté un vérificateur de publicité indépendant</h3>
+      <p>L'Autorité de la concurrence a sanctionné Meta le 15 décembre de 275 millions d'euros pour abus de position dominante sur la publicité en ligne sur les réseaux sociaux en France, un marché qu'elle évalue à 4,18 milliards d'euros en 2025 et où Meta détient plus de 60&nbsp;%. Les vérificateurs de publicité contrôlent pour les annonceurs qu'une annonce a bien été visible, qu'elle n'a pas été affichée à des robots et qu'elle n'apparaît pas à côté de contenus inappropriés. Selon l'Autorité, Meta réservait l'accès à ses programmes de partenariat de vérification à des entreprises qu'il invitait, selon des critères ni objectifs, ni transparents, ni proportionnés. Il a refusé de 2016 à 2022 d'intégrer la société française Adloox, devenue P39 France, malgré des demandes répétées, ce qui a nui à son activité. L'Autorité cite un courriel interne de Meta de 2017 selon lequel ce refus «&nbsp;risque de tuer leur activité&nbsp;». Adloox avait saisi l'Autorité en 2022, qui avait ordonné des mesures provisoires en mai 2023&nbsp;; Meta a ensuite revu ses critères et intégré Adloox. Selon heise, Meta se dit déçu et envisage de faire appel. Le texte intégral de la décision n'est pas encore publié, indique Next.</p>
+      <p class="meta">Sources&nbsp;: <a href="https://www.autoritedelaconcurrence.fr/fr/communiques-de-presse/publicite-en-ligne-lautorite-sanctionne-meta-hauteur-de-275-millions-deuros">Autorité de la concurrence</a>, <a href="https://next.ink/brief-article/publicite-meta-ecope-dune-amende-de-275-millions-deuros-pour-pratiques-abusives/">Next</a>, <a href="https://www.heise.de/news/Meta-Platforms-verhindert-Ueberpruefung-von-Werbung-Millionenstrafe-in-Frankreich-11562217.html">heise</a></p>
+    </article>
+  </section>
+
+  <section class="tool" id="outil" aria-labelledby="tool-title">
+    <p class="tool-head">L'outil open source du jour</p>
+    <h2 id="tool-title">FreeBSD 15.2 crée par défaut des clés SSH qui associent une signature post-quantique à une signature classique</h2>
+    <div class="tool-grid">
+      <div>
+        <p>FreeBSD est un système d'exploitation de type Unix issu de BSD, la version d'Unix développée à l'université de Californie à Berkeley. Contrairement aux distributions Linux, qui assemblent un noyau et des outils venus de projets séparés, FreeBSD développe le noyau et les outils de base du système ensemble, dans un même dépôt, depuis 1993. Il fonctionne sur serveurs, postes de travail et équipements réseau.</p>
+        <p>La version 15.2, annoncée le 15 décembre, livre OpenSSH 10.6p2, qui crée automatiquement des clés d'hôte hybrides ML-DSA-44 et Ed25519&nbsp;: une signature post-quantique normalisée par le NIST américain, conçue pour résister aux futurs ordinateurs quantiques, associée à une signature classique. L'installation par paquets du système de base devient la méthode recommandée. La version ajoute des pilotes de cartes réseau de 2,5 à 10 Gbit/s, la prise en charge de l'Ethernet à 800 Gbit/s, des protections supplémentaires du noyau et des corrections de la mise en veille du Wi-Fi sur les portables. Elle intègre LLVM 21, OpenSSL 3.5.9 et OpenZFS 2.4.4, et sera maintenue jusqu'au 30 septembre 2027.</p>
+        <p class="meta">Dépôt&nbsp;: <a href="https://github.com/freebsd/freebsd-src">github.com/freebsd/freebsd-src</a>, consulté le 16 décembre.</p>
+      </div>
+      <dl class="facts">
+        <div><dt>Licence</dt><dd>BSD à 2 clauses pour l'ensemble du système, vérifiée dans le fichier COPYRIGHT du dépôt, licence reconnue OSI&nbsp;; les parties issues de 4.4BSD restent sous la licence BSD de l'université de Californie</dd></div>
+        <div><dt>Activité</dt><dd>9&nbsp;535 étoiles, 3&nbsp;545 forks, 317&nbsp;490 commits et 280 pull requests ouvertes au 16 décembre sur GitHub, où le projet ne reçoit pas d'issues&nbsp;; dernière version 15.2, étiquetée le 11 décembre et annoncée le 15 décembre 2026&nbsp;; commits et version relevés dans le dépôt Git, étoiles, forks et pull requests par des services tiers, l'API de GitHub refusant les requêtes de l'outil de fabrication ce jour</dd></div>
+        <div><dt>Qui</dt><dd>Le FreeBSD Project, dirigé par une équipe élue par les développeurs disposant des droits d'écriture&nbsp;; la FreeBSD Foundation, fondation américaine à but non lucratif, finance une partie du développement</dd></div>
+        <div><dt>À savoir</dt><dd>Le dépôt GitHub est un miroir&nbsp;: le dépôt de référence est hébergé sur git.freebsd.org. Les versions sont prises en charge sur amd64, aarch64, armv7, powerpc64, powerpc64le et riscv64. Les logiciels écrits pour Linux ne tournent pas tous nativement et passent parfois par une couche de compatibilité. Le premier commit du dépôt remonte à juin 1993.</dd></div>
+      </dl>
+    </div>
+  </section>
+</main>
+<nav class="suite" aria-label="Autres numéros">
+  <a href="daily-technews-2026-12-15.html" rel="prev">Numéro précédent&nbsp;: <span class="num">057</span></a>
+  <a href="archives.html">Tous les numéros</a>
+</nav>
+</div>
+</body>
+</html>

@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daily Technews, édition du 17 décembre 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@500;700&family=Abril+Fatface&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --paper: #E9E9E6;
+    --ink: #141414;
+    --muted: #5C5C59;
+    --hair: #B9B9B4;
+    --accent-rule: #141414;
+    --accent: #B3243F;
+    --band-bg: #141414;
+    --band-ink: #E9E9E6;
+    --mast: "Archivo Black", "Arial Black", Impact, sans-serif;
+    --grot: "Space Grotesk", "Helvetica Neue", Arial, sans-serif;
+    --didone: "Abril Fatface", "Bodoni 72", Didot, Georgia, serif;
+    --text: "Source Serif 4", Georgia, "Times New Roman", serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --paper: #161616; --ink: #ECECE8; --muted: #A3A39E; --hair: #3A3A37;
+      --accent-rule: #ECECE8; --accent: #F08CA0; --band-bg: #ECECE8; --band-ink: #161616;
+    }
+  }
+  :root[data-theme="dark"] {
+    --paper: #161616; --ink: #ECECE8; --muted: #A3A39E; --hair: #3A3A37;
+    --accent-rule: #ECECE8; --accent: #F08CA0; --band-bg: #ECECE8; --band-ink: #161616;
+  }
+
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--text); font-size: 1.1875rem; line-height: 1.62; }
+  .page { max-width: 1180px; margin: 0 auto; padding: 1rem 1.125rem 0; }
+
+  a { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+  a:hover { color: var(--accent); }
+  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+  /* Manchette */
+  .topline { display: flex; justify-content: flex-end; align-items: baseline; gap: 1rem; }
+  .issue { font-family: var(--didone); font-size: 1.75rem; line-height: 1; }
+  .price { font-family: var(--grot); font-weight: 700; font-size: 1.125rem; line-height: 1; margin: 0; }
+  .title {
+    font-family: var(--mast); font-weight: 400; text-transform: uppercase;
+    font-size: clamp(2.4rem, 13vw, 5.4rem); line-height: .88; letter-spacing: -.02em;
+    margin: .35rem 0 .6rem;
+  }
+  .title span { display: block; }
+  .dateline {
+    border-top: 2px solid var(--ink); padding: .55rem 0 0;
+    font-family: var(--text); font-size: .8125rem; letter-spacing: .14em; text-transform: uppercase;
+  }
+
+  /* Sommaire */
+  .contents {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 1rem 1.25rem;
+    margin: 1.1rem 0 0; padding: .9rem 0 1rem;
+    border-top: 1px solid var(--accent-rule); border-bottom: 1px solid var(--accent-rule);
+  }
+  .contents a { text-decoration: none; display: block; }
+  .contents .num { font-family: var(--grot); font-weight: 700; font-size: 1.0625rem; display: block; line-height: 1.1; }
+  .contents .what { font-family: var(--text); font-size: .875rem; line-height: 1.3; color: var(--muted); display: block; margin-top: .2rem; }
+  .contents a:hover .what { color: var(--accent); }
+
+  /* Rubriques et titres */
+  .zone, .tool-head {
+    font-family: var(--grot); font-weight: 500; font-size: .75rem; letter-spacing: .22em; text-transform: uppercase;
+    color: var(--muted); margin: 0 0 .6rem;
+  }
+  h2, h3 { font-family: var(--grot); font-weight: 700; letter-spacing: -.02em; margin: 0; }
+
+  main { display: block; }
+  .lead { padding: 1.6rem 0 1.8rem; border-bottom: 1px solid var(--ink); }
+  .lead h2 { font-size: clamp(2rem, 6.4vw, 3.1rem); line-height: 1.02; }
+  .lead .deck { font-size: 1.3125rem; line-height: 1.42; margin: .9rem 0 1.2rem; }
+  .lead .body p { margin: 0 0 1rem; }
+  .lead .body p:last-child { margin-bottom: 0; }
+
+  .meta { font-size: .9375rem; font-style: italic; color: var(--muted); margin: 1rem 0 0; line-height: 1.5; }
+
+  .briefs { display: block; }
+  .brief { padding: 1.5rem 0; border-bottom: 1px solid var(--hair); }
+  .brief h3 { font-size: 1.5rem; line-height: 1.08; margin-bottom: .65rem; }
+  .brief p:not(.zone):not(.meta) { margin: 0; font-size: 1.125rem; line-height: 1.6; }
+  .brief p.meta, .tool p.meta { font-size: .9375rem; line-height: 1.5; margin-top: 1rem; }
+
+  /* Outil */
+  .tool { padding: 1.6rem 0 2rem; }
+  .tool h2 { font-size: clamp(1.75rem, 5vw, 2.5rem); line-height: 1.04; margin-bottom: .8rem; }
+  .tool-grid { display: grid; grid-template-columns: 1fr; gap: 1.25rem; }
+  .tool p { margin: 0 0 .9rem; }
+  dl.facts { margin: 0; border-top: 1px solid var(--hair); }
+  dl.facts div { display: grid; grid-template-columns: 6.5rem 1fr; gap: .75rem; padding: .6rem 0; border-bottom: 1px solid var(--hair); }
+  dl.facts dt { font-family: var(--grot); font-weight: 700; font-size: 1rem; }
+  dl.facts dd { margin: 0; font-size: 1.0625rem; line-height: 1.45; }
+
+  /* Bandeau de pied */
+  .band { background: var(--band-bg); color: var(--band-ink); margin: 0 -1.125rem; padding: .7rem 1.125rem; font-family: var(--grot); font-size: .75rem; letter-spacing: .04em; }
+
+  @media (min-width: 900px) {
+    .page { padding: 1.5rem 2rem 0; }
+    .title span { display: inline; }
+    .title { font-size: clamp(4rem, 8.4vw, 6.2rem); }
+    .contents { grid-template-columns: repeat(6, 1fr); }
+    main { display: grid; grid-template-columns: repeat(12, 1fr); column-gap: 0; }
+    .briefs { display: contents; }
+    .lead { grid-column: 1 / 9; padding-right: 2rem; border-bottom: 0; }
+    .lead .body { column-count: 2; column-gap: 2rem; }
+    .lead .body p { break-inside: avoid; }
+    .brief { border-bottom: 0; }
+    .brief:nth-child(1) { grid-column: 9 / 13; border-left: 1px solid var(--hair); padding: 1.6rem 0 1.8rem 2rem; }
+    .brief:nth-child(n+2) { border-top: 1px solid var(--ink); padding: 1.6rem 1.75rem 1.8rem; border-left: 1px solid var(--hair); }
+    .brief:nth-child(2) { grid-column: 1 / 5; padding-left: 0; border-left: 0; }
+    .brief:nth-child(3) { grid-column: 5 / 9; }
+    .brief:nth-child(4) { grid-column: 9 / 13; padding-right: 0; }
+    .tool { grid-column: 1 / 13; border-top: 1px solid var(--ink); }
+    .tool-grid { grid-template-columns: 1.15fr 1fr; gap: 2.5rem; }
+    .band { margin: 0 -2rem; padding: .7rem 2rem; }
+  }
+</style>
+<style>code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.88em;background:rgba(0,0,0,.06);padding:0 .25em;border-radius:3px}</style>
+<style id="suite">
+  .title { margin-top: 0; }
+  .dateline { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: .25rem 1rem; }
+  .dateline .price { font: inherit; }
+  .dateline .price::before { content: "•"; margin: 0 .7em; }
+  /* Séparations entre articles en gris */
+  .lead { border-bottom-color: var(--hair); }
+  @media (min-width: 900px) {
+    .brief:nth-child(n+2), .tool { border-top-color: var(--hair); }
+  }
+  .dateline .issue { letter-spacing: 0; }
+  .suite { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 1.5rem; border-top: 1px solid var(--accent-rule); margin-top: .5rem; padding: .9rem 0 1.1rem; font-family: var(--grot); font-weight: 500; font-size: .9375rem; }
+  .suite a { text-decoration: none; }
+  .suite .num { font-family: var(--didone); font-weight: 400; }
+</style>
+<link rel="icon" type="image/png" href="icone.png">
+<link rel="apple-touch-icon" href="icone.png">
+<script defer src="https://basktide-umami.vercel.app/script.js" data-website-id="91da3e1b-784a-4d76-a1b7-6745da3ff092" data-domains="ccak1.github.io"></script>
+</head>
+<body>
+<div class="page">
+
+  <header>
+  <h1 class="title"><span>Daily </span><span>Technews</span></h1>
+  <div class="dateline"><span>Jeudi 17 décembre 2026<span class="price">3,88&nbsp;€</span></span><span class="issue" aria-label="Numéro 59">059</span></div>
+</header>
+<nav class="contents" aria-label="Sommaire">
+  <a href="#a1"><span class="num">1</span><span class="what">Quatre États américains demandent à la justice de suspendre le développement des modèles d'IA «&nbsp;à haut risque&nbsp;»</span></a>
+  <a href="#a2"><span class="num">2</span><span class="what">La Commission européenne propose d'interdire aux algorithmes de décider seuls d'un licenciement</span></a>
+  <a href="#a3"><span class="num">3</span><span class="what">Des attaquants exploitent une faille de SAP NetWeaver qui permet de se connecter sous n'importe quel compte</span></a>
+  <a href="#a4"><span class="num">4</span><span class="what">ByteDance présente Seed-World, un modèle qui génère un monde virtuel explorable à partir d'une image</span></a>
+  <a href="#a5"><span class="num">5</span><span class="what">Des attaquants exploitent une faille des pare-feu applicatifs FortiWeb de Fortinet</span></a>
+  <a href="#outil"><span class="num">+</span><span class="what">L'outil open source&nbsp;: chipStar</span></a>
+</nav>
+<main>
+  <article class="lead" id="a1">
+    <p class="zone">États-Unis</p>
+    <h2>Quatre États américains demandent à la justice de suspendre le développement des modèles d'IA «&nbsp;à haut risque&nbsp;» d'OpenAI, Anthropic, Google, Meta et SpaceX</h2>
+    <p class="deck">Les procureurs généraux du Kentucky, du New Hampshire, du Nouveau-Mexique et du Rhode Island ont déposé le 16 décembre devant le tribunal fédéral du Rhode Island une plainte de 110 pages contre neuf développeurs d'IA. Ils demandent au juge d'interdire l'entraînement et la mise sur le marché de nouveaux modèles «&nbsp;à haut risque&nbsp;» tant qu'un tiers indépendant n'a pas vérifié qu'ils sont sûrs. La coalition réunit des procureurs républicains et démocrates, selon heise.</p>
+    <div class="body">
+      <p>La plainte vise cinq entreprises américaines, OpenAI, Anthropic, Google, Meta et SpaceX, et quatre entreprises chinoises, Alibaba, DeepSeek, Moonshot AI et Z.ai. Les États accompagnent leur plainte d'une demande d'injonction préliminaire en procédure accélérée. Selon Fortune, la plainte précise qu'elle «&nbsp;ne demande aucune sanction financière&nbsp;» et ne vise pas les systèmes d'IA qui ne sont pas à haut risque.</p>
+      <p>Les États soutiennent que le développement de ces modèles sans garde-fous suffisants constitue une «&nbsp;activité anormalement dangereuse&nbsp;», une notion du droit américain de la responsabilité civile qu'ils comparent, selon heise, au nucléaire. Ils invoquent aussi la nuisance publique, la négligence et la loi fédérale sur la protection de la vie privée des enfants en ligne, faute de vérification sérieuse de l'âge des utilisateurs des assistants conversationnels, selon The Record. La plainte cite les déclarations des dirigeants des entreprises elles-mêmes, dont l'estimation du patron d'Anthropic, Dario Amodei&nbsp;: «&nbsp;Ils évaluent la probabilité d'une catastrophe de masse entre 10&nbsp;% et 25&nbsp;%&nbsp;».</p>
+      <p>Les demandes portent sur des auditeurs indépendants désignés par le tribunal et payés par les entreprises, avec accès aux systèmes internes&nbsp;; la déclaration des incidents de sécurité et des «&nbsp;quasi-incidents&nbsp;» à ces auditeurs&nbsp;; la protection des modèles contre leur copie par des puissances étrangères&nbsp;; l'arrêt de l'utilisation de l'IA pour développer de nouveaux modèles à risque tant que sa sûreté n'est pas démontrée&nbsp;; la levée des clauses de confidentialité qui empêchent les salariés de signaler des risques. Les États demandent aussi qu'au moins 10&nbsp;% de la puissance de calcul des entreprises soit consacrée à la recherche sur la sûreté.</p>
+      <p>Anthropic a répondu, selon The Record, qu'elle est d'accord pour que «&nbsp;l'évaluation indépendante des modèles les plus avancés soit exigée par la loi&nbsp;», mais qu'elle conteste les accusations de la plainte. Les autres entreprises n'avaient pas répondu. Raúl Torrez, procureur général du Nouveau-Mexique, a justifié l'action des États par «&nbsp;l'absence de véritable leadership au niveau fédéral&nbsp;». La veille, au sommet du G20, Donald Trump s'était prononcé contre une régulation internationale de l'IA, rappelle heise.</p>
+    </div>
+    <p class="meta">Sources&nbsp;: <a href="https://therecord.media/states-sue-ai-giants-to-halt-development-of-new-models">The Record</a>, <a href="https://www.heise.de/news/Neue-US-Klage-Vier-Bundesstaaten-fordern-besseren-Schutz-vor-KI-Katastrophen-11563627.html">heise</a>, <a href="https://fortune.com/2026/12/16/states-sue-american-chinese-ai-companies-seeking-immediate-pause-on-development-of-high-risk-models/">Fortune</a></p>
+  </article>
+
+  <section class="briefs" aria-label="Les autres infos du jour">
+    <article class="brief" id="a2">
+      <p class="zone">UE</p>
+      <h3>La Commission européenne propose d'interdire aux algorithmes de décider seuls d'un licenciement ou d'une sanction</h3>
+      <p>La Commission européenne a présenté le 15 décembre à Strasbourg sa proposition de directive sur les emplois de qualité («&nbsp;Quality Jobs Act&nbsp;»). Le texte interdit qu'un système automatisé décide seul d'un licenciement ou d'une sanction disciplinaire&nbsp;: un responsable humain doit examiner chaque cas, et le salarié peut demander une explication et un réexamen par une personne, selon Le Monde Informatique. Ces garanties couvrent aussi la rémunération, les promotions, les horaires et l'accès à la formation. La proposition interdit le traitement des données cérébrales des salariés, la prédiction de leur comportement et la déduction de données personnelles sensibles par des algorithmes. Elle crée un droit à la déconnexion, dont les États et les partenaires sociaux fixeront les modalités, et étend les règles de santé et de sécurité au télétravail. Selon la Commission, 22&nbsp;% des salariés de l'UE sont soumis à une forme de gestion algorithmique. Le texte doit être examiné par le Parlement européen et le Conseil&nbsp;; une fois adopté, les États auraient deux ans pour le transposer. La Confédération européenne des syndicats parle d'une «&nbsp;énorme déception&nbsp;», selon le Brussels Times&nbsp;; BusinessEurope, qui représente les employeurs, juge que les règles sur la gestion algorithmique ajoutent des contraintes et recoupent le règlement sur l'IA et le RGPD, selon Agence Europe.</p>
+      <p class="meta">Sources&nbsp;: <a href="https://employment-social-affairs.ec.europa.eu/policies-and-activities/rights-work/quality-jobs-companies-and-workers-europe_en">Commission européenne</a>, <a href="https://www.lemondeinformatique.fr/donnees-ia/ia-au-travail-l-europe-veut-interdire-les-licenciements-decides-par-les-algorithmes">Le Monde Informatique</a>, <a href="https://www.brusselstimes.com/belgium/2452484/huge-disappointment-european-commission-proposes-quality-jobs-act/">Brussels Times</a>, <a href="https://agenceurope.eu/en/bulletin/article/14004/9/with-its-draft-quality-jobs-directive-european-commission-disappoints-almost-everyone">Agence Europe</a></p>
+    </article>
+    <article class="brief" id="a3">
+      <p class="zone">Allemagne</p>
+      <h3>Des attaquants exploitent une faille de SAP NetWeaver qui permet de se connecter sous le compte de n'importe quel utilisateur</h3>
+      <p>L'entreprise de sécurité Onapsis a détecté au cours de la deuxième semaine de décembre des attaques contre la faille CVE-2026-120017 de SAP NetWeaver AS ABAP, la plateforme qui fait tourner une grande partie des progiciels de gestion de l'éditeur allemand. Notée 10 sur 10, la faille touche les systèmes qui utilisent l'authentification unique SAML 2.0&nbsp;: un attaquant sans identifiant peut fabriquer une réponse d'authentification et se connecter sous le nom de n'importe quel utilisateur, sans passer par le fournisseur d'identité. Il lui suffit d'atteindre le service SAML du serveur et de connaître un nom d'utilisateur. Selon Onapsis, les attaquants envoient des réponses SAML non signées en rafale pour se faire passer pour SAP* et DDIC, deux comptes d'administration présents par défaut, au moyen de requêtes automatisées qui portent des identifiants de navigateur propres à un outil conçu pour cette faille. SAP avait publié un correctif le 10 novembre (note de sécurité 3849308). Onapsis n'a indiqué ni le nombre d'organisations visées, ni si des attaques ont réussi, ni leurs auteurs. Selon la Cloud Security Alliance, l'agence américaine de cybersécurité CISA n'avait pas encore ajouté la faille à sa liste des vulnérabilités exploitées au 15 décembre. Help Net Security rappelle qu'appliquer le correctif ne retire pas un accès déjà obtenu par un attaquant.</p>
+      <p class="meta">Sources&nbsp;: <a href="https://onapsis.com/blog/cve-2026-120017-sap-netweaver-saml-auth-bypass/">Onapsis</a>, <a href="https://www.helpnetsecurity.com/2026/12/16/exploiting-cve-2026-120017-sap-netweaver-saml-vulnerability/">Help Net Security</a>, <a href="https://labs.cloudsecurityalliance.org/research/csa-research-note-sap-netweaver-cve-2026-120017-saml-bypass/">Cloud Security Alliance</a></p>
+    </article>
+    <article class="brief" id="a4">
+      <p class="zone">Chine</p>
+      <h3>ByteDance présente Seed-World, un modèle qui génère un monde virtuel explorable au clavier et à la souris à partir d'une image ou d'un texte</h3>
+      <p>ByteDance, maison mère de TikTok, a présenté le 16 décembre à Shanghai, lors de la conférence de sa filiale d'informatique en nuage Volcano Engine, Seed-World 1.0 Preview, son premier «&nbsp;modèle de monde&nbsp;». À partir d'une description ou d'une seule image, il génère un environnement que l'utilisateur parcourt en temps réel, avec la vidéo et le son synchronisés. Le modèle ne produit pas une vidéo finie&nbsp;: il calcule chaque image suivante en fonction des commandes reçues, selon TechNode. L'utilisateur se déplace avec les touches du clavier et oriente la vue à la souris, à la première ou à la troisième personne, modifie la scène par une instruction écrite, par exemple pour l'assombrir, ou trace à la souris le trajet d'un objet. ByteDance affirme que le modèle conserve la structure de la scène et l'apparence des objets pendant une longue interaction. Selon Pandaily, le monde est généré en 720p à 24 images par seconde, une session dure au plus 60 secondes et l'état initial d'un monde reste stocké sept jours sur les serveurs pour lancer de nouvelles sessions. Le modèle est en test sur invitation&nbsp;: les développeurs doivent demander l'accès à l'interface de programmation, et le kit pour navigateur ne fonctionne qu'avec Chrome, selon Pandaily. La veille, Alibaba avait publié la version 1.5 de son propre modèle de monde, HappyOyster, selon TechNode.</p>
+      <p class="meta">Sources&nbsp;: <a href="https://technode.com/2026/12/16/bytedance-unveils-seed-world-model-for-interactive-virtual-environments/">TechNode</a>, <a href="https://pandaily.com/bytedance-doubao-world-model-seed-world-1-0-preview-interactive-scenes">Pandaily</a>, <a href="https://www.tokenpost.com/news/technology/76358">TokenPost</a>, <a href="https://docs.volcengine.com/docs/ark/seed-world-1-0?lang=en">Volcano Engine (documentation)</a></p>
+    </article>
+    <article class="brief" id="a5">
+      <p class="zone">Sécurité</p>
+      <h3>Des attaquants exploitent une faille des pare-feu applicatifs FortiWeb de Fortinet, huit sources d'attaque en 24 heures sur un leurre</h3>
+      <p>La faille CVE-2026-142383 des pare-feu applicatifs FortiWeb de Fortinet, qui filtrent le trafic vers les sites et applications web, est exploitée. Fortinet l'a corrigée le 9 décembre&nbsp;; elle est notée 9,8 sur 10. Une erreur de traitement des chemins dans l'interface d'administration web permet à un attaquant sans identifiant d'agir avec les droits d'administrateur. Elle touche FortiWeb 8.0.2 à 8.0.5, 7.6.5 à 7.6.9, 7.4.10 à 7.4.13 et 7.2.12. Selon l'avis de Fortinet, la faille a été découverte en interne avec l'aide du modèle d'IA Claude Mythos d'Anthropic. Un code de démonstration a été publié vers le 13 décembre, selon la start-up Lava Security, qui a mis en ligne un FortiWeb servant de leurre le 15 décembre&nbsp;: la première tentative d'exploitation est arrivée en moins de deux heures, et huit sources différentes ont attaqué l'appareil en 24 heures. Le 16 décembre, un intrus s'est connecté avec un compte d'administration créé grâce à la faille, a téléchargé en une heure la sauvegarde de configuration, qui contient mots de passe et clés privées TLS, puis s'est connecté à des applications internes avec les mots de passe récupérés. Lava Security et Help Net Security rappellent que la mise à jour ne supprime pas les comptes déjà créés par des attaquants.</p>
+      <p class="meta">Sources&nbsp;: <a href="https://fortiguard.fortinet.com/psirt/FG-IR-26-280">Fortinet</a>, <a href="https://lava.security/blog/fortiweb-cve-2026-142383-exploited-in-the-wild">Lava Security</a>, <a href="https://www.helpnetsecurity.com/2026/12/16/attackers-use-fortiweb-flaw-cve-2026-142383/">Help Net Security</a></p>
+    </article>
+  </section>
+
+  <section class="tool" id="outil" aria-labelledby="tool-title">
+    <p class="tool-head">L'outil open source du jour</p>
+    <h2 id="tool-title">chipStar 1.4 fait tourner des programmes écrits pour les cartes graphiques Nvidia et AMD sur des processeurs graphiques d'autres fabricants</h2>
+    <div class="tool-grid">
+      <div>
+        <p>chipStar compile et exécute des programmes écrits en CUDA, le langage de calcul des cartes graphiques Nvidia, ou en HIP, son équivalent chez AMD, sur d'autres matériels. Il les traduit en SPIR-V, un format intermédiaire normalisé par le consortium Khronos, que les pilotes OpenCL et Level Zero d'Intel savent exécuter. Les programmes de calcul scientifique écrits pour Nvidia peuvent ainsi tourner, sans être réécrits, sur des processeurs graphiques Intel, ARM Mali ou Imagination PowerVR.</p>
+        <p>La version 1.4.0, publiée le 15 décembre, ajoute un moteur expérimental qui passe par l'interface graphique Vulkan, testé sur des puces Apple M4, AMD Radeon W6400, Intel Arc B570 et Nvidia GTX 1650. Elle prend en charge les Mac à puce Apple et les processeurs RISC-V, ajoute la version 23 du compilateur LLVM et livre une version de l'interface NCCL de Nvidia, qui répartit les calculs entre plusieurs processeurs graphiques.</p>
+        <p class="meta">Dépôt&nbsp;: <a href="https://github.com/CHIP-SPV/chipStar">github.com/CHIP-SPV/chipStar</a>, consulté le 17 décembre.</p>
+      </div>
+      <dl class="facts">
+        <div><dt>Licence</dt><dd>MIT, vérifiée dans le fichier LICENSE du dépôt, licence reconnue OSI</dd></div>
+        <div><dt>Activité</dt><dd>417 étoiles, 48 forks, 4&nbsp;668 commits, 393 issues et 161 pull requests ouvertes au 17 décembre&nbsp;; dernière version 1.4.0, publiée le 15 décembre 2026&nbsp;; commits et version relevés dans le dépôt Git, étoiles et forks sur la page du dépôt, l'API de GitHub refusant les requêtes de l'outil de fabrication ce jour</dd></div>
+        <div><dt>Qui</dt><dd>Le projet CHIP-SPV, dont le fichier de licence nomme comme titulaires des droits l'université de Tampere (Finlande), les sociétés Parmance et Pagan Lc, Georgia Tech, le laboratoire national d'Argonne (États-Unis) et Intel</dd></div>
+        <div><dt>À savoir</dt><dd>Le dépôt décrit le projet comme encore en plein développement, avec de nombreux problèmes connus et fonctions manquantes. Le moteur Vulkan n'est pas compilé par défaut et demande une version modifiée de LLVM et un pilote Vulkan 1.3. Les puces ARM Mali et PowerVR ne prennent pas en charge les calculs en double précision. Le projet s'appelait auparavant CHIP-SPV.</dd></div>
+      </dl>
+    </div>
+  </section>
+</main>
+<nav class="suite" aria-label="Autres numéros">
+  <a href="daily-technews-2026-12-16.html" rel="prev">Numéro précédent&nbsp;: <span class="num">058</span></a>
+  <a href="archives.html">Tous les numéros</a>
+</nav>
+</div>
+</body>
+</html>

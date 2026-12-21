@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daily Technews, édition du 21 décembre 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@500;700&family=Abril+Fatface&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --paper: #E9E9E6;
+    --ink: #141414;
+    --muted: #5C5C59;
+    --hair: #B9B9B4;
+    --accent-rule: #141414;
+    --accent: #B3243F;
+    --band-bg: #141414;
+    --band-ink: #E9E9E6;
+    --mast: "Archivo Black", "Arial Black", Impact, sans-serif;
+    --grot: "Space Grotesk", "Helvetica Neue", Arial, sans-serif;
+    --didone: "Abril Fatface", "Bodoni 72", Didot, Georgia, serif;
+    --text: "Source Serif 4", Georgia, "Times New Roman", serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --paper: #161616; --ink: #ECECE8; --muted: #A3A39E; --hair: #3A3A37;
+      --accent-rule: #ECECE8; --accent: #F08CA0; --band-bg: #ECECE8; --band-ink: #161616;
+    }
+  }
+  :root[data-theme="dark"] {
+    --paper: #161616; --ink: #ECECE8; --muted: #A3A39E; --hair: #3A3A37;
+    --accent-rule: #ECECE8; --accent: #F08CA0; --band-bg: #ECECE8; --band-ink: #161616;
+  }
+
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--text); font-size: 1.1875rem; line-height: 1.62; }
+  .page { max-width: 1180px; margin: 0 auto; padding: 1rem 1.125rem 0; }
+
+  a { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+  a:hover { color: var(--accent); }
+  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+  /* Manchette */
+  .topline { display: flex; justify-content: flex-end; align-items: baseline; gap: 1rem; }
+  .issue { font-family: var(--didone); font-size: 1.75rem; line-height: 1; }
+  .price { font-family: var(--grot); font-weight: 700; font-size: 1.125rem; line-height: 1; margin: 0; }
+  .title {
+    font-family: var(--mast); font-weight: 400; text-transform: uppercase;
+    font-size: clamp(2.4rem, 13vw, 5.4rem); line-height: .88; letter-spacing: -.02em;
+    margin: .35rem 0 .6rem;
+  }
+  .title span { display: block; }
+  .dateline {
+    border-top: 2px solid var(--ink); padding: .55rem 0 0;
+    font-family: var(--text); font-size: .8125rem; letter-spacing: .14em; text-transform: uppercase;
+  }
+
+  /* Sommaire */
+  .contents {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 1rem 1.25rem;
+    margin: 1.1rem 0 0; padding: .9rem 0 1rem;
+    border-top: 1px solid var(--accent-rule); border-bottom: 1px solid var(--accent-rule);
+  }
+  .contents a { text-decoration: none; display: block; }
+  .contents .num { font-family: var(--grot); font-weight: 700; font-size: 1.0625rem; display: block; line-height: 1.1; }
+  .contents .what { font-family: var(--text); font-size: .875rem; line-height: 1.3; color: var(--muted); display: block; margin-top: .2rem; }
+  .contents a:hover .what { color: var(--accent); }
+
+  /* Rubriques et titres */
+  .zone, .tool-head {
+    font-family: var(--grot); font-weight: 500; font-size: .75rem; letter-spacing: .22em; text-transform: uppercase;
+    color: var(--muted); margin: 0 0 .6rem;
+  }
+  h2, h3 { font-family: var(--grot); font-weight: 700; letter-spacing: -.02em; margin: 0; }
+
+  main { display: block; }
+  .lead { padding: 1.6rem 0 1.8rem; border-bottom: 1px solid var(--ink); }
+  .lead h2 { font-size: clamp(2rem, 6.4vw, 3.1rem); line-height: 1.02; }
+  .lead .deck { font-size: 1.3125rem; line-height: 1.42; margin: .9rem 0 1.2rem; }
+  .lead .body p { margin: 0 0 1rem; }
+  .lead .body p:last-child { margin-bottom: 0; }
+
+  .meta { font-size: .9375rem; font-style: italic; color: var(--muted); margin: 1rem 0 0; line-height: 1.5; }
+
+  .briefs { display: block; }
+  .brief { padding: 1.5rem 0; border-bottom: 1px solid var(--hair); }
+  .brief h3 { font-size: 1.5rem; line-height: 1.08; margin-bottom: .65rem; }
+  .brief p:not(.zone):not(.meta) { margin: 0; font-size: 1.125rem; line-height: 1.6; }
+  .brief p.meta, .tool p.meta { font-size: .9375rem; line-height: 1.5; margin-top: 1rem; }
+
+  /* Outil */
+  .tool { padding: 1.6rem 0 2rem; }
+  .tool h2 { font-size: clamp(1.75rem, 5vw, 2.5rem); line-height: 1.04; margin-bottom: .8rem; }
+  .tool-grid { display: grid; grid-template-columns: 1fr; gap: 1.25rem; }
+  .tool p { margin: 0 0 .9rem; }
+  dl.facts { margin: 0; border-top: 1px solid var(--hair); }
+  dl.facts div { display: grid; grid-template-columns: 6.5rem 1fr; gap: .75rem; padding: .6rem 0; border-bottom: 1px solid var(--hair); }
+  dl.facts dt { font-family: var(--grot); font-weight: 700; font-size: 1rem; }
+  dl.facts dd { margin: 0; font-size: 1.0625rem; line-height: 1.45; }
+
+  /* Bandeau de pied */
+  .band { background: var(--band-bg); color: var(--band-ink); margin: 0 -1.125rem; padding: .7rem 1.125rem; font-family: var(--grot); font-size: .75rem; letter-spacing: .04em; }
+
+  @media (min-width: 900px) {
+    .page { padding: 1.5rem 2rem 0; }
+    .title span { display: inline; }
+    .title { font-size: clamp(4rem, 8.4vw, 6.2rem); }
+    .contents { grid-template-columns: repeat(6, 1fr); }
+    main { display: grid; grid-template-columns: repeat(12, 1fr); column-gap: 0; }
+    .briefs { display: contents; }
+    .lead { grid-column: 1 / 9; padding-right: 2rem; border-bottom: 0; }
+    .lead .body { column-count: 2; column-gap: 2rem; }
+    .lead .body p { break-inside: avoid; }
+    .brief { border-bottom: 0; }
+    .brief:nth-child(1) { grid-column: 9 / 13; border-left: 1px solid var(--hair); padding: 1.6rem 0 1.8rem 2rem; }
+    .brief:nth-child(n+2) { border-top: 1px solid var(--ink); padding: 1.6rem 1.75rem 1.8rem; border-left: 1px solid var(--hair); }
+    .brief:nth-child(2) { grid-column: 1 / 5; padding-left: 0; border-left: 0; }
+    .brief:nth-child(3) { grid-column: 5 / 9; }
+    .brief:nth-child(4) { grid-column: 9 / 13; padding-right: 0; }
+    .tool { grid-column: 1 / 13; border-top: 1px solid var(--ink); }
+    .tool-grid { grid-template-columns: 1.15fr 1fr; gap: 2.5rem; }
+    .band { margin: 0 -2rem; padding: .7rem 2rem; }
+  }
+</style>
+<style>code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.88em;background:rgba(0,0,0,.06);padding:0 .25em;border-radius:3px}</style>
+<style id="suite">
+  .title { margin-top: 0; }
+  .dateline { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: .25rem 1rem; }
+  .dateline .price { font: inherit; }
+  .dateline .price::before { content: "•"; margin: 0 .7em; }
+  /* Séparations entre articles en gris */
+  .lead { border-bottom-color: var(--hair); }
+  @media (min-width: 900px) {
+    .brief:nth-child(n+2), .tool { border-top-color: var(--hair); }
+  }
+  .dateline .issue { letter-spacing: 0; }
+  .suite { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 1.5rem; border-top: 1px solid var(--accent-rule); margin-top: .5rem; padding: .9rem 0 1.1rem; font-family: var(--grot); font-weight: 500; font-size: .9375rem; }
+  .suite a { text-decoration: none; }
+  .suite .num { font-family: var(--didone); font-weight: 400; }
+</style>
+<link rel="icon" type="image/png" href="icone.png">
+<link rel="apple-touch-icon" href="icone.png">
+<script defer src="https://basktide-umami.vercel.app/script.js" data-website-id="91da3e1b-784a-4d76-a1b7-6745da3ff092" data-domains="ccak1.github.io"></script>
+</head>
+<body>
+<div class="page">
+
+  <header>
+  <h1 class="title"><span>Daily </span><span>Technews</span></h1>
+  <div class="dateline"><span>Lundi 21 décembre 2026<span class="price">3,48&nbsp;€</span></span><span class="issue" aria-label="Numéro 61">061</span></div>
+</header>
+<nav class="contents" aria-label="Sommaire">
+  <a href="#a1"><span class="num">1</span><span class="what">La Cour constitutionnelle autrichienne bloque l'achat du logiciel de surveillance des messageries</span></a>
+  <a href="#a2"><span class="num">2</span><span class="what">Le Bundestag impose la conservation des adresses IP pendant trois mois</span></a>
+  <a href="#a3"><span class="num">3</span><span class="what">Horizon Robotics présente Journey 7P, sa puce de conduite autonome de niveau 4</span></a>
+  <a href="#a4"><span class="num">4</span><span class="what">Google remplace Gemini Hydrogen par Gemini Helium dans l'application Gemini</span></a>
+  <a href="#a5"><span class="num">5</span><span class="what">OpenAI lance GPT-Live-1.2, un modèle vocal qui voit par la caméra du téléphone</span></a>
+  <a href="#outil"><span class="num">+</span><span class="what">L'outil open source&nbsp;: systemd 263</span></a>
+</nav>
+<main>
+  <article class="lead" id="a1">
+    <p class="zone">Autriche</p>
+    <h2>La Cour constitutionnelle autrichienne bloque l'achat du logiciel espion de surveillance des messageries tant que la loi n'est pas corrigée</h2>
+    <p class="deck">La Cour constitutionnelle autrichienne (VfGH) a publié le 18 décembre sa décision sur la surveillance des messageries chiffrées prévue par la loi sur la protection de l'État et le renseignement (SNG), adoptée en juillet 2025. Elle juge cette surveillance conforme à la Constitution dans son principe, mais annule deux dispositions centrales, sur le rôle du délégué à la protection juridique et sur l'achat du logiciel. Tant que la loi n'est pas corrigée, le gouvernement ne peut pas acquérir l'outil, selon l'ORF.</p>
+    <div class="body">
+      <p>Le recours avait été déposé par 67 députés du FPÖ et des Verts contre le texte voté par l'ÖVP, le SPÖ et les NEOS. La Cour considère comme proportionnés les seuils d'emploi prévus&nbsp;: menaces graves contre l'ordre constitutionnel, infractions punies d'au moins dix ans de prison et espionnage, selon heise. Elle a rejeté les griefs portant sur l'exploitation de failles de sécurité par l'État, sur la collecte de données de tiers et sur l'usage des découvertes fortuites.</p>
+      <p>Les juges reprochent à la loi de ne rien dire de la répartition des responsabilités entre l'État et l'éditeur privé du logiciel. Le texte ne précise pas comment l'éditeur participe à la maintenance, comment son accès au programme une fois installé est limité, ni que les données des personnes surveillées et des tiers restent sous le contrôle exclusif de l'État, selon trend. Les données très privées sans lien avec l'infraction (santé, vie intime, données biométriques, opinions politiques) doivent être écartées dès la collecte quand c'est possible, et le contrôle du délégué à la protection juridique ne peut pas se limiter à la première utilisation, car le logiciel évolue avec le temps, selon heise.</p>
+      <p>Le ministre de l'Intérieur Gerhard Karner (ÖVP) a annoncé que les adaptations seraient «&nbsp;rapidement discutées avec les partenaires de coalition&nbsp;», et le secrétaire d'État Jörg Leichtfried (SPÖ) a parlé d'«&nbsp;une étape importante pour la protection de la Constitution&nbsp;». Le chef du groupe NEOS, Yannick Shetty, a déclaré que son parti ne poursuivrait pas la loi «&nbsp;sous cette forme&nbsp;», jugeant le problème «&nbsp;insoluble&nbsp;». Le président du FPÖ, Herbert Kickl, a demandé que la loi aille «&nbsp;immédiatement à la poubelle&nbsp;», selon trend.</p>
+      <p>L'association de défense des droits numériques epicenter.works a rappelé que cinq tentatives d'introduire un logiciel espion d'État ont échoué en Autriche depuis 2016, selon heise. La Cour constitutionnelle avait déjà annulé en décembre 2019 une première version de cette surveillance, faute de protection suffisante de la vie privée des personnes visées.</p>
+    </div>
+    <p class="meta">Sources&nbsp;: <a href="https://orf.at/stories/3451393/">ORF</a>, <a href="https://www.heise.de/news/Oesterreich-Verfassungsgerichtshof-kippt-den-Bundestrojaner-11567252.html">heise</a>, <a href="https://www.trend.at/news/messenger-uberwachung-fur-vfgh-grundsatzlich-zulassig">trend (APA)</a></p>
+  </article>
+
+  <section class="briefs" aria-label="Les autres infos du jour">
+    <article class="brief" id="a2">
+      <p class="zone">Allemagne</p>
+      <h3>Le Bundestag oblige les fournisseurs d'accès à conserver pendant trois mois les adresses IP de leurs clients</h3>
+      <p>Le Bundestag a adopté le 18 décembre, avec les voix de la CDU/CSU et du SPD, une loi qui impose aux fournisseurs d'accès à Internet de conserver pendant trois mois, sans soupçon préalable, les adresses IP attribuées à leurs clients, selon le compte rendu du Bundestag. L'AfD, les Verts et Die Linke ont voté contre. Selon netzpolitik.org, les numéros de port associés sont aussi conservés, mais ni les sites consultés, ni les recherches, ni le contenu des messages. Les autorités ne pourront interroger ces données qu'en cas de soupçon d'une infraction précise. Une procédure distincte de gel («&nbsp;quick freeze&nbsp;») permet d'ordonner la conservation des données de trafic d'une personne soupçonnée pendant six mois au plus. La commission a étendu ces ordres de conservation aux polices des Länder, aux douanes, à l'Office de protection de la Constitution et au service de renseignement extérieur, et exclu les réseaux qui ne collectent pas de données d'abonnés, comme Freifunk ou les réseaux d'hôtels. Les fournisseurs devront appliquer l'obligation à partir de la mi-2027, selon netzpolitik.org. Le Bundesrat ne dispose pas de droit de veto sur ce texte, selon heise. La Cour constitutionnelle fédérale avait annulé en 2010 une première loi de conservation des données, et la Cour de justice de l'Union européenne a jugé en 2022 les règles allemandes contraires au droit de l'Union, avant d'admettre en 2024 une conservation encadrée des adresses IP.</p>
+      <p class="meta">Sources&nbsp;: <a href="https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328">Bundestag</a>, <a href="https://netzpolitik.org/2026/vorratsdatenspeicherung-bundestag-beschliesst-drei-monate-speicherfrist/">netzpolitik.org</a>, <a href="https://www.heise.de/news/Vorratsdatenspeicherung-Bundestag-beschliesst-Speicherpflicht-fuer-IP-Adressen-11566043.html">heise (dpa)</a></p>
+    </article>
+    <article class="brief" id="a3">
+      <p class="zone">Chine</p>
+      <h3>Horizon Robotics présente Journey 7P, une puce de conduite autonome conçue pour faire tourner des modèles de langage et des modèles du monde</h3>
+      <p>Le fabricant chinois de puces pour l'automobile Horizon Robotics a présenté le 18 décembre, lors de sa conférence technologique annuelle à Shenzhen, la puce Journey 7P, destinée à la conduite autonome de niveau 4, selon TechNode. C'est la première puce bâtie sur Riemann, la quatrième génération de son architecture de calcul pour l'IA, conçue pour exécuter des modèles de langage, des modèles vision-langage-action et des modèles du monde. Elle calcule avec des précisions de 2 à 32 bits et intègre un processeur d'image dédié à la vision par machine plutôt qu'à la qualité d'image pour l'œil humain, qui gère 12 caméras simultanément et ramène le délai entre caméra et modèle de 20 à 30 millisecondes à 400 microsecondes, selon Pandaily. Par rapport à la génération précédente, Horizon annonce une efficacité par unité de surface multipliée par 3, des performances multipliées par 5 sur les modèles Transformer de vision et une bande passante mémoire de 768 Go/s avec la LPDDR6&nbsp;; ces chiffres sont fournis par l'entreprise et n'ont pas été vérifiés par un tiers. La commercialisation est prévue en 2027, selon ifanr. Horizon revendique plus de 17 millions de puces automobiles livrées au total, dont plus de 5 millions en 2026, chiffre de l'entreprise non vérifié.</p>
+      <p class="meta">Sources&nbsp;: <a href="https://technode.com/2026/12/18/horizon-robotics-unveils-journey-7p-chip-for-level-4-autonomous-driving/">TechNode</a>, <a href="https://pandaily.com/horizon-robotics-journey-7p-autonomous-driving-chip-bpu-riemann">Pandaily</a>, <a href="https://www.ifanr.com/1702630">ifanr</a></p>
+    </article>
+    <article class="brief" id="a4">
+      <p class="zone">États-Unis</p>
+      <h3>Google remplace Gemini Hydrogen par Gemini Helium, un mois après sa sortie, au même prix</h3>
+      <p>Google a publié le 18 décembre Gemini Helium, un modèle destiné à la programmation, aux tâches répétées en grand volume et aux agents qui lancent des sous-agents en parallèle. Il remplace dans l'application Gemini le modèle Hydrogen, sorti un peu plus d'un mois plus tôt, et devient le modèle par défaut de l'agent Gemini, selon 9to5Google. Le prix reste celui de Hydrogen&nbsp;: 1,50 dollar par million de jetons en entrée et 7,50 dollars en sortie, avec une fenêtre de contexte d'un million de jetons. Google affirme qu'Helium atteint le meilleur score de Hydrogen en produisant plus de 40&nbsp;% de jetons de sortie en moins et réduit de 20 à 30&nbsp;% le coût estimé de ses tests internes de programmation&nbsp;; ces chiffres sont fournis par l'entreprise et n'ont pas été vérifiés par un tiers. Selon les mesures d'Artificial Analysis rapportées par heise, Helium obtient 55 points à l'indice d'intelligence de ce banc d'essai en réflexion maximale, cinq de plus que Hydrogen, mais son taux d'hallucination monte à 18&nbsp;%, contre 8&nbsp;% pour Hydrogen. Le modèle est disponible dans l'API Gemini, AI Studio, Antigravity et l'application Gemini, où les utilisateurs gratuits y accèdent par la sélection automatique du modèle.</p>
+      <p class="meta">Sources&nbsp;: <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/">Google</a>, <a href="https://9to5google.com/2026/12/18/gemini-helium/">9to5Google</a>, <a href="https://www.heise.de/news/Gemini-Helium-Google-praesentiert-die-naechste-KI-11566710.html">heise</a></p>
+    </article>
+    <article class="brief" id="a5">
+      <p class="zone">États-Unis</p>
+      <h3>OpenAI lance GPT-Live-1.2, un modèle vocal qui écoute, parle et regarde la caméra ou l'écran du téléphone en même temps</h3>
+      <p>OpenAI a publié le 18 décembre GPT-Live-1.2, qui étend au flux vidéo le mode vocal en duplex intégral introduit dans ChatGPT en juillet&nbsp;: le modèle écoute, parle et analyse en même temps l'image de la caméra ou l'écran partagé du téléphone, y compris pendant qu'il parle, selon heise. OpenAI cite comme usages l'accompagnement pas à pas, par exemple pour une réparation, et la traduction de textes écrits comme des panneaux ou des menus. Le modèle devient le modèle vocal par défaut pour les abonnés Plus, Pro, Business et Enterprise, avec la vidéo et le partage d'écran sur iOS et Android&nbsp;; les utilisateurs Free et Go reçoivent GPT-Live-1.2 Quip, une version sans vidéo, selon Android Headlines. ChatGPT passe à 41 voix dans 11 langues. Dans l'API, un paramètre «&nbsp;speech_eagerness&nbsp;» règle la rapidité avec laquelle le modèle prend la parole. OpenAI affirme que le modèle fait mieux ou aussi bien que les autres modèles évalués sur 4 de ses 5 tests vidéo, chiffre de l'entreprise non vérifié par un tiers. L'entreprise indique qu'il peut manquer des mouvements rapides, mal lire un texte en petits caractères ou affirmer qu'une étape a été faite alors qu'elle a été sautée. L'application Be My Eyes, qui assiste les personnes aveugles et malvoyantes, teste le modèle.</p>
+      <p class="meta">Sources&nbsp;: <a href="https://openai.com/index/introducing-gpt-live-1-2/">OpenAI</a>, <a href="https://www.heise.de/news/GPT-Live-1-2-Vollduplex-KI-kann-neben-zuhoeren-und-sprechen-nun-auch-sehen-11567424.html">heise</a>, <a href="https://www.androidheadlines.com/2026/12/openai-gpt-live-1-2-chatgpt-live-video-voice.html">Android Headlines</a></p>
+    </article>
+  </section>
+
+  <section class="tool" id="outil" aria-labelledby="tool-title">
+    <p class="tool-head">L'outil open source du jour</p>
+    <h2 id="tool-title">systemd 263, le gestionnaire de démarrage et de services de la plupart des distributions Linux, intègre son premier composant écrit en Rust</h2>
+    <div class="tool-grid">
+      <div>
+        <p>systemd démarre le système et gère les services, les journaux, le réseau et les sessions sur la plupart des distributions Linux. La version 263, publiée le 17 décembre, accepte pour la première fois du code en Rust&nbsp;: le premier composant, systemd-keyring-setup, encore expérimental, charge au démarrage les certificats X.509 utilisés par dm-verity, fs-verity et BPF dans les trousseaux du noyau, puis les verrouille. La prise en charge de Rust reste facultative à la compilation.</p>
+        <p>systemd-cryptenroll peut désormais exiger à la fois la puce TPM2 de la machine et une clé de sécurité FIDO2 pour déverrouiller un disque chiffré LUKS2&nbsp;: ni l'une ni l'autre ne suffit seule. Un nouveau service expérimental, systemd-ptybrokerd, garde ouverts des pseudo-terminaux indépendamment du programme qui les a demandés, et la commande systemctl wait attend la fin d'un service sans le démarrer ni l'arrêter. Selon heise, les développeurs mesurent un affichage environ 70&nbsp;% plus rapide des gros journaux.</p>
+        <p class="meta">Dépôt&nbsp;: <a href="https://github.com/systemd/systemd">github.com/systemd/systemd</a>, consulté le 21 décembre.</p>
+      </div>
+      <dl class="facts">
+        <div><dt>Licence</dt><dd>LGPL-2.1-or-later pour l'essentiel du code, GPL-2.0-or-later pour systemd-udevd et les utilitaires udev, licences reconnues par l'OSI, vérifiées dans le dépôt (README et LICENSES/README.md)</dd></div>
+        <div><dt>Activité</dt><dd>17&nbsp;153 étoiles, 4&nbsp;949 forks, 95&nbsp;703 commits, environ 2&nbsp;900 issues ouvertes (compteur arrondi affiché par GitHub) et 598 pull requests ouvertes au 21 décembre, dernière version v263 le 17 décembre 2026</dd></div>
+        <div><dt>Qui</dt><dd>projet lancé en 2010 par Lennart Poettering et Kay Sievers, développé par une communauté de contributeurs&nbsp;; l'étiquette de la version 263 est signée par Luca Boccassi</dd></div>
+        <div><dt>À savoir</dt><dd>Linux seulement. La présence du code Rust dépend de la façon dont chaque distribution compile systemd. La version contient des changements incompatibles&nbsp;: /run/ devient en lecture seule pour les services en ProtectSystem=strict, et systemctl is-enabled renvoie désormais 0 pour les services activés par la distribution, ce qui peut modifier le comportement de scripts d'installation. Les anciennes versions de systemd ne savent pas déverrouiller un disque protégé par la combinaison TPM2 et FIDO2</dd></div>
+      </dl>
+    </div>
+  </section>
+</main>
+<nav class="suite" aria-label="Autres numéros">
+  <a href="daily-technews-2026-12-18.html" rel="prev">Numéro précédent&nbsp;: <span class="num">060</span></a>
+  <a href="archives.html">Tous les numéros</a>
+</nav>
+</div>
+</body>
+</html>

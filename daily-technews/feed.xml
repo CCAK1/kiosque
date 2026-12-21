@@ -5,10 +5,99 @@
   <id>https://ccak1.github.io/kiosque/daily-technews/</id>
   <link rel="self" type="application/atom+xml" href="https://ccak1.github.io/kiosque/daily-technews/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/?utm_source=rss"/>
-  <updated>2026-12-18T07:00:00+01:00</updated>
+  <updated>2026-12-21T07:00:00+01:00</updated>
   <author><name>Cyril Caritey</name></author>
   <icon>https://ccak1.github.io/kiosque/daily-technews/icone.png</icon>
   <logo>https://ccak1.github.io/kiosque/daily-technews/icone.png</logo>
+  <entry>
+    <author><name>Cyril Caritey</name></author>
+    <title>La Cour constitutionnelle autrichienne bloque l&#39;achat du logiciel espion de surveillance des messageries tant que la loi n&#39;est pas corrigée</title>
+    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-21.html#a1</id>
+    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-21.html?a=1&amp;utm_source=rss#a1"/>
+    <published>2026-12-21T07:00:00+01:00</published>
+    <updated>2026-12-21T07:00:00+01:00</updated>
+    <category term="Autriche"/>
+    <content type="html">
+&lt;p&gt;&lt;strong&gt;La Cour constitutionnelle autrichienne (VfGH) a publié le 18 décembre sa décision sur la surveillance des messageries chiffrées prévue par la loi sur la protection de l&#39;État et le renseignement (SNG), adoptée en juillet 2025. Elle juge cette surveillance conforme à la Constitution dans son principe, mais annule deux dispositions centrales, sur le rôle du délégué à la protection juridique et sur l&#39;achat du logiciel. Tant que la loi n&#39;est pas corrigée, le gouvernement ne peut pas acquérir l&#39;outil, selon l&#39;ORF.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Le recours avait été déposé par 67 députés du FPÖ et des Verts contre le texte voté par l&#39;ÖVP, le SPÖ et les NEOS. La Cour considère comme proportionnés les seuils d&#39;emploi prévus&amp;nbsp;: menaces graves contre l&#39;ordre constitutionnel, infractions punies d&#39;au moins dix ans de prison et espionnage, selon heise. Elle a rejeté les griefs portant sur l&#39;exploitation de failles de sécurité par l&#39;État, sur la collecte de données de tiers et sur l&#39;usage des découvertes fortuites.&lt;/p&gt;
+&lt;p&gt;Les juges reprochent à la loi de ne rien dire de la répartition des responsabilités entre l&#39;État et l&#39;éditeur privé du logiciel. Le texte ne précise pas comment l&#39;éditeur participe à la maintenance, comment son accès au programme une fois installé est limité, ni que les données des personnes surveillées et des tiers restent sous le contrôle exclusif de l&#39;État, selon trend. Les données très privées sans lien avec l&#39;infraction (santé, vie intime, données biométriques, opinions politiques) doivent être écartées dès la collecte quand c&#39;est possible, et le contrôle du délégué à la protection juridique ne peut pas se limiter à la première utilisation, car le logiciel évolue avec le temps, selon heise.&lt;/p&gt;
+&lt;p&gt;Le ministre de l&#39;Intérieur Gerhard Karner (ÖVP) a annoncé que les adaptations seraient «&amp;nbsp;rapidement discutées avec les partenaires de coalition&amp;nbsp;», et le secrétaire d&#39;État Jörg Leichtfried (SPÖ) a parlé d&#39;«&amp;nbsp;une étape importante pour la protection de la Constitution&amp;nbsp;». Le chef du groupe NEOS, Yannick Shetty, a déclaré que son parti ne poursuivrait pas la loi «&amp;nbsp;sous cette forme&amp;nbsp;», jugeant le problème «&amp;nbsp;insoluble&amp;nbsp;». Le président du FPÖ, Herbert Kickl, a demandé que la loi aille «&amp;nbsp;immédiatement à la poubelle&amp;nbsp;», selon trend.&lt;/p&gt;
+&lt;p&gt;L&#39;association de défense des droits numériques epicenter.works a rappelé que cinq tentatives d&#39;introduire un logiciel espion d&#39;État ont échoué en Autriche depuis 2016, selon heise. La Cour constitutionnelle avait déjà annulé en décembre 2019 une première version de cette surveillance, faute de protection suffisante de la vie privée des personnes visées.&lt;/p&gt;
+&lt;p&gt;Sources&amp;nbsp;: &lt;a href=&#34;https://orf.at/stories/3451393/&#34;&gt;ORF&lt;/a&gt;, &lt;a href=&#34;https://www.heise.de/news/Oesterreich-Verfassungsgerichtshof-kippt-den-Bundestrojaner-11567252.html&#34;&gt;heise&lt;/a&gt;, &lt;a href=&#34;https://www.trend.at/news/messenger-uberwachung-fur-vfgh-grundsatzlich-zulassig&#34;&gt;trend (APA)&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-21.html?a=1&amp;amp;utm_source=rss#a1&#34;&gt;Daily Technews n° 061, lundi 21 décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <author><name>Cyril Caritey</name></author>
+    <title>Le Bundestag oblige les fournisseurs d&#39;accès à conserver pendant trois mois les adresses IP de leurs clients</title>
+    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-21.html#a2</id>
+    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-21.html?a=2&amp;utm_source=rss#a2"/>
+    <published>2026-12-21T06:59:59+01:00</published>
+    <updated>2026-12-21T06:59:59+01:00</updated>
+    <category term="Allemagne"/>
+    <content type="html">
+&lt;p&gt;Le Bundestag a adopté le 18 décembre, avec les voix de la CDU/CSU et du SPD, une loi qui impose aux fournisseurs d&#39;accès à Internet de conserver pendant trois mois, sans soupçon préalable, les adresses IP attribuées à leurs clients, selon le compte rendu du Bundestag. L&#39;AfD, les Verts et Die Linke ont voté contre. Selon netzpolitik.org, les numéros de port associés sont aussi conservés, mais ni les sites consultés, ni les recherches, ni le contenu des messages. Les autorités ne pourront interroger ces données qu&#39;en cas de soupçon d&#39;une infraction précise. Une procédure distincte de gel («&amp;nbsp;quick freeze&amp;nbsp;») permet d&#39;ordonner la conservation des données de trafic d&#39;une personne soupçonnée pendant six mois au plus. La commission a étendu ces ordres de conservation aux polices des Länder, aux douanes, à l&#39;Office de protection de la Constitution et au service de renseignement extérieur, et exclu les réseaux qui ne collectent pas de données d&#39;abonnés, comme Freifunk ou les réseaux d&#39;hôtels. Les fournisseurs devront appliquer l&#39;obligation à partir de la mi-2027, selon netzpolitik.org. Le Bundesrat ne dispose pas de droit de veto sur ce texte, selon heise. La Cour constitutionnelle fédérale avait annulé en 2010 une première loi de conservation des données, et la Cour de justice de l&#39;Union européenne a jugé en 2022 les règles allemandes contraires au droit de l&#39;Union, avant d&#39;admettre en 2024 une conservation encadrée des adresses IP.&lt;/p&gt;
+&lt;p&gt;Sources&amp;nbsp;: &lt;a href=&#34;https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328&#34;&gt;Bundestag&lt;/a&gt;, &lt;a href=&#34;https://netzpolitik.org/2026/vorratsdatenspeicherung-bundestag-beschliesst-drei-monate-speicherfrist/&#34;&gt;netzpolitik.org&lt;/a&gt;, &lt;a href=&#34;https://www.heise.de/news/Vorratsdatenspeicherung-Bundestag-beschliesst-Speicherpflicht-fuer-IP-Adressen-11566043.html&#34;&gt;heise (dpa)&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-21.html?a=2&amp;amp;utm_source=rss#a2&#34;&gt;Daily Technews n° 061, lundi 21 décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <author><name>Cyril Caritey</name></author>
+    <title>Horizon Robotics présente Journey 7P, une puce de conduite autonome conçue pour faire tourner des modèles de langage et des modèles du monde</title>
+    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-21.html#a3</id>
+    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-21.html?a=3&amp;utm_source=rss#a3"/>
+    <published>2026-12-21T06:59:58+01:00</published>
+    <updated>2026-12-21T06:59:58+01:00</updated>
+    <category term="Chine"/>
+    <content type="html">
+&lt;p&gt;Le fabricant chinois de puces pour l&#39;automobile Horizon Robotics a présenté le 18 décembre, lors de sa conférence technologique annuelle à Shenzhen, la puce Journey 7P, destinée à la conduite autonome de niveau 4, selon TechNode. C&#39;est la première puce bâtie sur Riemann, la quatrième génération de son architecture de calcul pour l&#39;IA, conçue pour exécuter des modèles de langage, des modèles vision-langage-action et des modèles du monde. Elle calcule avec des précisions de 2 à 32 bits et intègre un processeur d&#39;image dédié à la vision par machine plutôt qu&#39;à la qualité d&#39;image pour l&#39;œil humain, qui gère 12 caméras simultanément et ramène le délai entre caméra et modèle de 20 à 30 millisecondes à 400 microsecondes, selon Pandaily. Par rapport à la génération précédente, Horizon annonce une efficacité par unité de surface multipliée par 3, des performances multipliées par 5 sur les modèles Transformer de vision et une bande passante mémoire de 768 Go/s avec la LPDDR6&amp;nbsp;; ces chiffres sont fournis par l&#39;entreprise et n&#39;ont pas été vérifiés par un tiers. La commercialisation est prévue en 2027, selon ifanr. Horizon revendique plus de 17 millions de puces automobiles livrées au total, dont plus de 5 millions en 2026, chiffre de l&#39;entreprise non vérifié.&lt;/p&gt;
+&lt;p&gt;Sources&amp;nbsp;: &lt;a href=&#34;https://technode.com/2026/12/18/horizon-robotics-unveils-journey-7p-chip-for-level-4-autonomous-driving/&#34;&gt;TechNode&lt;/a&gt;, &lt;a href=&#34;https://pandaily.com/horizon-robotics-journey-7p-autonomous-driving-chip-bpu-riemann&#34;&gt;Pandaily&lt;/a&gt;, &lt;a href=&#34;https://www.ifanr.com/1702630&#34;&gt;ifanr&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-21.html?a=3&amp;amp;utm_source=rss#a3&#34;&gt;Daily Technews n° 061, lundi 21 décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <author><name>Cyril Caritey</name></author>
+    <title>Google remplace Gemini Hydrogen par Gemini Helium, un mois après sa sortie, au même prix</title>
+    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-21.html#a4</id>
+    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-21.html?a=4&amp;utm_source=rss#a4"/>
+    <published>2026-12-21T06:59:57+01:00</published>
+    <updated>2026-12-21T06:59:57+01:00</updated>
+    <category term="États-Unis"/>
+    <content type="html">
+&lt;p&gt;Google a publié le 18 décembre Gemini Helium, un modèle destiné à la programmation, aux tâches répétées en grand volume et aux agents qui lancent des sous-agents en parallèle. Il remplace dans l&#39;application Gemini le modèle Hydrogen, sorti un peu plus d&#39;un mois plus tôt, et devient le modèle par défaut de l&#39;agent Gemini, selon 9to5Google. Le prix reste celui de Hydrogen&amp;nbsp;: 1,50 dollar par million de jetons en entrée et 7,50 dollars en sortie, avec une fenêtre de contexte d&#39;un million de jetons. Google affirme qu&#39;Helium atteint le meilleur score de Hydrogen en produisant plus de 40&amp;nbsp;% de jetons de sortie en moins et réduit de 20 à 30&amp;nbsp;% le coût estimé de ses tests internes de programmation&amp;nbsp;; ces chiffres sont fournis par l&#39;entreprise et n&#39;ont pas été vérifiés par un tiers. Selon les mesures d&#39;Artificial Analysis rapportées par heise, Helium obtient 55 points à l&#39;indice d&#39;intelligence de ce banc d&#39;essai en réflexion maximale, cinq de plus que Hydrogen, mais son taux d&#39;hallucination monte à 18&amp;nbsp;%, contre 8&amp;nbsp;% pour Hydrogen. Le modèle est disponible dans l&#39;API Gemini, AI Studio, Antigravity et l&#39;application Gemini, où les utilisateurs gratuits y accèdent par la sélection automatique du modèle.&lt;/p&gt;
+&lt;p&gt;Sources&amp;nbsp;: &lt;a href=&#34;https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/&#34;&gt;Google&lt;/a&gt;, &lt;a href=&#34;https://9to5google.com/2026/12/18/gemini-helium/&#34;&gt;9to5Google&lt;/a&gt;, &lt;a href=&#34;https://www.heise.de/news/Gemini-Helium-Google-praesentiert-die-naechste-KI-11566710.html&#34;&gt;heise&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-21.html?a=4&amp;amp;utm_source=rss#a4&#34;&gt;Daily Technews n° 061, lundi 21 décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <author><name>Cyril Caritey</name></author>
+    <title>OpenAI lance GPT-Live-1.2, un modèle vocal qui écoute, parle et regarde la caméra ou l&#39;écran du téléphone en même temps</title>
+    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-21.html#a5</id>
+    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-21.html?a=5&amp;utm_source=rss#a5"/>
+    <published>2026-12-21T06:59:56+01:00</published>
+    <updated>2026-12-21T06:59:56+01:00</updated>
+    <category term="États-Unis"/>
+    <content type="html">
+&lt;p&gt;OpenAI a publié le 18 décembre GPT-Live-1.2, qui étend au flux vidéo le mode vocal en duplex intégral introduit dans ChatGPT en juillet&amp;nbsp;: le modèle écoute, parle et analyse en même temps l&#39;image de la caméra ou l&#39;écran partagé du téléphone, y compris pendant qu&#39;il parle, selon heise. OpenAI cite comme usages l&#39;accompagnement pas à pas, par exemple pour une réparation, et la traduction de textes écrits comme des panneaux ou des menus. Le modèle devient le modèle vocal par défaut pour les abonnés Plus, Pro, Business et Enterprise, avec la vidéo et le partage d&#39;écran sur iOS et Android&amp;nbsp;; les utilisateurs Free et Go reçoivent GPT-Live-1.2 Quip, une version sans vidéo, selon Android Headlines. ChatGPT passe à 41 voix dans 11 langues. Dans l&#39;API, un paramètre «&amp;nbsp;speech_eagerness&amp;nbsp;» règle la rapidité avec laquelle le modèle prend la parole. OpenAI affirme que le modèle fait mieux ou aussi bien que les autres modèles évalués sur 4 de ses 5 tests vidéo, chiffre de l&#39;entreprise non vérifié par un tiers. L&#39;entreprise indique qu&#39;il peut manquer des mouvements rapides, mal lire un texte en petits caractères ou affirmer qu&#39;une étape a été faite alors qu&#39;elle a été sautée. L&#39;application Be My Eyes, qui assiste les personnes aveugles et malvoyantes, teste le modèle.&lt;/p&gt;
+&lt;p&gt;Sources&amp;nbsp;: &lt;a href=&#34;https://openai.com/index/introducing-gpt-live-1-2/&#34;&gt;OpenAI&lt;/a&gt;, &lt;a href=&#34;https://www.heise.de/news/GPT-Live-1-2-Vollduplex-KI-kann-neben-zuhoeren-und-sprechen-nun-auch-sehen-11567424.html&#34;&gt;heise&lt;/a&gt;, &lt;a href=&#34;https://www.androidheadlines.com/2026/12/openai-gpt-live-1-2-chatgpt-live-video-voice.html&#34;&gt;Android Headlines&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-21.html?a=5&amp;amp;utm_source=rss#a5&#34;&gt;Daily Technews n° 061, lundi 21 décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <author><name>Cyril Caritey</name></author>
+    <title>L&#39;outil open source du jour : systemd 263, le gestionnaire de démarrage et de services de la plupart des distributions Linux, intègre son premier composant écrit en Rust</title>
+    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-21.html#outil</id>
+    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-21.html?outil&amp;utm_source=rss#outil"/>
+    <published>2026-12-21T06:59:55+01:00</published>
+    <updated>2026-12-21T06:59:55+01:00</updated>
+    <category term="L&#39;outil open source du jour"/>
+    <content type="html">
+&lt;p&gt;systemd démarre le système et gère les services, les journaux, le réseau et les sessions sur la plupart des distributions Linux. La version 263, publiée le 17 décembre, accepte pour la première fois du code en Rust&amp;nbsp;: le premier composant, systemd-keyring-setup, encore expérimental, charge au démarrage les certificats X.509 utilisés par dm-verity, fs-verity et BPF dans les trousseaux du noyau, puis les verrouille. La prise en charge de Rust reste facultative à la compilation.&lt;/p&gt;
+&lt;p&gt;systemd-cryptenroll peut désormais exiger à la fois la puce TPM2 de la machine et une clé de sécurité FIDO2 pour déverrouiller un disque chiffré LUKS2&amp;nbsp;: ni l&#39;une ni l&#39;autre ne suffit seule. Un nouveau service expérimental, systemd-ptybrokerd, garde ouverts des pseudo-terminaux indépendamment du programme qui les a demandés, et la commande systemctl wait attend la fin d&#39;un service sans le démarrer ni l&#39;arrêter. Selon heise, les développeurs mesurent un affichage environ 70&amp;nbsp;% plus rapide des gros journaux.&lt;/p&gt;
+&lt;p&gt;Dépôt&amp;nbsp;: &lt;a href=&#34;https://github.com/systemd/systemd&#34;&gt;github.com/systemd/systemd&lt;/a&gt;, consulté le 21 décembre.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Licence&lt;/strong&gt;&amp;nbsp;: LGPL-2.1-or-later pour l&#39;essentiel du code, GPL-2.0-or-later pour systemd-udevd et les utilitaires udev, licences reconnues par l&#39;OSI, vérifiées dans le dépôt (README et LICENSES/README.md)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Activité&lt;/strong&gt;&amp;nbsp;: 17&amp;nbsp;153 étoiles, 4&amp;nbsp;949 forks, 95&amp;nbsp;703 commits, environ 2&amp;nbsp;900 issues ouvertes (compteur arrondi affiché par GitHub) et 598 pull requests ouvertes au 21 décembre, dernière version v263 le 17 décembre 2026&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Qui&lt;/strong&gt;&amp;nbsp;: projet lancé en 2010 par Lennart Poettering et Kay Sievers, développé par une communauté de contributeurs&amp;nbsp;; l&#39;étiquette de la version 263 est signée par Luca Boccassi&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;À savoir&lt;/strong&gt;&amp;nbsp;: Linux seulement. La présence du code Rust dépend de la façon dont chaque distribution compile systemd. La version contient des changements incompatibles&amp;nbsp;: /run/ devient en lecture seule pour les services en ProtectSystem=strict, et systemctl is-enabled renvoie désormais 0 pour les services activés par la distribution, ce qui peut modifier le comportement de scripts d&#39;installation. Les anciennes versions de systemd ne savent pas déverrouiller un disque protégé par la combinaison TPM2 et FIDO2&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-21.html?outil&amp;amp;utm_source=rss#outil&#34;&gt;Daily Technews n° 061, lundi 21 décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <author><name>Cyril Caritey</name></author>
     <title>La Commission européenne inflige 1,91 milliard d&#39;euros d&#39;amende à TikTok pour la conception addictive de son application</title>
@@ -783,94 +872,5 @@
 &lt;li&gt;&lt;strong&gt;À savoir&lt;/strong&gt;&amp;nbsp;: Huit versions, correctifs compris, ont été publiées entre le 6 novembre et le 7 décembre, et plusieurs versions récentes contiennent des changements incompatibles signalés par l&#39;équipe. La bibliothèque est liée au Hugging Face Hub, service d&#39;une entreprise privée, pour le téléchargement des modèles. La licence des modèles chargés est propre à chaque modèle et ne découle pas de celle de la bibliothèque.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-08.html?outil&amp;amp;utm_source=rss#outil&#34;&gt;Daily Technews n° 052, mardi 8 décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <author><name>Cyril Caritey</name></author>
-    <title>LGES, filiale du groupe LG, arrête la production de toutes ses usines de batteries dans le monde après une cyberattaque</title>
-    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-07.html#a1</id>
-    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-07.html?a=1&amp;utm_source=rss#a1"/>
-    <published>2026-12-07T07:00:00+01:00</published>
-    <updated>2026-12-07T07:00:00+01:00</updated>
-    <category term="Corée du Sud"/>
-    <content type="html">
-&lt;p&gt;&lt;strong&gt;LGES, le fabricant de batteries du groupe sud-coréen LG, a annoncé le 7 décembre, dans une déclaration aux autorités boursières, avoir suspendu la production de l&#39;ensemble de ses usines, en Corée du Sud et à l&#39;étranger, après une cyberattaque. L&#39;entreprise dit avoir détecté une intrusion extérieure dans ses réseaux tôt le dimanche 6 décembre et avoir coupé ses systèmes informatiques pour empêcher sa propagation. Elle ne donne pas de date de reprise.&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Selon Korea Herald, qui cite la déclaration réglementaire, l&#39;arrêt touche toutes les usines du groupe, dont les sites d&#39;Ochang 1 et 2 en Corée du Sud. Selon Yonhap, LGES produit en Corée du Sud, en Pologne, au Canada, en Chine et aux États-Unis. La déclaration chiffre l&#39;activité concernée à 7&amp;nbsp;660 milliards de wons (5,8 milliards de dollars), soit 32,4&amp;nbsp;% du chiffre d&#39;affaires consolidé de 2025&amp;nbsp;; ce montant ne couvre que la société sud-coréenne, usines d&#39;Ochang comprises, et pas les filiales de production à l&#39;étranger.&lt;/p&gt;
-&lt;p&gt;L&#39;entreprise indique avoir appliqué sur l&#39;ensemble de ses systèmes une parade contre l&#39;intrusion et procéder à des contrôles de sécurité usine par usine. Elle prévoit de redémarrer la production par étapes, en commençant par les sites jugés sûrs, et de publier une nouvelle déclaration une fois la date fixée. Selon BusinessKorea, elle examine aussi si des données internes ont été dérobées et informe ses clients constructeurs automobiles.&lt;/p&gt;
-&lt;p&gt;LGES dit avoir signalé l&#39;incident aux autorités&amp;nbsp;; selon BusinessKorea, notamment au bureau des enquêtes cyber de l&#39;Agence nationale de police. Selon Yonhap, l&#39;entreprise aurait prévenu l&#39;agence coréenne de sécurité de l&#39;internet (KISA) en soupçonnant un rançongiciel, ce qu&#39;elle n&#39;a pas confirmé.&lt;/p&gt;
-&lt;p&gt;LG CNS, la filiale du groupe LG qui exploite son informatique en nuage, a de son côté indiqué avoir détecté le 6 décembre des signes d&#39;intrusion dans les environnements de postes de travail virtuels de plusieurs sociétés du groupe. Selon Yonhap, elle a bloqué l&#39;accès aux systèmes touchés et suspendu par précaution l&#39;accès de ses salariés à ces serveurs. Le lien entre les deux incidents n&#39;a pas été établi publiquement.&lt;/p&gt;
-&lt;p&gt;Sources&amp;nbsp;: &lt;a href=&#34;https://en.yna.co.kr/view/AEN20261207004052320&#34;&gt;Yonhap&lt;/a&gt;, &lt;a href=&#34;https://www.koreaherald.com/article/10961127&#34;&gt;Korea Herald&lt;/a&gt;, &lt;a href=&#34;https://www.businesskorea.co.kr/news/articleView.html?idxno=283048&#34;&gt;BusinessKorea&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-07.html?a=1&amp;amp;utm_source=rss#a1&#34;&gt;Daily Technews n° 051, lundi 7 décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <author><name>Cyril Caritey</name></author>
-    <title>Alibaba publie Qwen4-35B-A3B, premier modèle à poids ouverts de sa série Qwen4, sous licence Apache 2.0</title>
-    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-07.html#a2</id>
-    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-07.html?a=2&amp;utm_source=rss#a2"/>
-    <published>2026-12-07T06:59:59+01:00</published>
-    <updated>2026-12-07T06:59:59+01:00</updated>
-    <category term="Chine"/>
-    <content type="html">
-&lt;p&gt;L&#39;équipe Qwen d&#39;Alibaba a publié le 4 décembre sur Hugging Face les poids de Qwen4-35B-A3B, sous licence Apache 2.0. Jusqu&#39;ici, la série Qwen4 n&#39;était accessible que par l&#39;API d&#39;Alibaba, avec Qwen4-Max, lancé mi-novembre. Selon la fiche du modèle, il compte 35 milliards de paramètres, dont 3 milliards actifs pour chaque token, répartis entre 256 experts, auxquels s&#39;ajoutent 20 milliards de paramètres de plongements de n-grammes. Il accepte du texte et des images, avec une fenêtre de contexte de 1&amp;nbsp;048&amp;nbsp;576 tokens. Son architecture alterne trois couches d&#39;attention linéaire Gated DeltaNet et une couche d&#39;attention clairsemée, ce qui réduit selon Alibaba la mémoire nécessaire sur les longs contextes. Les scores publiés sur la fiche sont fournis par Alibaba ou repris d&#39;Artificial Analysis, sans évaluation indépendante à ce stade.&lt;/p&gt;
-&lt;p&gt;Sources&amp;nbsp;: &lt;a href=&#34;https://huggingface.co/Qwen/Qwen4-35B-A3B&#34;&gt;Qwen (fiche du modèle, Hugging Face)&lt;/a&gt;, &lt;a href=&#34;https://next.ink/272175/qwen4-35b-a3b-35-milliards-de-parametres-et-une-architecture-hybride-a-poids-ouverts/&#34;&gt;Next&lt;/a&gt;, &lt;a href=&#34;https://technode.com/2026/12/04/alibaba-opens-qwen4-35b-a3b-with-multimodal-input-and-million-token-context/&#34;&gt;TechNode&lt;/a&gt;, &lt;a href=&#34;https://www.heise.de/news/Qwen4-oeffnet-sich-Alibaba-veroeffentlicht-Modell-mit-offenen-Gewichten-11549647.html&#34;&gt;Heise&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-07.html?a=2&amp;amp;utm_source=rss#a2&#34;&gt;Daily Technews n° 051, lundi 7 décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <author><name>Cyril Caritey</name></author>
-    <title>Le CHU de Bordeaux confirme la publication des données de santé de près de quatre millions de personnes</title>
-    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-07.html#a3</id>
-    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-07.html?a=3&amp;utm_source=rss#a3"/>
-    <published>2026-12-07T06:59:58+01:00</published>
-    <updated>2026-12-07T06:59:58+01:00</updated>
-    <category term="France"/>
-    <content type="html">
-&lt;p&gt;Le CHU de Bordeaux a indiqué le 4 décembre que les données d&#39;identité et de santé de «&amp;nbsp;près de quatre millions de personnes&amp;nbsp;», tirées de son dossier patient informatisé, ont été publiées sur le dark web après la cyberattaque détectée le 23 novembre. Le 29 novembre, l&#39;établissement estimait le volume dérobé à environ 30 Go, dont 2 Go issus du dossier patient&amp;nbsp;; c&#39;est son prestataire de réponse aux incidents qui a revu cette estimation, et son rapport définitif n&#39;est pas terminé. Un serveur de documents administratifs, contractuels et juridiques est aussi touché. Selon Next, le groupe Scarlettgroup a revendiqué l&#39;attaque et affirme détenir 747 Go de données, un chiffre que le CHU n&#39;a pas confirmé. Le CHU a porté plainte, informé l&#39;ANSSI et la CNIL, et suspendu par précaution certaines connexions avec des partenaires extérieurs. Il demande à ses patients de se méfier des messages et appels qui font référence à une hospitalisation.&lt;/p&gt;
-&lt;p&gt;Sources&amp;nbsp;: &lt;a href=&#34;https://www.chu-bordeaux.fr/Espace-m%C3%A9dia/Communiqu%C3%A9-de-presse/20261204-COMMUNIQUE-PRESSE-CHU-DE-BORDEAUX-CYBERATTAQUE-EXFILTRATION.pdf/&#34;&gt;CHU de Bordeaux (communiqué du 4 décembre)&lt;/a&gt;, &lt;a href=&#34;https://next.ink/brief-article/fuites-de-donnees-au-tour-du-chu-de-bordeaux/&#34;&gt;Next&lt;/a&gt;, &lt;a href=&#34;https://www.presse-citron.net/les-donnees-de-4-millions-de-patients-dans-la-nature-ce-grand-chu-victime-dune-cyberattaque/&#34;&gt;Presse-citron&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-07.html?a=3&amp;amp;utm_source=rss#a3&#34;&gt;Daily Technews n° 051, lundi 7 décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <author><name>Cyril Caritey</name></author>
-    <title>Google, Microsoft, Nvidia, OpenAI et Anthropic adoptent dix principes non contraignants sur l&#39;IA à l&#39;invitation de Charles III</title>
-    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-07.html#a4</id>
-    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-07.html?a=4&amp;utm_source=rss#a4"/>
-    <published>2026-12-07T06:59:57+01:00</published>
-    <updated>2026-12-07T06:59:57+01:00</updated>
-    <category term="Royaume-Uni"/>
-    <content type="html">
-&lt;p&gt;La Ditchley Foundation, organisation à but non lucratif consacrée aux relations entre le Royaume-Uni et les États-Unis, a publié le 4 décembre au palais de Buckingham les «&amp;nbsp;Dumfries House Principles&amp;nbsp;», dix principes pour le développement de l&#39;IA rédigés avec des entreprises du secteur, des chercheurs et des responsables publics. Ils font suite à une réunion convoquée en septembre par le roi Charles III à Dumfries House, en Écosse. Selon Heise, Google, Microsoft, Nvidia, OpenAI et Anthropic les ont approuvés. Le texte n&#39;a pas de valeur juridique. Il prévoit notamment qu&#39;une personne visée par une décision importante prise avec l&#39;IA, en santé, en justice ou en éducation, puisse faire appel à un humain, et estime que des centres de données construits sans consulter les populations locales risquent de devenir intenables. Selon la BBC, le roi a déclaré que le monde avait «&amp;nbsp;peu de temps à perdre&amp;nbsp;» pour protéger l&#39;humanité des risques de l&#39;IA. Selon Heise, le Premier ministre Andy Burnham veut se servir de la présidence britannique du G20 pour proposer des règles internationales contraignantes.&lt;/p&gt;
-&lt;p&gt;Sources&amp;nbsp;: &lt;a href=&#34;https://www.ditchley.com/news/ditchley-launches-the-dumfries-house-principles-on-ai&#34;&gt;The Ditchley Foundation&lt;/a&gt;, &lt;a href=&#34;https://www.bbc.com/news/articles/cq4gnw481y3mo&#34;&gt;BBC&lt;/a&gt;, &lt;a href=&#34;https://www.heise.de/news/10-KI-Prinzipien-Tech-Konzerne-geloben-bei-Koenig-Charles-menschliche-Kontrolle-11550792.html&#34;&gt;Heise&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-07.html?a=4&amp;amp;utm_source=rss#a4&#34;&gt;Daily Technews n° 051, lundi 7 décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <author><name>Cyril Caritey</name></author>
-    <title>YouTube retire les morceaux entièrement générés par IA de la répartition des revenus d&#39;abonnement</title>
-    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-07.html#a5</id>
-    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-07.html?a=5&amp;utm_source=rss#a5"/>
-    <published>2026-12-07T06:59:56+01:00</published>
-    <updated>2026-12-07T06:59:56+01:00</updated>
-    <category term="États-Unis"/>
-    <content type="html">
-&lt;p&gt;YouTube a annoncé le 4 décembre qu&#39;il exclut progressivement les morceaux «&amp;nbsp;entièrement&amp;nbsp;» générés par IA des sommes reversées aux ayants droit à partir des abonnements musicaux&amp;nbsp;; selon Korea Herald, le changement concerne YouTube Premium et YouTube Music. Les autres revenus, comme la publicité diffusée avec les vidéos, ne sont pas mentionnés dans l&#39;annonce, relève Heise. YouTube commence aussi à déployer un outil de détection de voix&amp;nbsp;: il recherche sur la plateforme les contenus générés par IA qui imitent la voix chantée des artistes inscrits, qui choisissent ensuite de demander le retrait ou non. La plateforme dit enfin que ses recommandations limitent la diffusion des morceaux d&#39;IA de faible qualité et qu&#39;elle signale désormais les chansons dans lesquelles l&#39;IA a joué «&amp;nbsp;un rôle important&amp;nbsp;». L&#39;annonce ne précise pas comment un morceau est classé comme entièrement généré par IA.&lt;/p&gt;
-&lt;p&gt;Sources&amp;nbsp;: &lt;a href=&#34;https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/&#34;&gt;YouTube (blog officiel)&lt;/a&gt;, &lt;a href=&#34;https://www.heise.de/news/YouTube-geht-gegen-KI-Klonstimmen-und-Musik-Spam-vor-11550966.html&#34;&gt;Heise&lt;/a&gt;, &lt;a href=&#34;https://www.koreaherald.com/article/10961340&#34;&gt;Korea Herald&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-07.html?a=5&amp;amp;utm_source=rss#a5&#34;&gt;Daily Technews n° 051, lundi 7 décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <author><name>Cyril Caritey</name></author>
-    <title>L&#39;outil open source du jour : BlueSpice, le wiki fondé sur MediaWiki choisi par l&#39;administration fédérale allemande pour remplacer Confluence</title>
-    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-07.html#outil</id>
-    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-07.html?outil&amp;utm_source=rss#outil"/>
-    <published>2026-12-07T06:59:55+01:00</published>
-    <updated>2026-12-07T06:59:55+01:00</updated>
-    <category term="L&#39;outil open source du jour"/>
-    <content type="html">
-&lt;p&gt;BlueSpice est un logiciel de wiki et de gestion documentaire construit sur MediaWiki, le moteur de Wikipédia. Il y ajoute l&#39;édition à plusieurs en temps réel, des circuits de validation des pages, des commentaires dans le texte, la gestion de métadonnées et les diagrammes draw.io. Il s&#39;installe sur ses propres serveurs, notamment par des conteneurs Docker, ou s&#39;utilise en service hébergé par l&#39;éditeur.&lt;/p&gt;
-&lt;p&gt;Le 3 décembre, l&#39;éditeur Hallo Welt! a annoncé avoir remporté le lot 5 d&#39;un appel d&#39;offres européen de l&#39;ITZBund, le centre informatique de l&#39;État fédéral allemand&amp;nbsp;: les ministères et administrations fédérales pourront commander BlueSpice, hébergé par l&#39;ITZBund, migration des contenus Confluence comprise, sans passer leur propre marché. Selon Heise, l&#39;avis d&#39;attribution plafonne le contrat de quatre ans à 1&amp;nbsp;450 instances et 162&amp;nbsp;608 heures de travail, sans montant en euros. Le lot 4, un gestionnaire de tickets pour remplacer Jira, avait été attribué début novembre à OpenProject. Atlassian arrête ses versions Data Center de Confluence et Jira, installées chez les clients, le 28 mars 2029.&lt;/p&gt;
-&lt;p&gt;Dépôt&amp;nbsp;: &lt;a href=&#34;https://github.com/hallowelt/bluespice-deploy&#34;&gt;github.com/hallowelt/bluespice-deploy&lt;/a&gt;, consulté le 7 décembre.&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Licence&lt;/strong&gt;&amp;nbsp;: GPL-3.0, vérifiée dans le fichier LICENSE du dépôt de déploiement et dans l&#39;extension principale BlueSpiceFoundation (GPL-3.0-only), licence reconnue OSI&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Activité&lt;/strong&gt;&amp;nbsp;: dépôt de déploiement hallowelt/bluespice-deploy&amp;nbsp;: 22 étoiles, 5 forks, 261 commits, 4 issues et 5 pull requests ouvertes au 7 décembre&amp;nbsp;; dernière version 5.1.12, le 25 novembre 2026. Le code des extensions est développé sur les serveurs de la fondation Wikimedia&amp;nbsp;: l&#39;extension principale BlueSpiceFoundation compte 4&amp;nbsp;696 commits depuis mai 2013&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Qui&lt;/strong&gt;&amp;nbsp;: Hallo Welt! GmbH, société de Ratisbonne (Allemagne), qui publie ses extensions dans les dépôts publics de la fondation Wikimedia&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;À savoir&lt;/strong&gt;&amp;nbsp;: Seule l&#39;édition gratuite est entièrement sous licence libre&amp;nbsp;; les éditions payantes ajoutent des fonctions, et un client qui résilie son abonnement revient, selon l&#39;éditeur, au périmètre réduit de l&#39;édition gratuite. Le projet dépend d&#39;une seule entreprise et de l&#39;évolution de MediaWiki. L&#39;attribution du marché ne dit pas combien d&#39;administrations adopteront le logiciel.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-07.html?outil&amp;amp;utm_source=rss#outil&#34;&gt;Daily Technews n° 051, lundi 7 décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

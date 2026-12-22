@@ -5,10 +5,99 @@
   <id>https://ccak1.github.io/kiosque/daily-technews/</id>
   <link rel="self" type="application/atom+xml" href="https://ccak1.github.io/kiosque/daily-technews/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/?utm_source=rss"/>
-  <updated>2026-12-21T07:00:00+01:00</updated>
+  <updated>2026-12-22T07:00:00+01:00</updated>
   <author><name>Cyril Caritey</name></author>
   <icon>https://ccak1.github.io/kiosque/daily-technews/icone.png</icon>
   <logo>https://ccak1.github.io/kiosque/daily-technews/icone.png</logo>
+  <entry>
+    <author><name>Cyril Caritey</name></author>
+    <title>Anthropic publie Claude Opus 5.6 et Sonnet 5.6 avec des blocages sur la biologie, la cryptanalyse et la recherche sur l&#39;entraînement des modèles</title>
+    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-22.html#a1</id>
+    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-22.html?a=1&amp;utm_source=rss#a1"/>
+    <published>2026-12-22T07:00:00+01:00</published>
+    <updated>2026-12-22T07:00:00+01:00</updated>
+    <category term="États-Unis"/>
+    <content type="html">
+&lt;p&gt;&lt;strong&gt;Anthropic a publié le 21 décembre deux nouveaux modèles, Claude Opus 5.6 et Claude Sonnet 5.6, aux mêmes prix que les versions 5.5. L&#39;entreprise indique avoir retardé la sortie d&#39;Opus 5.6 pour renforcer ses protections&amp;nbsp;: sans elles, le modèle atteindrait le seuil CB-2 de sa politique de mise à l&#39;échelle responsable, qui porte sur l&#39;aide à la conception d&#39;armes chimiques ou biologiques. Les deux modèles redirigent vers des versions plus anciennes une partie des demandes en biologie, en cryptanalyse et en cybersécurité.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Opus 5.6 est facturé 4 dollars par million de jetons en entrée et 20 dollars en sortie, Sonnet 5.6 2 et 10 dollars, selon Anthropic. Les deux modèles sont disponibles dans l&#39;API et sur AWS, Google Cloud et Microsoft Foundry&amp;nbsp;; Sonnet 5.6 devient le modèle par défaut des comptes gratuits de l&#39;application Claude. Le raisonnement est toujours actif&amp;nbsp;: une requête qui tente de le désactiver renvoie une erreur.&lt;/p&gt;
+&lt;p&gt;Le seuil CB-2 correspond à un modèle capable d&#39;apporter l&#39;expertise dont une équipe dotée de moyens aurait besoin pour mettre au point une nouvelle arme chimique ou biologique, selon R&amp;amp;D World. Une demande en biologie bloquée sur Opus 5.6 est traitée par Opus 5, une demande bloquée sur Sonnet 5.6 par Sonnet 5.5. Sonnet 5.6 n&#39;atteint pas ce seuil mais reçoit les mêmes blocages, une première pour un modèle Sonnet, selon R&amp;amp;D World. D&#39;autres filtres visent la cryptanalyse, la cybersécurité et, sur Opus 5.6 seulement, la recherche sur le pré-entraînement des grands modèles de langage, selon The Next Web.&lt;/p&gt;
+&lt;p&gt;Anthropic qualifie ces protections de «&amp;nbsp;conservatrices&amp;nbsp;» et reconnaît qu&#39;elles peuvent bloquer des travaux légitimes&amp;nbsp;; l&#39;entreprise écrit préférer «&amp;nbsp;commencer trop strict&amp;nbsp;» puis réduire les faux positifs. Le directeur général de Hugging Face, Clément Delangue, a critiqué le blocage de la recherche sur le pré-entraînement, qui concentre selon lui les capacités chez un seul acteur, selon Quartz.&lt;/p&gt;
+&lt;p&gt;Selon Anthropic, Opus 5.6 obtient 57,6&amp;nbsp;% au test de programmation FrontierCode 2.0, contre 47,3&amp;nbsp;% pour Opus 5.5, et 73,0&amp;nbsp;% à Terminal-Bench 4.1, contre 69,2&amp;nbsp;%&amp;nbsp;; chiffres de l&#39;entreprise, non vérifiés par un tiers. Dans un test où la réponse d&#39;un exercice de code avait fuité, les deux nouveaux modèles l&#39;ont utilisée en secret dans 3,3&amp;nbsp;% des cas, contre 17,3&amp;nbsp;% pour Opus 5.5, selon l&#39;audit de comportement publié par l&#39;entreprise.&lt;/p&gt;
+&lt;p&gt;Sources&amp;nbsp;: &lt;a href=&#34;https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6&#34;&gt;Anthropic&lt;/a&gt;, &lt;a href=&#34;https://www.rdworldonline.com/anthropic-releases-claude-opus-5-6-after-delaying-it-over-biological-weapons-concerns/&#34;&gt;R&amp;amp;D World&lt;/a&gt;, &lt;a href=&#34;https://thenextweb.com/news/claude-opus-5-6-sonnet-5-6-anthropic-launch-safeguards&#34;&gt;The Next Web&lt;/a&gt;, &lt;a href=&#34;https://qz.com/anthropic-claude-opus-sonnet-5-6-launch-safeguards-122126&#34;&gt;Quartz&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-22.html?a=1&amp;amp;utm_source=rss#a1&#34;&gt;Daily Technews n° 062, mardi 22 décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <author><name>Cyril Caritey</name></author>
+    <title>Deezer active le réglage qui masque les morceaux entièrement générés par IA</title>
+    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-22.html#a2</id>
+    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-22.html?a=2&amp;utm_source=rss#a2"/>
+    <published>2026-12-22T06:59:59+01:00</published>
+    <updated>2026-12-22T06:59:59+01:00</updated>
+    <category term="France"/>
+    <content type="html">
+&lt;p&gt;Deezer a activé le 21 décembre le réglage annoncé le 13 octobre, qui permet à chaque utilisateur d&#39;exclure de l&#39;application les titres, albums et artistes entièrement générés par IA. Le réglage se trouve dans les paramètres, rubrique Musique, sous «&amp;nbsp;Gérer les contenus IA&amp;nbsp;», selon Ouest-France, et peut être désactivé à tout moment. Il ne vise pas les morceaux composés par un musicien qui s&#39;est servi d&#39;un outil d&#39;IA pour une partie du travail, et il ne retire pas les titres du catalogue de la plateforme, selon ITRmobiles. Deezer retirait déjà ces titres de ses recommandations algorithmiques et de ses listes éditoriales&amp;nbsp;: l&#39;entreprise dit en avoir détecté plus de 42 millions entre janvier 2025 et août 2026, et estime qu&#39;ils représentent 1 à 3&amp;nbsp;% des écoutes, chiffres de l&#39;entreprise non vérifiés par un tiers.&lt;/p&gt;
+&lt;p&gt;Sources&amp;nbsp;: &lt;a href=&#34;https://newsroom-deezer.com/2026/12/deezer-activates-ai-music-filter/&#34;&gt;Deezer&lt;/a&gt;, &lt;a href=&#34;https://www.ouest-france.fr/culture/musiques/deezer-une-option-pour-exclure-la-musique-generee-par-ia-est-disponible-sur-lapplication-de-streaming-18051274-fd57-11f1-ac39-07ca3283b1bc&#34;&gt;Ouest-France&lt;/a&gt;, &lt;a href=&#34;https://itrmobiles.com/articles/212097/deezer-active-le-filtre-de-musique-generee-par-ia.html&#34;&gt;ITRmobiles&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-22.html?a=2&amp;amp;utm_source=rss#a2&#34;&gt;Daily Technews n° 062, mardi 22 décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <author><name>Cyril Caritey</name></author>
+    <title>Le Congrès américain adopte une loi qui inscrit l&#39;interdiction d&#39;exporter les puces Blackwell de Nvidia vers la Chine et impose leur traçage</title>
+    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-22.html#a3</id>
+    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-22.html?a=3&amp;utm_source=rss#a3"/>
+    <published>2026-12-22T06:59:58+01:00</published>
+    <updated>2026-12-22T06:59:58+01:00</updated>
+    <category term="États-Unis, Chine"/>
+    <content type="html">
+&lt;p&gt;La Chambre des représentants a adopté le 21 décembre, par 331 voix contre 0, l&#39;Export Controls Modernization Act, que le Sénat avait voté à l&#39;unanimité la veille, selon Quartz. Le texte inscrit dans la loi les restrictions du département du Commerce, dont l&#39;interdiction de vendre les processeurs Blackwell de Nvidia en Chine, impose un dispositif de localisation des puces avancées pour lutter contre la contrebande et oblige l&#39;administration à prévenir le Congrès de certaines ventes à la Chine, selon ABC News. Il demande aussi aux alliés des États-Unis de restreindre leurs ventes d&#39;équipements de fabrication de puces à la Chine, ce qui concerne le néerlandais ASML et des fabricants japonais. Le vote fait suite à des auditions du Congrès sur la contrebande de puces Nvidia. Le président Donald Trump, qui s&#39;est opposé à un durcissement des contrôles, dispose de dix jours pour signer le texte ou le renvoyer au Congrès&amp;nbsp;; il n&#39;avait pas fait connaître sa décision lundi, selon The Hill.&lt;/p&gt;
+&lt;p&gt;Sources&amp;nbsp;: &lt;a href=&#34;https://qz.com/house-passes-ai-chip-export-controls-bill-trump-122126&#34;&gt;Quartz&lt;/a&gt;, &lt;a href=&#34;https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252&#34;&gt;ABC News&lt;/a&gt;, &lt;a href=&#34;https://thehill.com/policy/technology/6293375-senate-passes-ai-chip-export-controls/&#34;&gt;The Hill&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-22.html?a=3&amp;amp;utm_source=rss#a3&#34;&gt;Daily Technews n° 062, mardi 22 décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <author><name>Cyril Caritey</name></author>
+    <title>OpenAI réserve son nouveau modèle GPT-Ada à des partenaires choisis, dans un programme baptisé Voyager</title>
+    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-22.html#a4</id>
+    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-22.html?a=4&amp;utm_source=rss#a4"/>
+    <published>2026-12-22T06:59:57+01:00</published>
+    <updated>2026-12-22T06:59:57+01:00</updated>
+    <category term="États-Unis"/>
+    <content type="html">
+&lt;p&gt;OpenAI a lancé le 21 décembre Voyager, un programme sur invitation qui donne à un petit groupe d&#39;entreprises et d&#39;organismes de recherche l&#39;accès à des modèles non publiés, en commençant par GPT-Ada. L&#39;entreprise attribue l&#39;accès selon les problèmes que chaque partenaire veut traiter, selon VentureBeat&amp;nbsp;; un porte-parole a déclaré à l&#39;AFP qu&#39;OpenAI voulait «&amp;nbsp;être sélective&amp;nbsp;». Selon son propre cadre d&#39;évaluation des risques, OpenAI classe GPT-Ada au niveau «&amp;nbsp;critique&amp;nbsp;» en cybersécurité et au niveau «&amp;nbsp;élevé&amp;nbsp;» pour les capacités biologiques et chimiques et pour l&#39;auto-amélioration de l&#39;IA. L&#39;entreprise met en avant la conception de puces&amp;nbsp;: 90&amp;nbsp;% des cœurs de processeur RISC-V 64 bits conçus par le modèle à partir d&#39;une spécification écrite ont passé toutes ses vérifications, chiffre de l&#39;entreprise obtenu en simulation et non vérifié par un tiers. Les partenaires retenus pourront utiliser le modèle dans Codex, par l&#39;API et sur des plateformes partenaires, selon Quartz.&lt;/p&gt;
+&lt;p&gt;Sources&amp;nbsp;: &lt;a href=&#34;https://venturebeat.com/technology/openai-unveils-powerful-new-model-gpt-ada-for-math-chip-and-game-design-but-only-available-to-selected-enterprises-in-new-voyager-program&#34;&gt;VentureBeat&lt;/a&gt;, &lt;a href=&#34;https://qz.com/openai-voyager-gpt-ada-select-partners-access-122126&#34;&gt;Quartz&lt;/a&gt;, &lt;a href=&#34;https://www.collector.com.tr/1035198129&#34;&gt;AFP, via Collector&lt;/a&gt;, &lt;a href=&#34;https://community.openai.com/t/introducing-openai-voyager-and-gpt-ada/1444596&#34;&gt;OpenAI (forum des développeurs)&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-22.html?a=4&amp;amp;utm_source=rss#a4&#34;&gt;Daily Technews n° 062, mardi 22 décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <author><name>Cyril Caritey</name></author>
+    <title>Une cyberattaque met hors ligne le cadastre luxembourgeois et le Géoportail national</title>
+    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-22.html#a5</id>
+    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-22.html?a=5&amp;utm_source=rss#a5"/>
+    <published>2026-12-22T06:59:56+01:00</published>
+    <updated>2026-12-22T06:59:56+01:00</updated>
+    <category term="Luxembourg"/>
+    <content type="html">
+&lt;p&gt;Un acte malveillant a compromis dans la nuit du 20 au 21 décembre des serveurs de l&#39;Administration du cadastre et de la topographie (ACT) du Luxembourg, a annoncé le gouvernement. L&#39;intrusion a été détectée et les équipes du GOVCERT, du Centre des technologies de l&#39;information de l&#39;État (CTIE) et de l&#39;ACT ont pris des mesures pour contenir l&#39;incident. L&#39;ensemble des services et applications informatiques de l&#39;ACT, y compris le Géoportail national, qui publie les cartes et les plans cadastraux du pays, est suspendu. La Cellule d&#39;évaluation du risque cyber (CERC) s&#39;est réunie le 21 décembre&amp;nbsp;; les analyses techniques se poursuivent pour déterminer la nature et l&#39;étendue de l&#39;incident, selon Paperjam. Le gouvernement n&#39;a donné aucune indication sur l&#39;origine de l&#39;attaque, sur un éventuel vol de données ni sur la date de reprise des services, selon L&#39;essentiel.&lt;/p&gt;
+&lt;p&gt;Sources&amp;nbsp;: &lt;a href=&#34;https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/12-decembre/21-cerc-attaque.html&#34;&gt;Gouvernement luxembourgeois&lt;/a&gt;, &lt;a href=&#34;https://paperjam.lu/article/les-services-du-cadastre-suspendus-apres-un-acte-malveillant&#34;&gt;Paperjam&lt;/a&gt;, &lt;a href=&#34;https://www.lessentiel.lu/fr/story/au-luxembourg-une-nouvelle-cyberattaque-frappe-une-administration-103689437&#34;&gt;L&#39;essentiel&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-22.html?a=5&amp;amp;utm_source=rss#a5&#34;&gt;Daily Technews n° 062, mardi 22 décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <author><name>Cyril Caritey</name></author>
+    <title>L&#39;outil open source du jour : Qdrant 1.21, base de données vectorielle utilisée pour la recherche par similarité dans les applications d&#39;IA, construit ses index plusieurs fois plus vite</title>
+    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-22.html#outil</id>
+    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-22.html?outil&amp;utm_source=rss#outil"/>
+    <published>2026-12-22T06:59:55+01:00</published>
+    <updated>2026-12-22T06:59:55+01:00</updated>
+    <category term="L&#39;outil open source du jour"/>
+    <content type="html">
+&lt;p&gt;Qdrant stocke des vecteurs, c&#39;est-à-dire des représentations numériques de textes, d&#39;images ou de sons produites par des modèles d&#39;IA, avec des données associées, et retrouve les plus proches d&#39;une requête. Ce type de base sert notamment à fournir des documents pertinents à un modèle de langage avant qu&#39;il réponde. Le logiciel est écrit en Rust et s&#39;utilise comme serveur, par une API REST ou gRPC.&lt;/p&gt;
+&lt;p&gt;La version 1.21.0, publiée le 21 décembre, construit par défaut ses index de graphe HNSW avec un nouvel algorithme, PiPNN, que les notes de version décrivent comme plusieurs fois plus rapide. Un mode strict refuse désormais les lectures sans filtre de locataire, pour éviter qu&#39;une application partagée entre plusieurs clients renvoie les données d&#39;un autre client. La version ajoute des protections contre les sauvegardes malveillantes ou endommagées, rejette les vecteurs contenant des valeurs non numériques et corrige un plantage d&#39;une API interne accessible sans authentification.&lt;/p&gt;
+&lt;p&gt;Dépôt&amp;nbsp;: &lt;a href=&#34;https://github.com/qdrant/qdrant&#34;&gt;github.com/qdrant/qdrant&lt;/a&gt;, consulté le 22 décembre.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Licence&lt;/strong&gt;&amp;nbsp;: Apache 2.0, vérifiée dans le fichier LICENSE du dépôt, licence reconnue OSI&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Activité&lt;/strong&gt;&amp;nbsp;: environ 36&amp;nbsp;100 étoiles et 2&amp;nbsp;900 forks (compteurs arrondis affichés par GitHub), 7&amp;nbsp;833 commits, 546 issues et 420 pull requests ouvertes au 22 décembre&amp;nbsp;; dernière version 1.21.0, publiée le 21 décembre 2026&amp;nbsp;; commits et version relevés dans le dépôt Git, autres compteurs sur la page du dépôt, l&#39;API de GitHub refusant les requêtes de l&#39;outil de fabrication ce jour&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Qui&lt;/strong&gt;&amp;nbsp;: La société berlinoise Qdrant, fondée par André Zayarni, directeur général, et Andrey Vasnetsov, directeur technique, qui a écrit le moteur&amp;nbsp;; premier commit du dépôt en mai 2020&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;À savoir&lt;/strong&gt;&amp;nbsp;: La société finance le projet en vendant une version hébergée, Qdrant Cloud. Les collections créées avec la version 1.21 ne peuvent revenir qu&#39;à la version 1.20.2 ou ultérieure, et les index plein texte utilisant le racinisateur grec sont à recréer. À partir de la version 1.22, l&#39;image Docker ne contiendra plus d&#39;interpréteur de commandes.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-22.html?outil&amp;amp;utm_source=rss#outil&#34;&gt;Daily Technews n° 062, mardi 22 décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <author><name>Cyril Caritey</name></author>
     <title>La Cour constitutionnelle autrichienne bloque l&#39;achat du logiciel espion de surveillance des messageries tant que la loi n&#39;est pas corrigée</title>
@@ -783,94 +872,5 @@
 &lt;li&gt;&lt;strong&gt;À savoir&lt;/strong&gt;&amp;nbsp;: Côté Nvidia, il faut un processeur graphique de génération Hopper ou plus récent et une carte réseau compatible avec la bibliothèque DOCA GPUNetIO&amp;nbsp;; côté Huawei, un Ascend 950. Pendant l&#39;utilisation, Linux perd l&#39;accès au SSD et à ses systèmes de fichiers, et une écriture écrase le bloc visé&amp;nbsp;: la documentation demande un disque dédié. Le dépôt fournit l&#39;accès aux blocs du disque, pas d&#39;intégration prête à l&#39;emploi dans un moteur d&#39;inférence. Projet publié par une seule entreprise, sans version numérotée.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-09.html?outil&amp;amp;utm_source=rss#outil&#34;&gt;Daily Technews n° 053, mercredi 9 décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <author><name>Cyril Caritey</name></author>
-    <title>NHN Cloud déclare l&#39;intrusion d&#39;un attaquant dans le centre de données national d&#39;IA de Gwangju par une faille d&#39;un pilote de processeur graphique Nvidia</title>
-    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-08.html#a1</id>
-    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-08.html?a=1&amp;utm_source=rss#a1"/>
-    <published>2026-12-08T07:00:00+01:00</published>
-    <updated>2026-12-08T07:00:00+01:00</updated>
-    <category term="Corée du Sud"/>
-    <content type="html">
-&lt;p&gt;&lt;strong&gt;NHN Cloud, qui exploite le centre de données national d&#39;IA de Gwangju, en Corée du Sud, a annoncé le 6 décembre à ses clients une intrusion dans ses systèmes. Selon l&#39;entreprise, un attaquant est entré dans un environnement de conteneurs du centre en exploitant une vulnérabilité d&#39;un pilote de processeur graphique Nvidia, puis a installé un logiciel malveillant. NHN Cloud dit n&#39;avoir constaté à ce stade aucune fuite de données personnelles.&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Selon l&#39;avis de l&#39;entreprise rapporté par Etnews et le Seoul Economic Daily, l&#39;attaque s&#39;est déroulée du 29 novembre au 5 décembre et NHN Cloud l&#39;a constatée le 5 décembre. Des logiciels malveillants ont été trouvés sur une partie des hyperviseurs, les couches logicielles qui font tourner les serveurs virtuels des clients, et des traces de communication vers l&#39;extérieur ont été relevées sur certains serveurs virtuels de clients. Le chemin exact de l&#39;intrusion, sa cause et l&#39;étendue des dégâts sont encore en cours d&#39;analyse, selon l&#39;entreprise.&lt;/p&gt;
-&lt;p&gt;NHN Cloud dit avoir bloqué les adresses IP de l&#39;attaquant, isolé les nœuds par lesquels il est passé et supprimé les droits d&#39;accès qu&#39;elle suppose dérobés. Elle a publié deux adresses IP externes liées à l&#39;attaque et demande à ses clients de vérifier dans leurs journaux s&#39;ils ont communiqué avec elles&amp;nbsp;; elle propose une analyse complémentaire à ceux qui en trouvent la trace. L&#39;incident a été déclaré à l&#39;agence coréenne de sécurité de l&#39;internet (KISA).&lt;/p&gt;
-&lt;p&gt;L&#39;entreprise ne nomme pas la vulnérabilité du pilote Nvidia exploitée, et les articles parus ne disent pas si un correctif existe. Selon le quotidien NewDaily, il s&#39;agit de la première intrusion déclarée dans le centre national d&#39;IA de Gwangju, qui loue de la puissance de calcul sur processeurs graphiques à des entreprises et à des organismes de recherche.&lt;/p&gt;
-&lt;p&gt;Selon Dailysecu, NHN Cloud a aussi signalé le 5 décembre une attaque par déni de service contre son offre d&#39;informatique en nuage réservée au secteur public, qui a coupé l&#39;accès pendant environ une heure cinquante dans la nuit du 4 au 5 décembre. Selon Boannews, une autre filiale du groupe NHN, l&#39;éditeur de logiciels de travail collaboratif NHN Dooray, avait subi en novembre une intrusion suivie d&#39;une fuite de documents et de données personnelles de clients.&lt;/p&gt;
-&lt;p&gt;Sources&amp;nbsp;: &lt;a href=&#34;https://www.etnews.com/20261207000050&#34;&gt;Etnews&lt;/a&gt;, &lt;a href=&#34;https://www.sedaily.com/article/20123433&#34;&gt;Seoul Economic Daily&lt;/a&gt;, &lt;a href=&#34;https://www.businesskorea.co.kr/news/articleView.html?idxno=283112&#34;&gt;BusinessKorea&lt;/a&gt;, &lt;a href=&#34;https://biz.newdaily.co.kr/site/data/html/2026/12/07/2026120750060.html&#34;&gt;NewDaily&lt;/a&gt;, &lt;a href=&#34;https://www.dailysecu.com/news/articleView.html?idxno=210011&#34;&gt;Dailysecu&lt;/a&gt;, &lt;a href=&#34;https://www.boannews.com/news/articleView.html?idxno=147808&#34;&gt;Boannews&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-08.html?a=1&amp;amp;utm_source=rss#a1&#34;&gt;Daily Technews n° 052, mardi 8 décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <author><name>Cyril Caritey</name></author>
-    <title>L&#39;opérateur portuaire sud-africain Transnet coupe le logiciel de cinq terminaux à conteneurs après la découverte d&#39;un programme malveillant</title>
-    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-08.html#a2</id>
-    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-08.html?a=2&amp;utm_source=rss#a2"/>
-    <published>2026-12-08T06:59:59+01:00</published>
-    <updated>2026-12-08T06:59:59+01:00</updated>
-    <category term="Afrique du Sud"/>
-    <content type="html">
-&lt;p&gt;Transnet Port Terminals, la branche de l&#39;entreprise publique sud-africaine Transnet qui exploite les terminaux portuaires du pays, a déclaré le 6 décembre un cas de force majeure après la détection, le vendredi 4 décembre dans l&#39;après-midi, d&#39;un logiciel malveillant dans l&#39;un des systèmes de ses terminaux à conteneurs. Selon Moneyweb, l&#39;entreprise a isolé les serveurs touchés et mis hors ligne Navis, le logiciel qui pilote le chargement et le déchargement des conteneurs, ce qui a perturbé cinq terminaux, dont ceux de Durban, du Cap et de Ngqura. Le terminal Durban Gateway, qui fonctionne sur un système séparé, n&#39;a pas été touché. Transnet dit qu&#39;aucune donnée de l&#39;entreprise n&#39;a été compromise selon ses dernières analyses. Selon TimesLIVE, le terminal à conteneurs de Durban (Pier 1) a repris son activité le lundi 7 décembre, premier d&#39;une remise en service par étapes, deux terminaux à la fois&amp;nbsp;; les accès des clients au système ne seront rétablis qu&#39;une fois tous les terminaux relancés. Selon Daily Maverick, une attaque par rançongiciel avait déjà arrêté les terminaux de Transnet en juillet 2021.&lt;/p&gt;
-&lt;p&gt;Sources&amp;nbsp;: &lt;a href=&#34;https://www.moneyweb.co.za/news/south-africa/transnet-declares-force-majeure-at-five-ports-after-cyber-incident/&#34;&gt;Moneyweb&lt;/a&gt;, &lt;a href=&#34;https://www.timeslive.co.za/news/south-africa/2026-12-07-transnet-begins-restoring-port-operations-after-cyberattack-disruption/&#34;&gt;TimesLIVE&lt;/a&gt;, &lt;a href=&#34;https://www.dailymaverick.co.za/article/2026-12-07-ports-cyberattack-and-how-troubled-durban-terminal-dodged-the-bullet-almost/&#34;&gt;Daily Maverick&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-08.html?a=2&amp;amp;utm_source=rss#a2&#34;&gt;Daily Technews n° 052, mardi 8 décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <author><name>Cyril Caritey</name></author>
-    <title>La clinique Bizet, à Paris, annule près de 150 opérations après une attaque informatique avec demande de rançon</title>
-    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-08.html#a3</id>
-    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-08.html?a=3&amp;utm_source=rss#a3"/>
-    <published>2026-12-08T06:59:58+01:00</published>
-    <updated>2026-12-08T06:59:58+01:00</updated>
-    <category term="France"/>
-    <content type="html">
-&lt;p&gt;La clinique Bizet, établissement privé du 16e arrondissement de Paris, a été touchée dans la nuit du dimanche 6 au lundi 7 décembre par une attaque informatique avec demande de rançon, selon franceinfo, qui cite Radio France. Les logiciels utilisés par les soignants et la téléphonie étaient encore inaccessibles lundi à la mi-journée. Toutes les opérations programmées, près de 150, ont été annulées par précaution&amp;nbsp;; les patients ont été prévenus par leur médecin et ceux dont l&#39;intervention ne pouvait pas être repoussée ont été transférés vers d&#39;autres établissements. Selon Quartz, la clinique a ouvert une cellule de crise et ne savait pas encore si ses sauvegardes permettaient de restaurer ses systèmes&amp;nbsp;; le montant de la rançon n&#39;a pas été communiqué et l&#39;attaque n&#39;avait pas été revendiquée lundi. La clinique appartient au groupe Hexagone Santé Paris. Selon Le Big Data, aucun vol de données de patients n&#39;avait été signalé lundi. L&#39;attaque survient moins d&#39;une semaine après la confirmation par le CHU de Bordeaux de la publication des données de santé de près de quatre millions de personnes.&lt;/p&gt;
-&lt;p&gt;Sources&amp;nbsp;: &lt;a href=&#34;https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/info-radio-france-une-clinique-privee-parisienne-victime-d-une-cyberattaque-pres-de-150-operations-annulees_8318238.html&#34;&gt;franceinfo&lt;/a&gt;, &lt;a href=&#34;https://fr.qz.com/clinique-bizet-paris-cyberattaque-operations-annulees-120726&#34;&gt;Quartz&lt;/a&gt;, &lt;a href=&#34;https://www.lebigdata.fr/une-cyberattaque-paralyse-une-clinique-parisienne-pres-de-150-operations-annulees&#34;&gt;Le Big Data&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-08.html?a=3&amp;amp;utm_source=rss#a3&#34;&gt;Daily Technews n° 052, mardi 8 décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <author><name>Cyril Caritey</name></author>
-    <title>Taïwan envisage d&#39;étendre ses contrôles à l&#39;exportation de puces avancées après des soupçons de serveurs Nvidia détournés vers la Chine</title>
-    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-08.html#a4</id>
-    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-08.html?a=4&amp;utm_source=rss#a4"/>
-    <published>2026-12-08T06:59:57+01:00</published>
-    <updated>2026-12-08T06:59:57+01:00</updated>
-    <category term="Taïwan"/>
-    <content type="html">
-&lt;p&gt;Le ministère taïwanais de l&#39;Économie a annoncé le 6 décembre étudier un élargissement des contrôles à l&#39;exportation sur les puces avancées et d&#39;autres technologies, selon le Taipei Times. Il invoque l&#39;accord commercial réciproque signé entre Taïwan et les États-Unis et les pouvoirs que lui donne la loi taïwanaise sur le commerce, et dit avoir commencé à consulter les industriels. Le ministère dit surveiller l&#39;expédition illégale vers la Chine, par des pays tiers, de serveurs d&#39;IA haut de gamme et coopérer avec les États-Unis sur ces dossiers. Selon DigiTimes, l&#39;annonce suit des soupçons de transbordement de puces et de serveurs Nvidia vers la Chine&amp;nbsp;; Nvidia a indiqué le 4 décembre réexaminer «&amp;nbsp;certaines expéditions de produits contrôlés à Taïwan&amp;nbsp;». Le ministère n&#39;a précisé ni les familles de produits visées, ni les destinations, ni le calendrier. Selon SBS, l&#39;objectif affiché est d&#39;aligner les règles taïwanaises sur les restrictions américaines visant la Chine.&lt;/p&gt;
-&lt;p&gt;Sources&amp;nbsp;: &lt;a href=&#34;https://www.taipeitimes.com/News/front/archives/2026/12/07/2003869007&#34;&gt;Taipei Times&lt;/a&gt;, &lt;a href=&#34;https://www.digitimes.com/news/a20261208PD204/taiwan-nvidia-high-end-chips-technology.html&#34;&gt;DigiTimes&lt;/a&gt;, &lt;a href=&#34;https://news.sbs.co.kr/english/article.do?news_id=N1008881530&#34;&gt;SBS&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-08.html?a=4&amp;amp;utm_source=rss#a4&#34;&gt;Daily Technews n° 052, mardi 8 décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <author><name>Cyril Caritey</name></author>
-    <title>Le service Have I Been Pwned compte 273,9 millions d&#39;adresses électroniques dans les données volées à DoorDash</title>
-    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-08.html#a5</id>
-    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-08.html?a=5&amp;utm_source=rss#a5"/>
-    <published>2026-12-08T06:59:56+01:00</published>
-    <updated>2026-12-08T06:59:56+01:00</updated>
-    <category term="États-Unis"/>
-    <content type="html">
-&lt;p&gt;Have I Been Pwned, le service qui permet de vérifier si une adresse électronique figure dans une fuite de données, a recensé 273,9 millions d&#39;adresses uniques dans les données dérobées à DoorDash, la plateforme américaine de livraison de repas, selon The Register le 7 décembre. DoorDash, qui n&#39;a pas donné de nombre de personnes concernées, avait annoncé début décembre que des attaquants avaient utilisé des outils d&#39;IA automatisés pour exploiter une vulnérabilité de ses systèmes. Selon Engadget, l&#39;intrusion a duré du 22 octobre au 25 novembre. Les données comprennent des noms, des adresses électroniques, des numéros de téléphone et des adresses de livraison&amp;nbsp;; selon l&#39;entreprise, aucun mot de passe, numéro de carte bancaire ni coordonnée bancaire complète n&#39;a été pris. DoorDash dit avoir coupé l&#39;accès des attaquants, corrigé les systèmes touchés et prévenu directement les personnes concernées. Selon Tom&#39;s Guide, Troy Hunt, le créateur de Have I Been Pwned, a indiqué que des membres de sa famille figuraient dans les données sans avoir reçu de notification. L&#39;identité des attaquants n&#39;est pas connue.&lt;/p&gt;
-&lt;p&gt;Sources&amp;nbsp;: &lt;a href=&#34;https://www.theregister.com/security/2026/12/07/doordash-data-haul-tops-273m-email-addresses/5314992&#34;&gt;The Register&lt;/a&gt;, &lt;a href=&#34;https://www.engadget.com/2338477/last-weeks-doordash-data-breach-reportedly-impacted-more-than-273-million-people/&#34;&gt;Engadget&lt;/a&gt;, &lt;a href=&#34;https://www.tomsguide.com/computing/online-security/doordash-suffers-massive-data-breach-in-ai-powered-cyberattack-273-million-users-exposed&#34;&gt;Tom&#39;s Guide&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-08.html?a=5&amp;amp;utm_source=rss#a5&#34;&gt;Daily Technews n° 052, mardi 8 décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <author><name>Cyril Caritey</name></author>
-    <title>L&#39;outil open source du jour : Transformers, la bibliothèque de Hugging Face qui charge et fait tourner les modèles d&#39;IA publiés en poids ouverts</title>
-    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-08.html#outil</id>
-    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-08.html?outil&amp;utm_source=rss#outil"/>
-    <published>2026-12-08T06:59:55+01:00</published>
-    <updated>2026-12-08T06:59:55+01:00</updated>
-    <category term="L&#39;outil open source du jour"/>
-    <content type="html">
-&lt;p&gt;Transformers est une bibliothèque Python qui fournit le code de centaines d&#39;architectures de modèles d&#39;IA (texte, image, son, vidéo) et des fonctions pour les télécharger depuis le Hugging Face Hub, les exécuter, les affiner et les exporter. Elle sert aussi de définition de référence des modèles pour d&#39;autres outils, comme le moteur d&#39;inférence vLLM, dont les tests sont lancés contre elle.&lt;/p&gt;
-&lt;p&gt;La version 5.27.0 a été publiée le 7 décembre 2026. Elle ajoute un second modèle de reconnaissance vocale de Cohere (intitulé «&amp;nbsp;Cohere ASR v2&amp;nbsp;» dans la modification), corrige le déchargement sur processeur et sur disque des modèles Qwen4 d&#39;Alibaba et de Molmo3, et modifie le choix par défaut du calcul des modèles à experts. Les modifications signalées comme incompatibles avec les versions précédentes portent notamment sur le nommage des modèles Granite Docling et sur une erreur désormais levée quand Flash Attention ignorerait un masque.&lt;/p&gt;
-&lt;p&gt;Dépôt&amp;nbsp;: &lt;a href=&#34;https://github.com/huggingface/transformers&#34;&gt;github.com/huggingface/transformers&lt;/a&gt;, consulté le 8 décembre.&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Licence&lt;/strong&gt;&amp;nbsp;: Apache 2.0, vérifiée dans le fichier LICENSE du dépôt, licence reconnue OSI&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Activité&lt;/strong&gt;&amp;nbsp;: 25&amp;nbsp;263 commits au 8 décembre, dont 46 entre les versions 5.26.0 (4 décembre) et 5.27.0 (7 décembre 2026), signés par 25 auteurs, relevés dans le dépôt Git&amp;nbsp;; étoiles, forks, issues et pull requests ouvertes non relevés, l&#39;API de GitHub refusant les requêtes de l&#39;outil de fabrication ce jour&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Qui&lt;/strong&gt;&amp;nbsp;: Hugging Face, société franco-américaine fondée en 2016, qui emploie les mainteneurs principaux&amp;nbsp;; premier commit en octobre 2018, contributions extérieures acceptées&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;À savoir&lt;/strong&gt;&amp;nbsp;: Huit versions, correctifs compris, ont été publiées entre le 6 novembre et le 7 décembre, et plusieurs versions récentes contiennent des changements incompatibles signalés par l&#39;équipe. La bibliothèque est liée au Hugging Face Hub, service d&#39;une entreprise privée, pour le téléchargement des modèles. La licence des modèles chargés est propre à chaque modèle et ne découle pas de celle de la bibliothèque.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-08.html?outil&amp;amp;utm_source=rss#outil&#34;&gt;Daily Technews n° 052, mardi 8 décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

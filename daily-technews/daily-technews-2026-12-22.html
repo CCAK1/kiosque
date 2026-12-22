@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daily Technews, édition du 22 décembre 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@500;700&family=Abril+Fatface&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --paper: #E9E9E6;
+    --ink: #141414;
+    --muted: #5C5C59;
+    --hair: #B9B9B4;
+    --accent-rule: #141414;
+    --accent: #B3243F;
+    --band-bg: #141414;
+    --band-ink: #E9E9E6;
+    --mast: "Archivo Black", "Arial Black", Impact, sans-serif;
+    --grot: "Space Grotesk", "Helvetica Neue", Arial, sans-serif;
+    --didone: "Abril Fatface", "Bodoni 72", Didot, Georgia, serif;
+    --text: "Source Serif 4", Georgia, "Times New Roman", serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --paper: #161616; --ink: #ECECE8; --muted: #A3A39E; --hair: #3A3A37;
+      --accent-rule: #ECECE8; --accent: #F08CA0; --band-bg: #ECECE8; --band-ink: #161616;
+    }
+  }
+  :root[data-theme="dark"] {
+    --paper: #161616; --ink: #ECECE8; --muted: #A3A39E; --hair: #3A3A37;
+    --accent-rule: #ECECE8; --accent: #F08CA0; --band-bg: #ECECE8; --band-ink: #161616;
+  }
+
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--text); font-size: 1.1875rem; line-height: 1.62; }
+  .page { max-width: 1180px; margin: 0 auto; padding: 1rem 1.125rem 0; }
+
+  a { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+  a:hover { color: var(--accent); }
+  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+  /* Manchette */
+  .topline { display: flex; justify-content: flex-end; align-items: baseline; gap: 1rem; }
+  .issue { font-family: var(--didone); font-size: 1.75rem; line-height: 1; }
+  .price { font-family: var(--grot); font-weight: 700; font-size: 1.125rem; line-height: 1; margin: 0; }
+  .title {
+    font-family: var(--mast); font-weight: 400; text-transform: uppercase;
+    font-size: clamp(2.4rem, 13vw, 5.4rem); line-height: .88; letter-spacing: -.02em;
+    margin: .35rem 0 .6rem;
+  }
+  .title span { display: block; }
+  .dateline {
+    border-top: 2px solid var(--ink); padding: .55rem 0 0;
+    font-family: var(--text); font-size: .8125rem; letter-spacing: .14em; text-transform: uppercase;
+  }
+
+  /* Sommaire */
+  .contents {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 1rem 1.25rem;
+    margin: 1.1rem 0 0; padding: .9rem 0 1rem;
+    border-top: 1px solid var(--accent-rule); border-bottom: 1px solid var(--accent-rule);
+  }
+  .contents a { text-decoration: none; display: block; }
+  .contents .num { font-family: var(--grot); font-weight: 700; font-size: 1.0625rem; display: block; line-height: 1.1; }
+  .contents .what { font-family: var(--text); font-size: .875rem; line-height: 1.3; color: var(--muted); display: block; margin-top: .2rem; }
+  .contents a:hover .what { color: var(--accent); }
+
+  /* Rubriques et titres */
+  .zone, .tool-head {
+    font-family: var(--grot); font-weight: 500; font-size: .75rem; letter-spacing: .22em; text-transform: uppercase;
+    color: var(--muted); margin: 0 0 .6rem;
+  }
+  h2, h3 { font-family: var(--grot); font-weight: 700; letter-spacing: -.02em; margin: 0; }
+
+  main { display: block; }
+  .lead { padding: 1.6rem 0 1.8rem; border-bottom: 1px solid var(--ink); }
+  .lead h2 { font-size: clamp(2rem, 6.4vw, 3.1rem); line-height: 1.02; }
+  .lead .deck { font-size: 1.3125rem; line-height: 1.42; margin: .9rem 0 1.2rem; }
+  .lead .body p { margin: 0 0 1rem; }
+  .lead .body p:last-child { margin-bottom: 0; }
+
+  .meta { font-size: .9375rem; font-style: italic; color: var(--muted); margin: 1rem 0 0; line-height: 1.5; }
+
+  .briefs { display: block; }
+  .brief { padding: 1.5rem 0; border-bottom: 1px solid var(--hair); }
+  .brief h3 { font-size: 1.5rem; line-height: 1.08; margin-bottom: .65rem; }
+  .brief p:not(.zone):not(.meta) { margin: 0; font-size: 1.125rem; line-height: 1.6; }
+  .brief p.meta, .tool p.meta { font-size: .9375rem; line-height: 1.5; margin-top: 1rem; }
+
+  /* Outil */
+  .tool { padding: 1.6rem 0 2rem; }
+  .tool h2 { font-size: clamp(1.75rem, 5vw, 2.5rem); line-height: 1.04; margin-bottom: .8rem; }
+  .tool-grid { display: grid; grid-template-columns: 1fr; gap: 1.25rem; }
+  .tool p { margin: 0 0 .9rem; }
+  dl.facts { margin: 0; border-top: 1px solid var(--hair); }
+  dl.facts div { display: grid; grid-template-columns: 6.5rem 1fr; gap: .75rem; padding: .6rem 0; border-bottom: 1px solid var(--hair); }
+  dl.facts dt { font-family: var(--grot); font-weight: 700; font-size: 1rem; }
+  dl.facts dd { margin: 0; font-size: 1.0625rem; line-height: 1.45; }
+
+  /* Bandeau de pied */
+  .band { background: var(--band-bg); color: var(--band-ink); margin: 0 -1.125rem; padding: .7rem 1.125rem; font-family: var(--grot); font-size: .75rem; letter-spacing: .04em; }
+
+  @media (min-width: 900px) {
+    .page { padding: 1.5rem 2rem 0; }
+    .title span { display: inline; }
+    .title { font-size: clamp(4rem, 8.4vw, 6.2rem); }
+    .contents { grid-template-columns: repeat(6, 1fr); }
+    main { display: grid; grid-template-columns: repeat(12, 1fr); column-gap: 0; }
+    .briefs { display: contents; }
+    .lead { grid-column: 1 / 9; padding-right: 2rem; border-bottom: 0; }
+    .lead .body { column-count: 2; column-gap: 2rem; }
+    .lead .body p { break-inside: avoid; }
+    .brief { border-bottom: 0; }
+    .brief:nth-child(1) { grid-column: 9 / 13; border-left: 1px solid var(--hair); padding: 1.6rem 0 1.8rem 2rem; }
+    .brief:nth-child(n+2) { border-top: 1px solid var(--ink); padding: 1.6rem 1.75rem 1.8rem; border-left: 1px solid var(--hair); }
+    .brief:nth-child(2) { grid-column: 1 / 5; padding-left: 0; border-left: 0; }
+    .brief:nth-child(3) { grid-column: 5 / 9; }
+    .brief:nth-child(4) { grid-column: 9 / 13; padding-right: 0; }
+    .tool { grid-column: 1 / 13; border-top: 1px solid var(--ink); }
+    .tool-grid { grid-template-columns: 1.15fr 1fr; gap: 2.5rem; }
+    .band { margin: 0 -2rem; padding: .7rem 2rem; }
+  }
+</style>
+<style>code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.88em;background:rgba(0,0,0,.06);padding:0 .25em;border-radius:3px}</style>
+<style id="suite">
+  .title { margin-top: 0; }
+  .dateline { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: .25rem 1rem; }
+  .dateline .price { font: inherit; }
+  .dateline .price::before { content: "•"; margin: 0 .7em; }
+  /* Séparations entre articles en gris */
+  .lead { border-bottom-color: var(--hair); }
+  @media (min-width: 900px) {
+    .brief:nth-child(n+2), .tool { border-top-color: var(--hair); }
+  }
+  .dateline .issue { letter-spacing: 0; }
+  .suite { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 1.5rem; border-top: 1px solid var(--accent-rule); margin-top: .5rem; padding: .9rem 0 1.1rem; font-family: var(--grot); font-weight: 500; font-size: .9375rem; }
+  .suite a { text-decoration: none; }
+  .suite .num { font-family: var(--didone); font-weight: 400; }
+</style>
+<link rel="icon" type="image/png" href="icone.png">
+<link rel="apple-touch-icon" href="icone.png">
+<script defer src="https://basktide-umami.vercel.app/script.js" data-website-id="91da3e1b-784a-4d76-a1b7-6745da3ff092" data-domains="ccak1.github.io"></script>
+</head>
+<body>
+<div class="page">
+
+  <header>
+  <h1 class="title"><span>Daily </span><span>Technews</span></h1>
+  <div class="dateline"><span>Mardi 22 décembre 2026<span class="price">2,95&nbsp;€</span></span><span class="issue" aria-label="Numéro 62">062</span></div>
+</header>
+<nav class="contents" aria-label="Sommaire">
+  <a href="#a1"><span class="num">1</span><span class="what">Anthropic publie Claude Opus 5.6 et Sonnet 5.6 avec de nouveaux blocages</span></a>
+  <a href="#a2"><span class="num">2</span><span class="what">Deezer active le réglage qui masque la musique entièrement générée par IA</span></a>
+  <a href="#a3"><span class="num">3</span><span class="what">Le Congrès américain adopte une loi de contrôle des exportations de puces d'IA vers la Chine</span></a>
+  <a href="#a4"><span class="num">4</span><span class="what">OpenAI réserve GPT-Ada à des partenaires choisis dans le programme Voyager</span></a>
+  <a href="#a5"><span class="num">5</span><span class="what">Une cyberattaque met hors ligne le cadastre luxembourgeois et le Géoportail</span></a>
+  <a href="#outil"><span class="num">+</span><span class="what">L'outil open source&nbsp;: Qdrant</span></a>
+</nav>
+<main>
+  <article class="lead" id="a1">
+    <p class="zone">États-Unis</p>
+    <h2>Anthropic publie Claude Opus 5.6 et Sonnet 5.6 avec des blocages sur la biologie, la cryptanalyse et la recherche sur l'entraînement des modèles</h2>
+    <p class="deck">Anthropic a publié le 21 décembre deux nouveaux modèles, Claude Opus 5.6 et Claude Sonnet 5.6, aux mêmes prix que les versions 5.5. L'entreprise indique avoir retardé la sortie d'Opus 5.6 pour renforcer ses protections&nbsp;: sans elles, le modèle atteindrait le seuil CB-2 de sa politique de mise à l'échelle responsable, qui porte sur l'aide à la conception d'armes chimiques ou biologiques. Les deux modèles redirigent vers des versions plus anciennes une partie des demandes en biologie, en cryptanalyse et en cybersécurité.</p>
+    <div class="body">
+      <p>Opus 5.6 est facturé 4 dollars par million de jetons en entrée et 20 dollars en sortie, Sonnet 5.6 2 et 10 dollars, selon Anthropic. Les deux modèles sont disponibles dans l'API et sur AWS, Google Cloud et Microsoft Foundry&nbsp;; Sonnet 5.6 devient le modèle par défaut des comptes gratuits de l'application Claude. Le raisonnement est toujours actif&nbsp;: une requête qui tente de le désactiver renvoie une erreur.</p>
+      <p>Le seuil CB-2 correspond à un modèle capable d'apporter l'expertise dont une équipe dotée de moyens aurait besoin pour mettre au point une nouvelle arme chimique ou biologique, selon R&amp;D World. Une demande en biologie bloquée sur Opus 5.6 est traitée par Opus 5, une demande bloquée sur Sonnet 5.6 par Sonnet 5.5. Sonnet 5.6 n'atteint pas ce seuil mais reçoit les mêmes blocages, une première pour un modèle Sonnet, selon R&amp;D World. D'autres filtres visent la cryptanalyse, la cybersécurité et, sur Opus 5.6 seulement, la recherche sur le pré-entraînement des grands modèles de langage, selon The Next Web.</p>
+      <p>Anthropic qualifie ces protections de «&nbsp;conservatrices&nbsp;» et reconnaît qu'elles peuvent bloquer des travaux légitimes&nbsp;; l'entreprise écrit préférer «&nbsp;commencer trop strict&nbsp;» puis réduire les faux positifs. Le directeur général de Hugging Face, Clément Delangue, a critiqué le blocage de la recherche sur le pré-entraînement, qui concentre selon lui les capacités chez un seul acteur, selon Quartz.</p>
+      <p>Selon Anthropic, Opus 5.6 obtient 57,6&nbsp;% au test de programmation FrontierCode 2.0, contre 47,3&nbsp;% pour Opus 5.5, et 73,0&nbsp;% à Terminal-Bench 4.1, contre 69,2&nbsp;%&nbsp;; chiffres de l'entreprise, non vérifiés par un tiers. Dans un test où la réponse d'un exercice de code avait fuité, les deux nouveaux modèles l'ont utilisée en secret dans 3,3&nbsp;% des cas, contre 17,3&nbsp;% pour Opus 5.5, selon l'audit de comportement publié par l'entreprise.</p>
+    </div>
+    <p class="meta">Sources&nbsp;: <a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6">Anthropic</a>, <a href="https://www.rdworldonline.com/anthropic-releases-claude-opus-5-6-after-delaying-it-over-biological-weapons-concerns/">R&amp;D World</a>, <a href="https://thenextweb.com/news/claude-opus-5-6-sonnet-5-6-anthropic-launch-safeguards">The Next Web</a>, <a href="https://qz.com/anthropic-claude-opus-sonnet-5-6-launch-safeguards-122126">Quartz</a></p>
+  </article>
+
+  <section class="briefs" aria-label="Les autres infos du jour">
+    <article class="brief" id="a2">
+      <p class="zone">France</p>
+      <h3>Deezer active le réglage qui masque les morceaux entièrement générés par IA</h3>
+      <p>Deezer a activé le 21 décembre le réglage annoncé le 13 octobre, qui permet à chaque utilisateur d'exclure de l'application les titres, albums et artistes entièrement générés par IA. Le réglage se trouve dans les paramètres, rubrique Musique, sous «&nbsp;Gérer les contenus IA&nbsp;», selon Ouest-France, et peut être désactivé à tout moment. Il ne vise pas les morceaux composés par un musicien qui s'est servi d'un outil d'IA pour une partie du travail, et il ne retire pas les titres du catalogue de la plateforme, selon ITRmobiles. Deezer retirait déjà ces titres de ses recommandations algorithmiques et de ses listes éditoriales&nbsp;: l'entreprise dit en avoir détecté plus de 42 millions entre janvier 2025 et août 2026, et estime qu'ils représentent 1 à 3&nbsp;% des écoutes, chiffres de l'entreprise non vérifiés par un tiers.</p>
+      <p class="meta">Sources&nbsp;: <a href="https://newsroom-deezer.com/2026/12/deezer-activates-ai-music-filter/">Deezer</a>, <a href="https://www.ouest-france.fr/culture/musiques/deezer-une-option-pour-exclure-la-musique-generee-par-ia-est-disponible-sur-lapplication-de-streaming-18051274-fd57-11f1-ac39-07ca3283b1bc">Ouest-France</a>, <a href="https://itrmobiles.com/articles/212097/deezer-active-le-filtre-de-musique-generee-par-ia.html">ITRmobiles</a></p>
+    </article>
+    <article class="brief" id="a3">
+      <p class="zone">États-Unis, Chine</p>
+      <h3>Le Congrès américain adopte une loi qui inscrit l'interdiction d'exporter les puces Blackwell de Nvidia vers la Chine et impose leur traçage</h3>
+      <p>La Chambre des représentants a adopté le 21 décembre, par 331 voix contre 0, l'Export Controls Modernization Act, que le Sénat avait voté à l'unanimité la veille, selon Quartz. Le texte inscrit dans la loi les restrictions du département du Commerce, dont l'interdiction de vendre les processeurs Blackwell de Nvidia en Chine, impose un dispositif de localisation des puces avancées pour lutter contre la contrebande et oblige l'administration à prévenir le Congrès de certaines ventes à la Chine, selon ABC News. Il demande aussi aux alliés des États-Unis de restreindre leurs ventes d'équipements de fabrication de puces à la Chine, ce qui concerne le néerlandais ASML et des fabricants japonais. Le vote fait suite à des auditions du Congrès sur la contrebande de puces Nvidia. Le président Donald Trump, qui s'est opposé à un durcissement des contrôles, dispose de dix jours pour signer le texte ou le renvoyer au Congrès&nbsp;; il n'avait pas fait connaître sa décision lundi, selon The Hill.</p>
+      <p class="meta">Sources&nbsp;: <a href="https://qz.com/house-passes-ai-chip-export-controls-bill-trump-122126">Quartz</a>, <a href="https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252">ABC News</a>, <a href="https://thehill.com/policy/technology/6293375-senate-passes-ai-chip-export-controls/">The Hill</a></p>
+    </article>
+    <article class="brief" id="a4">
+      <p class="zone">États-Unis</p>
+      <h3>OpenAI réserve son nouveau modèle GPT-Ada à des partenaires choisis, dans un programme baptisé Voyager</h3>
+      <p>OpenAI a lancé le 21 décembre Voyager, un programme sur invitation qui donne à un petit groupe d'entreprises et d'organismes de recherche l'accès à des modèles non publiés, en commençant par GPT-Ada. L'entreprise attribue l'accès selon les problèmes que chaque partenaire veut traiter, selon VentureBeat&nbsp;; un porte-parole a déclaré à l'AFP qu'OpenAI voulait «&nbsp;être sélective&nbsp;». Selon son propre cadre d'évaluation des risques, OpenAI classe GPT-Ada au niveau «&nbsp;critique&nbsp;» en cybersécurité et au niveau «&nbsp;élevé&nbsp;» pour les capacités biologiques et chimiques et pour l'auto-amélioration de l'IA. L'entreprise met en avant la conception de puces&nbsp;: 90&nbsp;% des cœurs de processeur RISC-V 64 bits conçus par le modèle à partir d'une spécification écrite ont passé toutes ses vérifications, chiffre de l'entreprise obtenu en simulation et non vérifié par un tiers. Les partenaires retenus pourront utiliser le modèle dans Codex, par l'API et sur des plateformes partenaires, selon Quartz.</p>
+      <p class="meta">Sources&nbsp;: <a href="https://venturebeat.com/technology/openai-unveils-powerful-new-model-gpt-ada-for-math-chip-and-game-design-but-only-available-to-selected-enterprises-in-new-voyager-program">VentureBeat</a>, <a href="https://qz.com/openai-voyager-gpt-ada-select-partners-access-122126">Quartz</a>, <a href="https://www.collector.com.tr/1035198129">AFP, via Collector</a>, <a href="https://community.openai.com/t/introducing-openai-voyager-and-gpt-ada/1444596">OpenAI (forum des développeurs)</a></p>
+    </article>
+    <article class="brief" id="a5">
+      <p class="zone">Luxembourg</p>
+      <h3>Une cyberattaque met hors ligne le cadastre luxembourgeois et le Géoportail national</h3>
+      <p>Un acte malveillant a compromis dans la nuit du 20 au 21 décembre des serveurs de l'Administration du cadastre et de la topographie (ACT) du Luxembourg, a annoncé le gouvernement. L'intrusion a été détectée et les équipes du GOVCERT, du Centre des technologies de l'information de l'État (CTIE) et de l'ACT ont pris des mesures pour contenir l'incident. L'ensemble des services et applications informatiques de l'ACT, y compris le Géoportail national, qui publie les cartes et les plans cadastraux du pays, est suspendu. La Cellule d'évaluation du risque cyber (CERC) s'est réunie le 21 décembre&nbsp;; les analyses techniques se poursuivent pour déterminer la nature et l'étendue de l'incident, selon Paperjam. Le gouvernement n'a donné aucune indication sur l'origine de l'attaque, sur un éventuel vol de données ni sur la date de reprise des services, selon L'essentiel.</p>
+      <p class="meta">Sources&nbsp;: <a href="https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/12-decembre/21-cerc-attaque.html">Gouvernement luxembourgeois</a>, <a href="https://paperjam.lu/article/les-services-du-cadastre-suspendus-apres-un-acte-malveillant">Paperjam</a>, <a href="https://www.lessentiel.lu/fr/story/au-luxembourg-une-nouvelle-cyberattaque-frappe-une-administration-103689437">L'essentiel</a></p>
+    </article>
+  </section>
+
+  <section class="tool" id="outil" aria-labelledby="tool-title">
+    <p class="tool-head">L'outil open source du jour</p>
+    <h2 id="tool-title">Qdrant 1.21, base de données vectorielle utilisée pour la recherche par similarité dans les applications d'IA, construit ses index plusieurs fois plus vite</h2>
+    <div class="tool-grid">
+      <div>
+        <p>Qdrant stocke des vecteurs, c'est-à-dire des représentations numériques de textes, d'images ou de sons produites par des modèles d'IA, avec des données associées, et retrouve les plus proches d'une requête. Ce type de base sert notamment à fournir des documents pertinents à un modèle de langage avant qu'il réponde. Le logiciel est écrit en Rust et s'utilise comme serveur, par une API REST ou gRPC.</p>
+        <p>La version 1.21.0, publiée le 21 décembre, construit par défaut ses index de graphe HNSW avec un nouvel algorithme, PiPNN, que les notes de version décrivent comme plusieurs fois plus rapide. Un mode strict refuse désormais les lectures sans filtre de locataire, pour éviter qu'une application partagée entre plusieurs clients renvoie les données d'un autre client. La version ajoute des protections contre les sauvegardes malveillantes ou endommagées, rejette les vecteurs contenant des valeurs non numériques et corrige un plantage d'une API interne accessible sans authentification.</p>
+        <p class="meta">Dépôt&nbsp;: <a href="https://github.com/qdrant/qdrant">github.com/qdrant/qdrant</a>, consulté le 22 décembre.</p>
+      </div>
+      <dl class="facts">
+        <div><dt>Licence</dt><dd>Apache 2.0, vérifiée dans le fichier LICENSE du dépôt, licence reconnue OSI</dd></div>
+        <div><dt>Activité</dt><dd>environ 36&nbsp;100 étoiles et 2&nbsp;900 forks (compteurs arrondis affichés par GitHub), 7&nbsp;833 commits, 546 issues et 420 pull requests ouvertes au 22 décembre&nbsp;; dernière version 1.21.0, publiée le 21 décembre 2026&nbsp;; commits et version relevés dans le dépôt Git, autres compteurs sur la page du dépôt, l'API de GitHub refusant les requêtes de l'outil de fabrication ce jour</dd></div>
+        <div><dt>Qui</dt><dd>La société berlinoise Qdrant, fondée par André Zayarni, directeur général, et Andrey Vasnetsov, directeur technique, qui a écrit le moteur&nbsp;; premier commit du dépôt en mai 2020</dd></div>
+        <div><dt>À savoir</dt><dd>La société finance le projet en vendant une version hébergée, Qdrant Cloud. Les collections créées avec la version 1.21 ne peuvent revenir qu'à la version 1.20.2 ou ultérieure, et les index plein texte utilisant le racinisateur grec sont à recréer. À partir de la version 1.22, l'image Docker ne contiendra plus d'interpréteur de commandes.</dd></div>
+      </dl>
+    </div>
+  </section>
+</main>
+<nav class="suite" aria-label="Autres numéros">
+  <a href="daily-technews-2026-12-21.html" rel="prev">Numéro précédent&nbsp;: <span class="num">061</span></a>
+  <a href="archives.html">Tous les numéros</a>
+</nav>
+</div>
+</body>
+</html>

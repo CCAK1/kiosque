@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daily Technews, édition du 23 décembre 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@500;700&family=Abril+Fatface&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --paper: #E9E9E6;
+    --ink: #141414;
+    --muted: #5C5C59;
+    --hair: #B9B9B4;
+    --accent-rule: #141414;
+    --accent: #B3243F;
+    --band-bg: #141414;
+    --band-ink: #E9E9E6;
+    --mast: "Archivo Black", "Arial Black", Impact, sans-serif;
+    --grot: "Space Grotesk", "Helvetica Neue", Arial, sans-serif;
+    --didone: "Abril Fatface", "Bodoni 72", Didot, Georgia, serif;
+    --text: "Source Serif 4", Georgia, "Times New Roman", serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --paper: #161616; --ink: #ECECE8; --muted: #A3A39E; --hair: #3A3A37;
+      --accent-rule: #ECECE8; --accent: #F08CA0; --band-bg: #ECECE8; --band-ink: #161616;
+    }
+  }
+  :root[data-theme="dark"] {
+    --paper: #161616; --ink: #ECECE8; --muted: #A3A39E; --hair: #3A3A37;
+    --accent-rule: #ECECE8; --accent: #F08CA0; --band-bg: #ECECE8; --band-ink: #161616;
+  }
+
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--text); font-size: 1.1875rem; line-height: 1.62; }
+  .page { max-width: 1180px; margin: 0 auto; padding: 1rem 1.125rem 0; }
+
+  a { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+  a:hover { color: var(--accent); }
+  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+  /* Manchette */
+  .topline { display: flex; justify-content: flex-end; align-items: baseline; gap: 1rem; }
+  .issue { font-family: var(--didone); font-size: 1.75rem; line-height: 1; }
+  .price { font-family: var(--grot); font-weight: 700; font-size: 1.125rem; line-height: 1; margin: 0; }
+  .title {
+    font-family: var(--mast); font-weight: 400; text-transform: uppercase;
+    font-size: clamp(2.4rem, 13vw, 5.4rem); line-height: .88; letter-spacing: -.02em;
+    margin: .35rem 0 .6rem;
+  }
+  .title span { display: block; }
+  .dateline {
+    border-top: 2px solid var(--ink); padding: .55rem 0 0;
+    font-family: var(--text); font-size: .8125rem; letter-spacing: .14em; text-transform: uppercase;
+  }
+
+  /* Sommaire */
+  .contents {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 1rem 1.25rem;
+    margin: 1.1rem 0 0; padding: .9rem 0 1rem;
+    border-top: 1px solid var(--accent-rule); border-bottom: 1px solid var(--accent-rule);
+  }
+  .contents a { text-decoration: none; display: block; }
+  .contents .num { font-family: var(--grot); font-weight: 700; font-size: 1.0625rem; display: block; line-height: 1.1; }
+  .contents .what { font-family: var(--text); font-size: .875rem; line-height: 1.3; color: var(--muted); display: block; margin-top: .2rem; }
+  .contents a:hover .what { color: var(--accent); }
+
+  /* Rubriques et titres */
+  .zone, .tool-head {
+    font-family: var(--grot); font-weight: 500; font-size: .75rem; letter-spacing: .22em; text-transform: uppercase;
+    color: var(--muted); margin: 0 0 .6rem;
+  }
+  h2, h3 { font-family: var(--grot); font-weight: 700; letter-spacing: -.02em; margin: 0; }
+
+  main { display: block; }
+  .lead { padding: 1.6rem 0 1.8rem; border-bottom: 1px solid var(--ink); }
+  .lead h2 { font-size: clamp(2rem, 6.4vw, 3.1rem); line-height: 1.02; }
+  .lead .deck { font-size: 1.3125rem; line-height: 1.42; margin: .9rem 0 1.2rem; }
+  .lead .body p { margin: 0 0 1rem; }
+  .lead .body p:last-child { margin-bottom: 0; }
+
+  .meta { font-size: .9375rem; font-style: italic; color: var(--muted); margin: 1rem 0 0; line-height: 1.5; }
+
+  .briefs { display: block; }
+  .brief { padding: 1.5rem 0; border-bottom: 1px solid var(--hair); }
+  .brief h3 { font-size: 1.5rem; line-height: 1.08; margin-bottom: .65rem; }
+  .brief p:not(.zone):not(.meta) { margin: 0; font-size: 1.125rem; line-height: 1.6; }
+  .brief p.meta, .tool p.meta { font-size: .9375rem; line-height: 1.5; margin-top: 1rem; }
+
+  /* Outil */
+  .tool { padding: 1.6rem 0 2rem; }
+  .tool h2 { font-size: clamp(1.75rem, 5vw, 2.5rem); line-height: 1.04; margin-bottom: .8rem; }
+  .tool-grid { display: grid; grid-template-columns: 1fr; gap: 1.25rem; }
+  .tool p { margin: 0 0 .9rem; }
+  dl.facts { margin: 0; border-top: 1px solid var(--hair); }
+  dl.facts div { display: grid; grid-template-columns: 6.5rem 1fr; gap: .75rem; padding: .6rem 0; border-bottom: 1px solid var(--hair); }
+  dl.facts dt { font-family: var(--grot); font-weight: 700; font-size: 1rem; }
+  dl.facts dd { margin: 0; font-size: 1.0625rem; line-height: 1.45; }
+
+  /* Bandeau de pied */
+  .band { background: var(--band-bg); color: var(--band-ink); margin: 0 -1.125rem; padding: .7rem 1.125rem; font-family: var(--grot); font-size: .75rem; letter-spacing: .04em; }
+
+  @media (min-width: 900px) {
+    .page { padding: 1.5rem 2rem 0; }
+    .title span { display: inline; }
+    .title { font-size: clamp(4rem, 8.4vw, 6.2rem); }
+    .contents { grid-template-columns: repeat(6, 1fr); }
+    main { display: grid; grid-template-columns: repeat(12, 1fr); column-gap: 0; }
+    .briefs { display: contents; }
+    .lead { grid-column: 1 / 9; padding-right: 2rem; border-bottom: 0; }
+    .lead .body { column-count: 2; column-gap: 2rem; }
+    .lead .body p { break-inside: avoid; }
+    .brief { border-bottom: 0; }
+    .brief:nth-child(1) { grid-column: 9 / 13; border-left: 1px solid var(--hair); padding: 1.6rem 0 1.8rem 2rem; }
+    .brief:nth-child(n+2) { border-top: 1px solid var(--ink); padding: 1.6rem 1.75rem 1.8rem; border-left: 1px solid var(--hair); }
+    .brief:nth-child(2) { grid-column: 1 / 5; padding-left: 0; border-left: 0; }
+    .brief:nth-child(3) { grid-column: 5 / 9; }
+    .brief:nth-child(4) { grid-column: 9 / 13; padding-right: 0; }
+    .tool { grid-column: 1 / 13; border-top: 1px solid var(--ink); }
+    .tool-grid { grid-template-columns: 1.15fr 1fr; gap: 2.5rem; }
+    .band { margin: 0 -2rem; padding: .7rem 2rem; }
+  }
+</style>
+<style>code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.88em;background:rgba(0,0,0,.06);padding:0 .25em;border-radius:3px}</style>
+<style id="suite">
+  .title { margin-top: 0; }
+  .dateline { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: .25rem 1rem; }
+  .dateline .price { font: inherit; }
+  .dateline .price::before { content: "•"; margin: 0 .7em; }
+  /* Séparations entre articles en gris */
+  .lead { border-bottom-color: var(--hair); }
+  @media (min-width: 900px) {
+    .brief:nth-child(n+2), .tool { border-top-color: var(--hair); }
+  }
+  .dateline .issue { letter-spacing: 0; }
+  .suite { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 1.5rem; border-top: 1px solid var(--accent-rule); margin-top: .5rem; padding: .9rem 0 1.1rem; font-family: var(--grot); font-weight: 500; font-size: .9375rem; }
+  .suite a { text-decoration: none; }
+  .suite .num { font-family: var(--didone); font-weight: 400; }
+</style>
+<link rel="icon" type="image/png" href="icone.png">
+<link rel="apple-touch-icon" href="icone.png">
+<script defer src="https://basktide-umami.vercel.app/script.js" data-website-id="91da3e1b-784a-4d76-a1b7-6745da3ff092" data-domains="ccak1.github.io"></script>
+</head>
+<body>
+<div class="page">
+
+  <header>
+  <h1 class="title"><span>Daily </span><span>Technews</span></h1>
+  <div class="dateline"><span>Mercredi 23 décembre 2026<span class="price">2,28&nbsp;€</span></span><span class="issue" aria-label="Numéro 63">063</span></div>
+</header>
+<nav class="contents" aria-label="Sommaire">
+  <a href="#a1"><span class="num">1</span><span class="what">Ivanti coupe son service cloud de gestion informatique après une attaque menée avec des outils d'IA</span></a>
+  <a href="#a2"><span class="num">2</span><span class="what">La Commission de la carte de presse confirme le vol des données de 156&nbsp;839 comptes</span></a>
+  <a href="#a3"><span class="num">3</span><span class="what">OpenAI réserve GPT-6.2 Cyber, son modèle de recherche de failles, à des équipes choisies</span></a>
+  <a href="#a4"><span class="num">4</span><span class="what">Moonshot AI lance Kimi K3.2 Flash, optimisé pour les puces de Huawei et d'Alibaba</span></a>
+  <a href="#a5"><span class="num">5</span><span class="what">L'Italie enquête sur les changements imposés aux abonnés de Gemini et du Game Pass</span></a>
+  <a href="#outil"><span class="num">+</span><span class="what">L'outil open source&nbsp;: Samba</span></a>
+</nav>
+<main>
+  <article class="lead" id="a1">
+    <p class="zone">Sécurité</p>
+    <h2>Ivanti coupe tout son service cloud de gestion informatique après une attaque menée avec des outils d'IA</h2>
+    <p class="deck">L'éditeur américain Ivanti a suspendu le 20 décembre l'ensemble des services de sa plateforme cloud de gestion des services informatiques (ITSM), utilisée par les entreprises pour traiter leurs tickets de support et automatiser des tâches d'administration. Des attaquants ont eu accès à une base qui contenait des identifiants confiés à la plateforme par les clients. Ivanti décrit une attaque automatisée conduite avec des outils d'IA, dont au moins un, ARTEX, et ne donne pas de date de rétablissement.</p>
+    <div class="body">
+      <p>Ivanti a observé une première activité suspecte le 17 décembre dans un seul environnement, son centre de données de Washington, selon heise. Le 20 décembre, des connexions suspectes sont apparues dans d'autres environnements, d'abord depuis Hong Kong, la Chine continentale et Singapour. L'éditeur a alors arrêté tous les services de la plateforme, après avoir coupé à titre préventif son VPN et l'accès des utilisateurs anonymes, selon heise. Ivanti écarte une bascule vers ses sites de secours en raison de la nature de l'attaque, et les clients ne peuvent pas récupérer de copie de leurs tickets en cours, selon The Register.</p>
+      <p>Selon Ivanti, l'attaque a détourné des fonctions légitimes de la plateforme, et l'éditeur ne pense pas qu'une faille inconnue, dite «&nbsp;zero-day&nbsp;», ait été exploitée&nbsp;; l'enquête se poursuit. Ivanti a prévenu «&nbsp;une poignée&nbsp;» de clients dont les données ont pu être touchées, sans donner de chiffre, et indique avoir reçu des signalements d'utilisation des identifiants volés dans un nombre limité d'environnements clients.</p>
+      <p>Microsoft suit cette activité sous le nom de Storm-3429 et estime que les attaquants ont automatisé leurs opérations avec un «&nbsp;cadre offensif agentique&nbsp;», selon The Register. Avec les identifiants d'applications volés, ils ont interrogé Microsoft Graph, fouillé des boîtes de messagerie et installé des accès persistants dans les annuaires Entra ID des clients, sans connexion interactive d'un utilisateur.</p>
+      <p>Ivanti demande à ses clients de changer sans attendre tous les identifiants et secrets enregistrés dans la plateforme, en commençant par la messagerie, les outils de collaboration et la gestion des identités, et conseille de bloquer le trafic venant de Chine, de Hong Kong et de Singapour. Les clients qui hébergent eux-mêmes le logiciel doivent désactiver l'accès des utilisateurs anonymes. L'éditeur affirme que l'infrastructure et le code de ce service cloud sont séparés de ses autres produits.</p>
+    </div>
+    <p class="meta">Sources&nbsp;: <a href="https://hub.ivanti.com/s/article/Ivanti-IT-Service-Management-Security-Incident?language=en_US">Ivanti</a>, <a href="https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108">The Register</a>, <a href="https://www.heise.de/news/Ivanti-stoppt-IT-Service-Management-Cloud-nach-Cybervorfall-11568976.html">heise</a>, <a href="https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/">BleepingComputer</a></p>
+  </article>
+
+  <section class="briefs" aria-label="Les autres infos du jour">
+    <article class="brief" id="a2">
+      <p class="zone">France</p>
+      <h3>La Commission de la carte de presse confirme le vol des données personnelles de 156&nbsp;839 comptes de journalistes</h3>
+      <p>La Commission de la carte d'identité des journalistes professionnels (CCIJP), qui délivre la carte de presse en France, a confirmé le 22 décembre une cyberattaque suivie d'un vol de données. Elle indique avoir été informée le 21 décembre&nbsp;; la veille, la base avait été mise en vente sur un forum, selon Next. Sont touchés les 156&nbsp;839 comptes de la plateforme, titulaires de la carte ou non, retraités compris&nbsp;: identité, coordonnées personnelles et photographies, ainsi que l'identité et les coordonnées professionnelles des titulaires de comptes employeurs. Les données bancaires ne sont pas concernées, selon la CCIJP. Un profil piraté a permis d'exploiter une faille donnant accès aux informations d'autres comptes&nbsp;; la Commission a porté plainte, prévenu la CNIL, et le parquet de Paris a ouvert une enquête. D'après l'analyse du site FrenchBreaches citée par heise, la base remonte à 1945 et contient des pseudonymes, que des journalistes travaillant sur le crime organisé ou l'extrémisme utilisent pour se protéger. Reporters sans frontières a vérifié l'authenticité d'une partie des données, selon heise.</p>
+      <p class="meta">Sources&nbsp;: <a href="https://ccijp.fr/la-commission-de-la-carte-de-presse-victime-dune-cyberattaque-ayant-entraine-le-vol-de-donnees-personnelles/">CCIJP</a>, <a href="https://next.ink/275111/cyberattaques-en-serie-contre-des-medias-et-la-commission-de-la-carte-de-presse/">Next</a>, <a href="https://www.heise.de/news/Doxxing-fast-aller-Journalisten-Frankreichs-zurueck-bis-1945-11570119.html">heise</a></p>
+    </article>
+    <article class="brief" id="a3">
+      <p class="zone">États-Unis</p>
+      <h3>OpenAI réserve à des équipes de sécurité choisies GPT-6.2 Cyber, un modèle qui enchaîne des failles et corrige des micrologiciels sans code source</h3>
+      <p>OpenAI a présenté le 21 décembre GPT-6.2 Cyber, une variante de GPT-6.2 Astra spécialisée en cybersécurité, ouverte aux seuls clients du programme Daybreak Red, réservé aux organisations autorisées à faire de la sécurité offensive (tests d'intrusion, développement d'exploits de démonstration). Selon OpenAI, le modèle analyse des programmes compilés et des micrologiciels sans leur code source, construit parfois ses propres émulateurs pour les faire tourner et vérifie ses correctifs sur l'appareil. Dans le micrologiciel d'un équipement de sécurité réseau dont le fabricant n'est pas nommé, il a enchaîné six failles donnant à un attaquant distant les droits administrateur sans identifiants, selon l'entreprise. Au test ExploitBench Plus, qui mesure la capacité à exploiter 52 failles déjà connues du moteur JavaScript de Chrome, GPT-6.2 Cyber réussit 43 cas, contre 33 pour Gemini Titanium de Google et 19 pour Claude Mythos 5.2 d'Anthropic, selon heise&nbsp;; chiffres de l'entreprise, non vérifiés par un tiers. OpenAI réduit aussi les refus en cybersécurité de plusieurs autres modèles pour les membres de ses programmes Daybreak, selon The Register.</p>
+      <p class="meta">Sources&nbsp;: <a href="https://openai.com/index/introducing-gpt-6-2-cyber/">OpenAI</a>, <a href="https://www.theregister.com/security/2026/12/21/gpt-62-cyber-is-really-good-at-make-me-root-exploit-chains/5318047">The Register</a>, <a href="https://www.heise.de/news/OpenAI-GPT-6-2-Cyber-findet-und-schliesst-Luecken-auch-ohne-Quellcode-11569329.html">heise</a></p>
+    </article>
+    <article class="brief" id="a4">
+      <p class="zone">Chine</p>
+      <h3>Moonshot AI lance Kimi K3.2 Flash, un modèle à un million de jetons de contexte optimisé pour les puces de Huawei et d'Alibaba</h3>
+      <p>La société chinoise Moonshot AI a lancé le 22 décembre Kimi K3.2 Flash, premier modèle de sa gamme Flash, présenté comme plus rapide et moins coûteux que son modèle principal K3.1 Pro. Le modèle accepte des images et des vidéos et lit jusqu'à un million de jetons de contexte. Moonshot indique l'avoir optimisé pour l'inférence sur les puces Ascend 950DT de Huawei et Zhenwu M890 de T-Head, filiale d'Alibaba, sans perte de qualité selon l'entreprise. Le tarif annoncé est de 0,30 dollar par million de jetons en entrée et 1,20 dollar en sortie, contre 2 et 10 dollars pour K3.1 Pro, selon Next. Moonshot reconnaît un écart de performance avec K3.1 Pro et avec les modèles les plus avancés de ses concurrents, et signale que le modèle peut explorer des fichiers hors du périmètre de sa tâche&nbsp;; elle recommande de restreindre ses permissions. Le modèle est disponible dans les applications Kimi&nbsp;; l'API et les poids du modèle sont annoncés pour les prochaines semaines, selon TechNode.</p>
+      <p class="meta">Sources&nbsp;: <a href="https://kimi.ai/blog/kimi-k3-2-flash">Moonshot AI</a>, <a href="https://technode.com/2026/12/22/moonshot-ai-launches-kimi-k3-2-flash-with-support-for-huawei-and-alibaba-chips/">TechNode</a>, <a href="https://next.ink/brief-article/kimi-k3-2-flash-moins-puissant-mais-beaucoup-moins-cher/">Next</a></p>
+    </article>
+    <article class="brief" id="a5">
+      <p class="zone">Italie</p>
+      <h3>L'autorité italienne de la concurrence enquête sur les changements imposés aux abonnés de Gemini et du Xbox Game Pass</h3>
+      <p>L'Autorité italienne de la concurrence et du marché (AGCM) a ouvert le 21 décembre deux enquêtes, l'une visant Google pour ses abonnements aux services d'IA comprenant Gemini, l'autre Microsoft pour le Xbox Game Pass. L'AGCM reproche à Google une information sur les limites d'utilisation qu'elle juge incomplète et peu claire, et un nouveau calcul de ces limites fondé sur les ressources informatiques consommées par chaque requête, introduit selon elle sans préavis suffisant ni possibilité claire de résilier ou de garder les conditions d'origine. Chez Microsoft, l'autorité examine la limitation du nombre d'heures de jeu en streaming par Xbox Cloud Gaming, jusque-là illimité&nbsp;: 15, 10 ou 5 heures par mois selon la formule depuis novembre, avec des heures supplémentaires payantes, selon The Register. C'est la première fois que l'AGCM applique l'article 135-vicies semel du Code de la consommation italien, qui encadre la modification des contenus et services numériques. Aucune infraction n'est établie à ce stade, précise Next.</p>
+      <p class="meta">Sources&nbsp;: <a href="https://en.agcm.it/en/media/press-releases/2026/12/PS13224-PS13238">AGCM</a>, <a href="https://www.theregister.com/saas/2026/12/22/italy-probes-google-and-microsoft-over-moving-subscription-goalposts/5318161">The Register</a>, <a href="https://next.ink/brief-article/litalie-sattaque-aux-modifications-unilaterales-des-abonnements-de-google-et-microsoft/">Next</a></p>
+    </article>
+  </section>
+
+  <section class="tool" id="outil" aria-labelledby="tool-title">
+    <p class="tool-head">L'outil open source du jour</p>
+    <h2 id="tool-title">Samba, le serveur de fichiers et de domaine compatible Windows, corrige une faille notée 9,8 sur 10 qui livrait des mots de passe à des inconnus</h2>
+    <div class="tool-grid">
+      <div>
+        <p>Samba permet à des serveurs Linux et Unix de partager des fichiers et des imprimantes avec des postes Windows par le protocole SMB, et de servir de contrôleur de domaine Active Directory, l'annuaire qui gère les comptes et les droits d'un réseau d'entreprise. Le logiciel est aussi intégré à de nombreux serveurs de stockage en réseau.</p>
+        <p>Les versions correctives 4.25.4, 4.24.11 et 4.23.15 corrigent la faille CVE-2026-125632, notée 9,8 sur 10, qui touche toutes les versions depuis la 3.4.0. Selon l'avis de l'équipe Samba, une requête du service svcctl renvoyait jusqu'à 8 Kio de mémoire du serveur à un client anonyme&nbsp;; des attaquants s'en sont servis pour obtenir des empreintes de mots de passe, le mot de passe machine d'un contrôleur de domaine et des clés de session SMB. Les identifiants volés avant la mise à jour restent valables&nbsp;: l'avis recommande de les changer, et de changer deux fois le mot de passe du compte krbtgt dans un domaine Active Directory. heise a détaillé la faille le 22 décembre.</p>
+        <p class="meta">Dépôt&nbsp;: <a href="https://github.com/samba-team/samba">github.com/samba-team/samba</a>, consulté le 23 décembre.</p>
+      </div>
+      <dl class="facts">
+        <div><dt>Licence</dt><dd>GNU GPL version 3, vérifiée dans le fichier COPYING du dépôt, licence reconnue OSI</dd></div>
+        <div><dt>Activité</dt><dd>1&nbsp;167 étoiles, 492 forks et 144&nbsp;145 commits au 23 décembre sur le miroir GitHub&nbsp;; dernières versions 4.25.4, 4.24.11 et 4.23.15, l'étiquette 4.23.15 datée du 16 décembre 2026&nbsp;; dernier commit le 22 décembre. Les compteurs d'issues et de pull requests de GitHub ne s'appliquent pas&nbsp;: le développement passe par GitLab et les bogues par le Bugzilla du projet</dd></div>
+        <div><dt>Qui</dt><dd>L'équipe Samba, projet communautaire lancé par l'Australien Andrew Tridgell&nbsp;; premier commit du dépôt en mai 1996. Le correctif de cette faille est signé Volker Lendecke, de la société allemande SerNet, et l'équipe Samba</dd></div>
+        <div><dt>À savoir</dt><dd>Dans les versions 4.16.0 et ultérieures, le service svcctl ne peut pas être désactivé. Le réglage «&nbsp;restrict anonymous = 2&nbsp;» bloque l'attaque anonyme mais pas celle d'un utilisateur disposant d'un compte, et certains clients anciens en dépendent. L'avis crédite une dizaine de découvreurs indépendants, dont OpenAI et un chercheur d'Ada Logics ayant travaillé avec Claude d'Anthropic.</dd></div>
+      </dl>
+    </div>
+  </section>
+</main>
+<nav class="suite" aria-label="Autres numéros">
+  <a href="daily-technews-2026-12-22.html" rel="prev">Numéro précédent&nbsp;: <span class="num">062</span></a>
+  <a href="archives.html">Tous les numéros</a>
+</nav>
+</div>
+</body>
+</html>

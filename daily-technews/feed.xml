@@ -5,10 +5,99 @@
   <id>https://ccak1.github.io/kiosque/daily-technews/</id>
   <link rel="self" type="application/atom+xml" href="https://ccak1.github.io/kiosque/daily-technews/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/?utm_source=rss"/>
-  <updated>2026-12-22T07:00:00+01:00</updated>
+  <updated>2026-12-23T07:00:00+01:00</updated>
   <author><name>Cyril Caritey</name></author>
   <icon>https://ccak1.github.io/kiosque/daily-technews/icone.png</icon>
   <logo>https://ccak1.github.io/kiosque/daily-technews/icone.png</logo>
+  <entry>
+    <author><name>Cyril Caritey</name></author>
+    <title>Ivanti coupe tout son service cloud de gestion informatique après une attaque menée avec des outils d&#39;IA</title>
+    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-23.html#a1</id>
+    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-23.html?a=1&amp;utm_source=rss#a1"/>
+    <published>2026-12-23T07:00:00+01:00</published>
+    <updated>2026-12-23T07:00:00+01:00</updated>
+    <category term="Sécurité"/>
+    <content type="html">
+&lt;p&gt;&lt;strong&gt;L&#39;éditeur américain Ivanti a suspendu le 20 décembre l&#39;ensemble des services de sa plateforme cloud de gestion des services informatiques (ITSM), utilisée par les entreprises pour traiter leurs tickets de support et automatiser des tâches d&#39;administration. Des attaquants ont eu accès à une base qui contenait des identifiants confiés à la plateforme par les clients. Ivanti décrit une attaque automatisée conduite avec des outils d&#39;IA, dont au moins un, ARTEX, et ne donne pas de date de rétablissement.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Ivanti a observé une première activité suspecte le 17 décembre dans un seul environnement, son centre de données de Washington, selon heise. Le 20 décembre, des connexions suspectes sont apparues dans d&#39;autres environnements, d&#39;abord depuis Hong Kong, la Chine continentale et Singapour. L&#39;éditeur a alors arrêté tous les services de la plateforme, après avoir coupé à titre préventif son VPN et l&#39;accès des utilisateurs anonymes, selon heise. Ivanti écarte une bascule vers ses sites de secours en raison de la nature de l&#39;attaque, et les clients ne peuvent pas récupérer de copie de leurs tickets en cours, selon The Register.&lt;/p&gt;
+&lt;p&gt;Selon Ivanti, l&#39;attaque a détourné des fonctions légitimes de la plateforme, et l&#39;éditeur ne pense pas qu&#39;une faille inconnue, dite «&amp;nbsp;zero-day&amp;nbsp;», ait été exploitée&amp;nbsp;; l&#39;enquête se poursuit. Ivanti a prévenu «&amp;nbsp;une poignée&amp;nbsp;» de clients dont les données ont pu être touchées, sans donner de chiffre, et indique avoir reçu des signalements d&#39;utilisation des identifiants volés dans un nombre limité d&#39;environnements clients.&lt;/p&gt;
+&lt;p&gt;Microsoft suit cette activité sous le nom de Storm-3429 et estime que les attaquants ont automatisé leurs opérations avec un «&amp;nbsp;cadre offensif agentique&amp;nbsp;», selon The Register. Avec les identifiants d&#39;applications volés, ils ont interrogé Microsoft Graph, fouillé des boîtes de messagerie et installé des accès persistants dans les annuaires Entra ID des clients, sans connexion interactive d&#39;un utilisateur.&lt;/p&gt;
+&lt;p&gt;Ivanti demande à ses clients de changer sans attendre tous les identifiants et secrets enregistrés dans la plateforme, en commençant par la messagerie, les outils de collaboration et la gestion des identités, et conseille de bloquer le trafic venant de Chine, de Hong Kong et de Singapour. Les clients qui hébergent eux-mêmes le logiciel doivent désactiver l&#39;accès des utilisateurs anonymes. L&#39;éditeur affirme que l&#39;infrastructure et le code de ce service cloud sont séparés de ses autres produits.&lt;/p&gt;
+&lt;p&gt;Sources&amp;nbsp;: &lt;a href=&#34;https://hub.ivanti.com/s/article/Ivanti-IT-Service-Management-Security-Incident?language=en_US&#34;&gt;Ivanti&lt;/a&gt;, &lt;a href=&#34;https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108&#34;&gt;The Register&lt;/a&gt;, &lt;a href=&#34;https://www.heise.de/news/Ivanti-stoppt-IT-Service-Management-Cloud-nach-Cybervorfall-11568976.html&#34;&gt;heise&lt;/a&gt;, &lt;a href=&#34;https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/&#34;&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-23.html?a=1&amp;amp;utm_source=rss#a1&#34;&gt;Daily Technews n° 063, mercredi 23 décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <author><name>Cyril Caritey</name></author>
+    <title>La Commission de la carte de presse confirme le vol des données personnelles de 156 839 comptes de journalistes</title>
+    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-23.html#a2</id>
+    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-23.html?a=2&amp;utm_source=rss#a2"/>
+    <published>2026-12-23T06:59:59+01:00</published>
+    <updated>2026-12-23T06:59:59+01:00</updated>
+    <category term="France"/>
+    <content type="html">
+&lt;p&gt;La Commission de la carte d&#39;identité des journalistes professionnels (CCIJP), qui délivre la carte de presse en France, a confirmé le 22 décembre une cyberattaque suivie d&#39;un vol de données. Elle indique avoir été informée le 21 décembre&amp;nbsp;; la veille, la base avait été mise en vente sur un forum, selon Next. Sont touchés les 156&amp;nbsp;839 comptes de la plateforme, titulaires de la carte ou non, retraités compris&amp;nbsp;: identité, coordonnées personnelles et photographies, ainsi que l&#39;identité et les coordonnées professionnelles des titulaires de comptes employeurs. Les données bancaires ne sont pas concernées, selon la CCIJP. Un profil piraté a permis d&#39;exploiter une faille donnant accès aux informations d&#39;autres comptes&amp;nbsp;; la Commission a porté plainte, prévenu la CNIL, et le parquet de Paris a ouvert une enquête. D&#39;après l&#39;analyse du site FrenchBreaches citée par heise, la base remonte à 1945 et contient des pseudonymes, que des journalistes travaillant sur le crime organisé ou l&#39;extrémisme utilisent pour se protéger. Reporters sans frontières a vérifié l&#39;authenticité d&#39;une partie des données, selon heise.&lt;/p&gt;
+&lt;p&gt;Sources&amp;nbsp;: &lt;a href=&#34;https://ccijp.fr/la-commission-de-la-carte-de-presse-victime-dune-cyberattaque-ayant-entraine-le-vol-de-donnees-personnelles/&#34;&gt;CCIJP&lt;/a&gt;, &lt;a href=&#34;https://next.ink/275111/cyberattaques-en-serie-contre-des-medias-et-la-commission-de-la-carte-de-presse/&#34;&gt;Next&lt;/a&gt;, &lt;a href=&#34;https://www.heise.de/news/Doxxing-fast-aller-Journalisten-Frankreichs-zurueck-bis-1945-11570119.html&#34;&gt;heise&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-23.html?a=2&amp;amp;utm_source=rss#a2&#34;&gt;Daily Technews n° 063, mercredi 23 décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <author><name>Cyril Caritey</name></author>
+    <title>OpenAI réserve à des équipes de sécurité choisies GPT-6.2 Cyber, un modèle qui enchaîne des failles et corrige des micrologiciels sans code source</title>
+    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-23.html#a3</id>
+    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-23.html?a=3&amp;utm_source=rss#a3"/>
+    <published>2026-12-23T06:59:58+01:00</published>
+    <updated>2026-12-23T06:59:58+01:00</updated>
+    <category term="États-Unis"/>
+    <content type="html">
+&lt;p&gt;OpenAI a présenté le 21 décembre GPT-6.2 Cyber, une variante de GPT-6.2 Astra spécialisée en cybersécurité, ouverte aux seuls clients du programme Daybreak Red, réservé aux organisations autorisées à faire de la sécurité offensive (tests d&#39;intrusion, développement d&#39;exploits de démonstration). Selon OpenAI, le modèle analyse des programmes compilés et des micrologiciels sans leur code source, construit parfois ses propres émulateurs pour les faire tourner et vérifie ses correctifs sur l&#39;appareil. Dans le micrologiciel d&#39;un équipement de sécurité réseau dont le fabricant n&#39;est pas nommé, il a enchaîné six failles donnant à un attaquant distant les droits administrateur sans identifiants, selon l&#39;entreprise. Au test ExploitBench Plus, qui mesure la capacité à exploiter 52 failles déjà connues du moteur JavaScript de Chrome, GPT-6.2 Cyber réussit 43 cas, contre 33 pour Gemini Titanium de Google et 19 pour Claude Mythos 5.2 d&#39;Anthropic, selon heise&amp;nbsp;; chiffres de l&#39;entreprise, non vérifiés par un tiers. OpenAI réduit aussi les refus en cybersécurité de plusieurs autres modèles pour les membres de ses programmes Daybreak, selon The Register.&lt;/p&gt;
+&lt;p&gt;Sources&amp;nbsp;: &lt;a href=&#34;https://openai.com/index/introducing-gpt-6-2-cyber/&#34;&gt;OpenAI&lt;/a&gt;, &lt;a href=&#34;https://www.theregister.com/security/2026/12/21/gpt-62-cyber-is-really-good-at-make-me-root-exploit-chains/5318047&#34;&gt;The Register&lt;/a&gt;, &lt;a href=&#34;https://www.heise.de/news/OpenAI-GPT-6-2-Cyber-findet-und-schliesst-Luecken-auch-ohne-Quellcode-11569329.html&#34;&gt;heise&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-23.html?a=3&amp;amp;utm_source=rss#a3&#34;&gt;Daily Technews n° 063, mercredi 23 décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <author><name>Cyril Caritey</name></author>
+    <title>Moonshot AI lance Kimi K3.2 Flash, un modèle à un million de jetons de contexte optimisé pour les puces de Huawei et d&#39;Alibaba</title>
+    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-23.html#a4</id>
+    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-23.html?a=4&amp;utm_source=rss#a4"/>
+    <published>2026-12-23T06:59:57+01:00</published>
+    <updated>2026-12-23T06:59:57+01:00</updated>
+    <category term="Chine"/>
+    <content type="html">
+&lt;p&gt;La société chinoise Moonshot AI a lancé le 22 décembre Kimi K3.2 Flash, premier modèle de sa gamme Flash, présenté comme plus rapide et moins coûteux que son modèle principal K3.1 Pro. Le modèle accepte des images et des vidéos et lit jusqu&#39;à un million de jetons de contexte. Moonshot indique l&#39;avoir optimisé pour l&#39;inférence sur les puces Ascend 950DT de Huawei et Zhenwu M890 de T-Head, filiale d&#39;Alibaba, sans perte de qualité selon l&#39;entreprise. Le tarif annoncé est de 0,30 dollar par million de jetons en entrée et 1,20 dollar en sortie, contre 2 et 10 dollars pour K3.1 Pro, selon Next. Moonshot reconnaît un écart de performance avec K3.1 Pro et avec les modèles les plus avancés de ses concurrents, et signale que le modèle peut explorer des fichiers hors du périmètre de sa tâche&amp;nbsp;; elle recommande de restreindre ses permissions. Le modèle est disponible dans les applications Kimi&amp;nbsp;; l&#39;API et les poids du modèle sont annoncés pour les prochaines semaines, selon TechNode.&lt;/p&gt;
+&lt;p&gt;Sources&amp;nbsp;: &lt;a href=&#34;https://kimi.ai/blog/kimi-k3-2-flash&#34;&gt;Moonshot AI&lt;/a&gt;, &lt;a href=&#34;https://technode.com/2026/12/22/moonshot-ai-launches-kimi-k3-2-flash-with-support-for-huawei-and-alibaba-chips/&#34;&gt;TechNode&lt;/a&gt;, &lt;a href=&#34;https://next.ink/brief-article/kimi-k3-2-flash-moins-puissant-mais-beaucoup-moins-cher/&#34;&gt;Next&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-23.html?a=4&amp;amp;utm_source=rss#a4&#34;&gt;Daily Technews n° 063, mercredi 23 décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <author><name>Cyril Caritey</name></author>
+    <title>L&#39;autorité italienne de la concurrence enquête sur les changements imposés aux abonnés de Gemini et du Xbox Game Pass</title>
+    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-23.html#a5</id>
+    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-23.html?a=5&amp;utm_source=rss#a5"/>
+    <published>2026-12-23T06:59:56+01:00</published>
+    <updated>2026-12-23T06:59:56+01:00</updated>
+    <category term="Italie"/>
+    <content type="html">
+&lt;p&gt;L&#39;Autorité italienne de la concurrence et du marché (AGCM) a ouvert le 21 décembre deux enquêtes, l&#39;une visant Google pour ses abonnements aux services d&#39;IA comprenant Gemini, l&#39;autre Microsoft pour le Xbox Game Pass. L&#39;AGCM reproche à Google une information sur les limites d&#39;utilisation qu&#39;elle juge incomplète et peu claire, et un nouveau calcul de ces limites fondé sur les ressources informatiques consommées par chaque requête, introduit selon elle sans préavis suffisant ni possibilité claire de résilier ou de garder les conditions d&#39;origine. Chez Microsoft, l&#39;autorité examine la limitation du nombre d&#39;heures de jeu en streaming par Xbox Cloud Gaming, jusque-là illimité&amp;nbsp;: 15, 10 ou 5 heures par mois selon la formule depuis novembre, avec des heures supplémentaires payantes, selon The Register. C&#39;est la première fois que l&#39;AGCM applique l&#39;article 135-vicies semel du Code de la consommation italien, qui encadre la modification des contenus et services numériques. Aucune infraction n&#39;est établie à ce stade, précise Next.&lt;/p&gt;
+&lt;p&gt;Sources&amp;nbsp;: &lt;a href=&#34;https://en.agcm.it/en/media/press-releases/2026/12/PS13224-PS13238&#34;&gt;AGCM&lt;/a&gt;, &lt;a href=&#34;https://www.theregister.com/saas/2026/12/22/italy-probes-google-and-microsoft-over-moving-subscription-goalposts/5318161&#34;&gt;The Register&lt;/a&gt;, &lt;a href=&#34;https://next.ink/brief-article/litalie-sattaque-aux-modifications-unilaterales-des-abonnements-de-google-et-microsoft/&#34;&gt;Next&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-23.html?a=5&amp;amp;utm_source=rss#a5&#34;&gt;Daily Technews n° 063, mercredi 23 décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <author><name>Cyril Caritey</name></author>
+    <title>L&#39;outil open source du jour : Samba, le serveur de fichiers et de domaine compatible Windows, corrige une faille notée 9,8 sur 10 qui livrait des mots de passe à des inconnus</title>
+    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-23.html#outil</id>
+    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-23.html?outil&amp;utm_source=rss#outil"/>
+    <published>2026-12-23T06:59:55+01:00</published>
+    <updated>2026-12-23T06:59:55+01:00</updated>
+    <category term="L&#39;outil open source du jour"/>
+    <content type="html">
+&lt;p&gt;Samba permet à des serveurs Linux et Unix de partager des fichiers et des imprimantes avec des postes Windows par le protocole SMB, et de servir de contrôleur de domaine Active Directory, l&#39;annuaire qui gère les comptes et les droits d&#39;un réseau d&#39;entreprise. Le logiciel est aussi intégré à de nombreux serveurs de stockage en réseau.&lt;/p&gt;
+&lt;p&gt;Les versions correctives 4.25.4, 4.24.11 et 4.23.15 corrigent la faille CVE-2026-125632, notée 9,8 sur 10, qui touche toutes les versions depuis la 3.4.0. Selon l&#39;avis de l&#39;équipe Samba, une requête du service svcctl renvoyait jusqu&#39;à 8 Kio de mémoire du serveur à un client anonyme&amp;nbsp;; des attaquants s&#39;en sont servis pour obtenir des empreintes de mots de passe, le mot de passe machine d&#39;un contrôleur de domaine et des clés de session SMB. Les identifiants volés avant la mise à jour restent valables&amp;nbsp;: l&#39;avis recommande de les changer, et de changer deux fois le mot de passe du compte krbtgt dans un domaine Active Directory. heise a détaillé la faille le 22 décembre.&lt;/p&gt;
+&lt;p&gt;Dépôt&amp;nbsp;: &lt;a href=&#34;https://github.com/samba-team/samba&#34;&gt;github.com/samba-team/samba&lt;/a&gt;, consulté le 23 décembre.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Licence&lt;/strong&gt;&amp;nbsp;: GNU GPL version 3, vérifiée dans le fichier COPYING du dépôt, licence reconnue OSI&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Activité&lt;/strong&gt;&amp;nbsp;: 1&amp;nbsp;167 étoiles, 492 forks et 144&amp;nbsp;145 commits au 23 décembre sur le miroir GitHub&amp;nbsp;; dernières versions 4.25.4, 4.24.11 et 4.23.15, l&#39;étiquette 4.23.15 datée du 16 décembre 2026&amp;nbsp;; dernier commit le 22 décembre. Les compteurs d&#39;issues et de pull requests de GitHub ne s&#39;appliquent pas&amp;nbsp;: le développement passe par GitLab et les bogues par le Bugzilla du projet&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Qui&lt;/strong&gt;&amp;nbsp;: L&#39;équipe Samba, projet communautaire lancé par l&#39;Australien Andrew Tridgell&amp;nbsp;; premier commit du dépôt en mai 1996. Le correctif de cette faille est signé Volker Lendecke, de la société allemande SerNet, et l&#39;équipe Samba&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;À savoir&lt;/strong&gt;&amp;nbsp;: Dans les versions 4.16.0 et ultérieures, le service svcctl ne peut pas être désactivé. Le réglage «&amp;nbsp;restrict anonymous = 2&amp;nbsp;» bloque l&#39;attaque anonyme mais pas celle d&#39;un utilisateur disposant d&#39;un compte, et certains clients anciens en dépendent. L&#39;avis crédite une dizaine de découvreurs indépendants, dont OpenAI et un chercheur d&#39;Ada Logics ayant travaillé avec Claude d&#39;Anthropic.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-23.html?outil&amp;amp;utm_source=rss#outil&#34;&gt;Daily Technews n° 063, mercredi 23 décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <author><name>Cyril Caritey</name></author>
     <title>Anthropic publie Claude Opus 5.6 et Sonnet 5.6 avec des blocages sur la biologie, la cryptanalyse et la recherche sur l&#39;entraînement des modèles</title>
@@ -783,94 +872,5 @@
 &lt;li&gt;&lt;strong&gt;À savoir&lt;/strong&gt;&amp;nbsp;: Projet à ses débuts&amp;nbsp;: selon heise, la configuration et les interfaces peuvent encore changer. La compilation demande Go 1.26 et un compilateur C. Selon heise, PG Proxy ne relit pas sa configuration à chaud, contrairement à PgBouncer, et ne gère pas encore la connexion TLS directe de PostgreSQL 17&amp;nbsp;; les répliques peuvent renvoyer des données en retard sur la base principale. L&#39;authentification interne de Datadog n&#39;est pas incluse dans le code publié.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-10.html?outil&amp;amp;utm_source=rss#outil&#34;&gt;Daily Technews n° 054, jeudi 10 décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <author><name>Cyril Caritey</name></author>
-    <title>Anthropic interdit d&#39;utiliser ses modèles Claude pour mettre au point des attaques contre la cryptographie la plus répandue</title>
-    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-09.html#a1</id>
-    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-09.html?a=1&amp;utm_source=rss#a1"/>
-    <published>2026-12-09T07:00:00+01:00</published>
-    <updated>2026-12-09T07:00:00+01:00</updated>
-    <category term="États-Unis"/>
-    <content type="html">
-&lt;p&gt;&lt;strong&gt;Anthropic a modifié le 8 décembre sa politique d&#39;utilisation. Il est désormais interdit d&#39;utiliser ses modèles Claude pour développer des méthodes nouvelles ou améliorées permettant de casser la cryptographie largement utilisée, ou pour résoudre les problèmes mathématiques sur lesquels repose sa sécurité. Selon l&#39;entreprise, des protections techniques qui appliquent cette règle sont actives sur les modèles Claude Opus 5.5, Fable 5.2 et Mythos 5.2.&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Selon la note publiée par Anthropic, l&#39;interdiction vise les recherches destinées à casser les algorithmes normalisés, leurs remplaçants post-quantiques et la conception des protocoles de communication sécurisés. Elle s&#39;applique à tous les clients, y compris ceux du Cyber Verification Program, le programme de l&#39;entreprise réservé aux chercheurs en sécurité. Restent permis, selon la même note, l&#39;ajout de chiffrement dans une application, la recherche de bogues dans du code de cryptographie et la correction de défauts comme des suites de chiffrement obsolètes ou des graines aléatoires trop faibles. Selon The Register, la nouvelle règle prolonge une interdiction déjà en place de compromettre des ordinateurs ou des réseaux sans autorisation.&lt;/p&gt;
-&lt;p&gt;Anthropic écrit que ces protections peuvent bloquer des travaux légitimes, dont la conception de nouveaux procédés cryptographiques et des recherches en théorie des nombres et en théorie de la complexité. L&#39;entreprise estime que moins de 0,006&amp;nbsp;% des sessions sur Opus seront touchées, chiffre qu&#39;elle fournit sans vérification par un tiers. Elle ne décrit pas de procédure d&#39;exception&amp;nbsp;; les blocages injustifiés peuvent être signalés par la commande /feedback de Claude Code.&lt;/p&gt;
-&lt;p&gt;Le 5 décembre, Anthropic et OpenAI avaient publié une déclaration commune. Les deux entreprises y indiquent que leurs chercheurs ont trouvé séparément, en testant des modèles non publiés, des faiblesses dans une partie de la cryptographie qui protège internet, situées dans les mathématiques sous-jacentes et non dans des logiciels. Elles ne nomment pas les algorithmes concernés, écartent une menace immédiate et précisent que les normes post-quantiques du NIST, l&#39;institut américain de normalisation, ne sont pas touchées. Elles annonçaient avancer au premier semestre 2027 leur propre passage à la cryptographie post-quantique et ajouter à leurs modèles des protections contre l&#39;aide à de nouvelles attaques.&lt;/p&gt;
-&lt;p&gt;Selon The Register, Brad Smith, président de Microsoft, a demandé le 8 décembre dans un billet des «&amp;nbsp;limites claires&amp;nbsp;» au déploiement par des acteurs privés d&#39;applications d&#39;IA conçues pour casser le chiffrement. Le chercheur en sécurité Lukasz Olejnik, cité par le même site, estime que cette politique «&amp;nbsp;achète au mieux un délai bref et largement symbolique&amp;nbsp;» et peut gêner les chercheurs indépendants. OpenAI et Google n&#39;ont pas répondu à The Register, qui leur demandait s&#39;ils prévoyaient des restrictions semblables.&lt;/p&gt;
-&lt;p&gt;Sources&amp;nbsp;: &lt;a href=&#34;https://claude.com/changelog/cyber-safeguards-cryptanalysis&#34;&gt;Anthropic (note du 8 décembre)&lt;/a&gt;, &lt;a href=&#34;https://www.anthropic.com/news/joint-statement-cryptography&#34;&gt;Anthropic et OpenAI (déclaration commune)&lt;/a&gt;, &lt;a href=&#34;https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/&#34;&gt;TechCrunch&lt;/a&gt;, &lt;a href=&#34;https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/&#34;&gt;BleepingComputer&lt;/a&gt;, &lt;a href=&#34;https://www.theregister.com/ai-and-ml/2026/12/08/anthropic-forbids-claude-from-being-used-to-conjure-hostile-math/5315434&#34;&gt;The Register&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-09.html?a=1&amp;amp;utm_source=rss#a1&#34;&gt;Daily Technews n° 053, mercredi 9 décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <author><name>Cyril Caritey</name></author>
-    <title>La Commission européenne désigne AWS et Microsoft Azure contrôleurs d&#39;accès, premiers services de cloud soumis au règlement sur les marchés numériques</title>
-    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-09.html#a2</id>
-    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-09.html?a=2&amp;utm_source=rss#a2"/>
-    <published>2026-12-09T06:59:59+01:00</published>
-    <updated>2026-12-09T06:59:59+01:00</updated>
-    <category term="UE"/>
-    <content type="html">
-&lt;p&gt;La Commission européenne a désigné le 8 décembre Amazon Web Services (AWS) et Microsoft Azure comme contrôleurs d&#39;accès au titre du règlement sur les marchés numériques (DMA), une première pour des services d&#39;informatique en nuage. Aucun des deux n&#39;atteint les seuils chiffrés du règlement&amp;nbsp;: la Commission a retenu la voie qualitative, qui lui permet de prendre en compte d&#39;autres critères, au terme de deux enquêtes ouvertes le 18 novembre 2025. Selon Silicon Republic, elle invoque la position de tête des deux services en Europe depuis près de vingt ans et la difficulté pour les clients de changer de fournisseur. Amazon et Microsoft ont six mois pour mettre AWS et Azure en conformité&amp;nbsp;; la Commission n&#39;a pas précisé les changements attendus. Une troisième enquête, toujours en cours, examine si les obligations actuelles du règlement suffisent pour le secteur du cloud. Selon The Register, AWS juge la décision «&amp;nbsp;erronée en fait et en droit&amp;nbsp;» et annonce un recours devant la justice de l&#39;Union&amp;nbsp;; Microsoft reproche à la Commission d&#39;ignorer Google Cloud, qui n&#39;est pas désigné.&lt;/p&gt;
-&lt;p&gt;Sources&amp;nbsp;: &lt;a href=&#34;https://digital-markets-act.ec.europa.eu/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act-2026-12-08_en&#34;&gt;Commission européenne&lt;/a&gt;, &lt;a href=&#34;https://www.theregister.com/paas-and-iaas/2026/12/08/brussels-slaps-aws-and-azure-with-cloud-gatekeeper-status/5315268&#34;&gt;The Register&lt;/a&gt;, &lt;a href=&#34;https://www.siliconrepublic.com/enterprise/aws-azure-face-strict-rules-as-eus-first-cloud-gatekeepers&#34;&gt;Silicon Republic&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-09.html?a=2&amp;amp;utm_source=rss#a2&#34;&gt;Daily Technews n° 053, mercredi 9 décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <author><name>Cyril Caritey</name></author>
-    <title>Hyundai Card déclare la fuite probable des données personnelles d&#39;environ 800 000 commerçants par une page de son site consultable sans connexion</title>
-    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-09.html#a3</id>
-    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-09.html?a=3&amp;utm_source=rss#a3"/>
-    <published>2026-12-09T06:59:58+01:00</published>
-    <updated>2026-12-09T06:59:58+01:00</updated>
-    <category term="Corée du Sud"/>
-    <content type="html">
-&lt;p&gt;La société sud-coréenne de cartes de paiement Hyundai Card a annoncé le 8 décembre la fuite présumée d&#39;environ 800&amp;nbsp;000 fiches de données personnelles de gérants de commerces affiliés, selon SBS et BizWatch. En examinant ses journaux de connexion, l&#39;entreprise a constaté le 6 décembre vers midi un volume anormal de requêtes sur une page de son site qui affiche le taux de points accordé par chaque commerce et qui se consulte sans connexion. Outre le nom, l&#39;adresse et le téléphone du commerce, déjà publics, ont pu fuiter le nom du gérant, ses numéros de téléphone mobile et fixe, son adresse personnelle, son adresse électronique et son numéro de compte bancaire chiffré. Hyundai Card dit que les numéros d&#39;enregistrement des résidents et les données de paiement par carte n&#39;ont pas été consultés et qu&#39;aucun préjudice secondaire n&#39;a été constaté. L&#39;entreprise a bloqué l&#39;adresse IP à l&#39;origine des requêtes et celle du serveur mandataire utilisé pour contourner ses contrôles, a déclaré l&#39;incident aux autorités le 8 décembre et prévoit de prévenir chaque gérant par courriel et par SMS et d&#39;indemniser les pertes financières. Selon le Seoul Shinmun, l&#39;enquête est confiée à la police de la province du Gyeonggi-Nord.&lt;/p&gt;
-&lt;p&gt;Sources&amp;nbsp;: &lt;a href=&#34;https://news.sbs.co.kr/news/endPage.do?news_id=N1008883580&#34;&gt;SBS&lt;/a&gt;, &lt;a href=&#34;https://news.bizwatch.co.kr/article/finance/2026/12/09/0007&#34;&gt;BizWatch&lt;/a&gt;, &lt;a href=&#34;https://seoul.co.kr/news/society/2026/12/09/20261209002003&#34;&gt;Seoul Shinmun&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-09.html?a=3&amp;amp;utm_source=rss#a3&#34;&gt;Daily Technews n° 053, mercredi 9 décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <author><name>Cyril Caritey</name></author>
-    <title>Une faille du noyau Linux présente depuis 2017 permet à un utilisateur sans privilège de détourner les connexions TCP destinées à un autre service</title>
-    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-09.html#a4</id>
-    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-09.html?a=4&amp;utm_source=rss#a4"/>
-    <published>2026-12-09T06:59:57+01:00</published>
-    <updated>2026-12-09T06:59:57+01:00</updated>
-    <category term="Open source"/>
-    <content type="html">
-&lt;p&gt;Le chercheur en sécurité Juan Agustin Niccolini a publié le 7 décembre sur la liste de diffusion oss-security la description d&#39;une vulnérabilité du noyau Linux, CVE-2026-143532, qui permet à un utilisateur, à un processus ou à une application en bac à sable sans privilège de prendre un port TCP déjà utilisé par un autre utilisateur. Selon Tproger, l&#39;erreur vient d&#39;une optimisation ajoutée dans la version 4.11 du noyau, publiée en 2017, qui saute la vérification des conflits de ports pour certains sockets. L&#39;attaque suppose que le service visé écoute sur toutes les adresses IPv4 (0.0.0.0) sans écouter aussi en IPv6 sur le même port&amp;nbsp;; l&#39;attaquant reçoit alors les nouvelles connexions destinées à ce service, qui continue de tourner. Selon The Register, qui donne un score de gravité CVSS de 7,8 sur 10, le chercheur dit avoir trouvé la faille avec l&#39;aide d&#39;une IA et n&#39;avoir constaté aucune exploitation. Le correctif est entré dans la version de développement 7.4-rc4, puis dans les versions stables 6.1.194, 6.6.164, 6.12.121, 6.18.67 et 7.3.8 publiées le 6 décembre. Selon le chercheur, il n&#39;existe pas de parade générale sans effets de bord et il recommande de mettre à jour le noyau.&lt;/p&gt;
-&lt;p&gt;Sources&amp;nbsp;: &lt;a href=&#34;https://www.openwall.com/lists/oss-security/2026/12/07/3&#34;&gt;oss-security&lt;/a&gt;, &lt;a href=&#34;https://www.theregister.com/security/2026/12/08/nine-year-old-linux-kernel-bug-could-let-attackers-snoop-hijack-network-traffic/5315371&#34;&gt;The Register&lt;/a&gt;, &lt;a href=&#34;https://tproger.ru/news/uyazvimost-v-yadre-linux-pozvolyaet-perehvatyvat-chuzhie-tcp-porty&#34;&gt;Tproger&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-09.html?a=4&amp;amp;utm_source=rss#a4&#34;&gt;Daily Technews n° 053, mercredi 9 décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <author><name>Cyril Caritey</name></author>
-    <title>Le Royaume-Uni fixe au 26 mai 2027 l&#39;interdiction des réseaux sociaux aux moins de 16 ans et y inclut Discord et Pinterest</title>
-    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-09.html#a5</id>
-    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-09.html?a=5&amp;utm_source=rss#a5"/>
-    <published>2026-12-09T06:59:56+01:00</published>
-    <updated>2026-12-09T06:59:56+01:00</updated>
-    <category term="Royaume-Uni"/>
-    <content type="html">
-&lt;p&gt;Le gouvernement britannique a annoncé le 7 décembre que l&#39;âge minimum pour détenir un compte sur un réseau social passera à 16 ans le 26 mai 2027&amp;nbsp;; le règlement correspondant a été déposé au Parlement le 8 décembre. Sont visés les services où l&#39;on voit les contenus d&#39;autres utilisateurs et qui proposent un fil sans fin, ou des fonctions incitatives (mentions «&amp;nbsp;j&#39;aime&amp;nbsp;» visibles, contenus éphémères, algorithmes de recommandation) associées à des échanges entre utilisateurs. Le gouvernement cite comme probablement concernés YouTube, X, Facebook, Instagram, Snapchat, TikTok, Reddit, Threads et Twitch, et pour la première fois Discord et Pinterest&amp;nbsp;; les messageries, les jeux en ligne, l&#39;éducation, la santé et la musique en flux sont exemptés, avec Duolingo, Strava, Spotify et Lego Play pour exemples. Les plus grands services doivent se signaler à l&#39;Ofcom, le régulateur des communications, avant le 29 avril 2027, et l&#39;Ofcom publiera la liste des grands services concernés d&#39;ici le 7 mai. Les amendes peuvent atteindre 18 millions de livres ou 10&amp;nbsp;% du chiffre d&#39;affaires mondial, le montant le plus élevé étant retenu. Selon The Register, l&#39;Ofcom a validé en octobre quatre méthodes de vérification de l&#39;âge&amp;nbsp;: comparaison d&#39;un selfie avec une pièce d&#39;identité, contrôle par la banque, services d&#39;identité numérique et estimation de l&#39;âge à partir du visage.&lt;/p&gt;
-&lt;p&gt;Sources&amp;nbsp;: &lt;a href=&#34;https://www.gov.uk/government/news/childhood-first-government-raises-social-media-age-to-16-from-may-2027&#34;&gt;GOV.UK&lt;/a&gt;, &lt;a href=&#34;https://www.theregister.com/public-sector/2026/12/08/uk-gives-social-media-giants-until-may-26-to-boot-out-under-16s/5315248&#34;&gt;The Register&lt;/a&gt;, &lt;a href=&#34;https://thenextweb.com/news/uk-under-16-social-media-ban-2027&#34;&gt;The Next Web&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-09.html?a=5&amp;amp;utm_source=rss#a5&#34;&gt;Daily Technews n° 053, mercredi 9 décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <author><name>Cyril Caritey</name></author>
-    <title>L&#39;outil open source du jour : MFlashKV, le code de MiniMax qui fait lire et écrire les accélérateurs d&#39;IA directement sur des disques SSD</title>
-    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-09.html#outil</id>
-    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-09.html?outil&amp;utm_source=rss#outil"/>
-    <published>2026-12-09T06:59:55+01:00</published>
-    <updated>2026-12-09T06:59:55+01:00</updated>
-    <category term="L&#39;outil open source du jour"/>
-    <content type="html">
-&lt;p&gt;MFlashKV est une bibliothèque en C++ qui permet à des programmes exécutés sur un processeur graphique Nvidia ou sur un accélérateur Ascend 950 de Huawei de lire et d&#39;écrire des blocs de 4 Kio sur un disque SSD NVMe. Un module du noyau Linux, installé sur la machine qui héberge le disque, prend le contrôle exclusif du contrôleur NVMe et met ses files de commandes à la disposition de l&#39;accélérateur à travers le réseau (RoCEv2 pour Nvidia, UDMA pour Ascend).&lt;/p&gt;
-&lt;p&gt;Selon TechNode, l&#39;entreprise chinoise MiniMax s&#39;en sert pour son modèle M4 afin de garder sur SSD le cache clé-valeur, la mémoire de travail du modèle pour les longs contextes, au lieu de le conserver entier dans la mémoire HBM des accélérateurs. Dans un test qui rejoue 768 sessions simultanées, MiniMax annonce 99,3&amp;nbsp;% du débit d&#39;une configuration tout en HBM et le même temps médian de 14,2 millisecondes par jeton produit&amp;nbsp;; chiffres de l&#39;entreprise, non vérifiés par un tiers. Le code a été publié le 6 décembre 2026 avec l&#39;article technique qui décrit le système.&lt;/p&gt;
-&lt;p&gt;Dépôt&amp;nbsp;: &lt;a href=&#34;https://github.com/MiniMax-AI/MFlashKV&#34;&gt;github.com/MiniMax-AI/MFlashKV&lt;/a&gt;, consulté le 9 décembre.&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Licence&lt;/strong&gt;&amp;nbsp;: MIT, vérifiée dans le fichier LICENSE du dépôt, licence reconnue OSI&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Activité&lt;/strong&gt;&amp;nbsp;: 2&amp;nbsp;143 étoiles, 175 forks, 5 commits, 5 issues et 3 pull requests ouvertes au 9 décembre, aucune version publiée&amp;nbsp;; commits relevés dans le dépôt Git, autres compteurs relevés par des services tiers, l&#39;API de GitHub refusant les requêtes de l&#39;outil de fabrication ce jour&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Qui&lt;/strong&gt;&amp;nbsp;: MiniMax, entreprise chinoise d&#39;IA, titulaire des droits selon le fichier de licence&amp;nbsp;; tous les commits datent du 6 décembre 2026&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;À savoir&lt;/strong&gt;&amp;nbsp;: Côté Nvidia, il faut un processeur graphique de génération Hopper ou plus récent et une carte réseau compatible avec la bibliothèque DOCA GPUNetIO&amp;nbsp;; côté Huawei, un Ascend 950. Pendant l&#39;utilisation, Linux perd l&#39;accès au SSD et à ses systèmes de fichiers, et une écriture écrase le bloc visé&amp;nbsp;: la documentation demande un disque dédié. Le dépôt fournit l&#39;accès aux blocs du disque, pas d&#39;intégration prête à l&#39;emploi dans un moteur d&#39;inférence. Projet publié par une seule entreprise, sans version numérotée.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-09.html?outil&amp;amp;utm_source=rss#outil&#34;&gt;Daily Technews n° 053, mercredi 9 décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

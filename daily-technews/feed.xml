@@ -5,10 +5,99 @@
   <id>https://ccak1.github.io/kiosque/daily-technews/</id>
   <link rel="self" type="application/atom+xml" href="https://ccak1.github.io/kiosque/daily-technews/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/?utm_source=rss"/>
-  <updated>2026-12-24T07:00:00+01:00</updated>
+  <updated>2026-12-25T07:00:00+01:00</updated>
   <author><name>Cyril Caritey</name></author>
   <icon>https://ccak1.github.io/kiosque/daily-technews/icone.png</icon>
   <logo>https://ccak1.github.io/kiosque/daily-technews/icone.png</logo>
+  <entry>
+    <author><name>Cyril Caritey</name></author>
+    <title>Un tribunal d&#39;Amsterdam interdit à Meta de vendre ses lunettes connectées aux Pays-Bas et d&#39;utiliser les images des résidents néerlandais</title>
+    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-25.html#a1</id>
+    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-25.html?a=1&amp;utm_source=rss#a1"/>
+    <published>2026-12-25T07:00:00+01:00</published>
+    <updated>2026-12-25T07:00:00+01:00</updated>
+    <category term="Pays-Bas"/>
+    <content type="html">
+&lt;p&gt;&lt;strong&gt;Le tribunal d&#39;Amsterdam a ordonné le 24 décembre à Meta de cesser immédiatement la vente aux Pays-Bas de ses lunettes équipées d&#39;une fonction d&#39;enregistrement. La décision, rendue en référé, interdit aussi à l&#39;entreprise de traiter les enregistrements de personnes résidant aux Pays-Bas, y compris pour entraîner des modèles d&#39;IA. Meta annonce faire appel.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;L&#39;action a été engagée en octobre par l&#39;association de consommateurs Consumentenbond et par les fondations Offlimits et The Firewall, selon Reuters et Heise. Le tribunal fixe une astreinte de 100&amp;nbsp;000 euros par jour de non-respect à partir du 18 janvier 2027, plafonnée à 10 millions d&#39;euros. La décision ne vaut que pour les Pays-Bas. Le fabricant des montures, Luxottica, n&#39;est pas visé&amp;nbsp;: selon Heise, le tribunal estime que les plaignants n&#39;ont pas suffisamment établi la faute qui lui serait reprochée.&lt;/p&gt;
+&lt;p&gt;Selon Heise, le tribunal retient que Meta Ireland est responsable du traitement des images captées par les lunettes et que ce traitement enfreint le RGPD, notamment le principe de protection des données dès la conception et par défaut. Les personnes filmées n&#39;ont en général pas donné de consentement valable, et Meta n&#39;a invoqué aucune base légale, selon le compte rendu de Heise.&lt;/p&gt;
+&lt;p&gt;Le tribunal juge suffisamment plausible que les lunettes servent à filmer d&#39;autres personnes à leur insu, selon TechCrunch. Il cite des cas de centaines de femmes filmées en secret dont les images ont circulé dans des groupes Telegram de plus de 30&amp;nbsp;000 membres. Selon Reuters, il estime que la conception discrète des lunettes et un voyant d&#39;enregistrement pas assez fiable facilitent ces enregistrements.&lt;/p&gt;
+&lt;p&gt;Meta soutenait que les acheteurs sont responsables de l&#39;usage qu&#39;ils font des lunettes et qu&#39;une interdiction de vente serait disproportionnée&amp;nbsp;; le tribunal a rejeté le premier argument. Un porte-parole de Meta a déclaré à TechCrunch que la décision repose sur une «&amp;nbsp;évaluation erronée&amp;nbsp;». Le litige peut encore être tranché sur le fond.&lt;/p&gt;
+&lt;p&gt;Sources&amp;nbsp;: &lt;a href=&#34;https://www.koreaherald.com/article/10980135&#34;&gt;Reuters (via The Korea Herald)&lt;/a&gt;, &lt;a href=&#34;https://www.heise.de/news/Niederlande-Verkaufsverbot-fuer-Meta-Brillen-Verarbeitungsverbot-fuer-Bilddaten-11571571.html&#34;&gt;Heise&lt;/a&gt;, &lt;a href=&#34;https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/&#34;&gt;TechCrunch&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-25.html?a=1&amp;amp;utm_source=rss#a1&#34;&gt;Daily Technews n° 065, vendredi 25 décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <author><name>Cyril Caritey</name></author>
+    <title>L&#39;administration australienne coupe une partie de ses services en ligne pendant les fêtes pour réduire le risque de cyberattaque</title>
+    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-25.html#a2</id>
+    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-25.html?a=2&amp;utm_source=rss#a2"/>
+    <published>2026-12-25T06:59:59+01:00</published>
+    <updated>2026-12-25T06:59:59+01:00</updated>
+    <category term="Australie"/>
+    <content type="html">
+&lt;p&gt;Plusieurs administrations fédérales australiennes ont suspendu des services en ligne à partir du 23 décembre, sur avis de l&#39;Australian Signals Directorate (ASD), l&#39;agence chargée de la cybersécurité. Le régulateur des sociétés ASIC a fermé ses registres, portails et services de transaction du 23 décembre à 17 heures jusqu&#39;au 4 janvier à 9 heures&amp;nbsp;; il indique qu&#39;il ne poursuivra pas les retards de déclaration causés par l&#39;interruption, selon Bloomberg. Le fisc (ATO) coupe certains services du 24 décembre au 4 janvier, dont le registre des entreprises, et affirme que ses systèmes n&#39;ont subi aucune intrusion. Le Trésor, le ministère des Finances et celui de l&#39;Emploi ont suspendu d&#39;autres portails. Les administrations invoquent la baisse des effectifs pendant les congés. Selon SBS, la directrice de l&#39;ASD, Abigail Bradshaw, a présenté le 22 décembre au cabinet national 1&amp;nbsp;089 signalements d&#39;incidents entre le 1er juillet et le 21 décembre, contre 639 sur la même période un an plus tôt.&lt;/p&gt;
+&lt;p&gt;Sources&amp;nbsp;: &lt;a href=&#34;https://sbs.com.au/news/article/government-services-to-go-offline-over-christmas-amid-heightened-cyber-attack-risk/qvylkmb56&#34;&gt;SBS News&lt;/a&gt;, &lt;a href=&#34;https://www.thestar.com.my/tech/tech-news/2026/12/23/australia-suspends-several-web-services-to-reduce-cyber-risk&#34;&gt;Bloomberg (via The Star)&lt;/a&gt;, &lt;a href=&#34;https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/&#34;&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-25.html?a=2&amp;amp;utm_source=rss#a2&#34;&gt;Daily Technews n° 065, vendredi 25 décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <author><name>Cyril Caritey</name></author>
+    <title>KFC Japon signale une intrusion chez un prestataire d&#39;analyse de données qui expose jusqu&#39;à 17,45 millions de membres de son application</title>
+    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-25.html#a3</id>
+    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-25.html?a=3&amp;utm_source=rss#a3"/>
+    <published>2026-12-25T06:59:58+01:00</published>
+    <updated>2026-12-25T06:59:58+01:00</updated>
+    <category term="Japon"/>
+    <content type="html">
+&lt;p&gt;Nippon KFC, qui exploite les restaurants KFC au Japon, a annoncé le 23 décembre qu&#39;un service d&#39;analyse de données dans le cloud, opéré par un prestataire extérieur, avait subi un accès non autorisé le 18 décembre, selon ITmedia et NHK. Une extraction de données personnelles de clients a été constatée le 19 décembre. Les informations concernées sont les noms, numéros de téléphone, dates de naissance, numéros de membre, ainsi que les numéros et codes PIN des cartes prépayées KFC&amp;nbsp;; pour une partie des clients s&#39;ajoutent l&#39;adresse électronique et les identifiants des programmes de fidélité Ponta et V. Le chiffre de 17,45 millions correspond à l&#39;ensemble des membres de l&#39;application inclus dans l&#39;enquête, pas au nombre de personnes dont les données ont été volées, qui n&#39;est pas établi, selon ITmedia. L&#39;entreprise indique ne détenir ni numéros de carte bancaire ni mots de passe. Elle a suspendu certaines fonctions des cartes prépayées et enquête sur des données de salariés qui pourraient aussi être touchées.&lt;/p&gt;
+&lt;p&gt;Sources&amp;nbsp;: &lt;a href=&#34;https://news.web.nhk/newsweb/na/nd-20261223de96521&#34;&gt;NHK&lt;/a&gt;, &lt;a href=&#34;https://www.itmedia.co.jp/news/article/2612/24/2000004360/&#34;&gt;ITmedia&lt;/a&gt;, &lt;a href=&#34;https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/&#34;&gt;BleepingComputer&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-25.html?a=3&amp;amp;utm_source=rss#a3&#34;&gt;Daily Technews n° 065, vendredi 25 décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <author><name>Cyril Caritey</name></author>
+    <title>Verne, Pony.ai et Uber préparent des essais de robotaxis à Berlin à partir du printemps 2027</title>
+    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-25.html#a4</id>
+    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-25.html?a=4&amp;utm_source=rss#a4"/>
+    <published>2026-12-25T06:59:57+01:00</published>
+    <updated>2026-12-25T06:59:57+01:00</updated>
+    <category term="Allemagne"/>
+    <content type="html">
+&lt;p&gt;La société croate Verne, le chinois Pony.ai et Uber ont annoncé le 23 décembre, avec le Sénat de Berlin, des essais de voitures autonomes dans la capitale allemande. Verne exploitera la flotte, équipée du système de conduite de septième génération de Pony.ai, et les trajets pourront être réservés dans les applications de Verne et d&#39;Uber, selon CnEVPost. L&#39;Office fédéral des véhicules à moteur (KBA) a accordé à Verne une autorisation d&#39;essais de niveau 4, valable dans toute l&#39;Allemagne, et l&#39;entreprise a commencé à cartographier les rues de Berlin. Les essais, d&#39;abord sans clients payants, doivent commencer au printemps 2027 dans le centre, puis dans des parties de Charlottenburg-Wilmersdorf, Friedrichshain-Kreuzberg et Tempelhof-Schöneberg, selon la Berliner Zeitung. Verne vise un service payant sans conducteur d&#39;ici fin 2027&amp;nbsp;; il lui faudra pour cela une autorisation d&#39;exploitation du KBA et l&#39;approbation de la zone desservie. Berlin est la troisième ville européenne du partenariat, après Zagreb, où le service commercial fonctionne depuis avril 2026, et Manchester.&lt;/p&gt;
+&lt;p&gt;Sources&amp;nbsp;: &lt;a href=&#34;https://www.heise.de/news/Fahrerlose-Taxis-Verne-und-Uber-planen-Tests-in-Berlin-11570689.html&#34;&gt;Heise (dpa)&lt;/a&gt;, &lt;a href=&#34;https://www.berliner-zeitung.de/article/robotaxis-in-berlin-verne-ponyai-und-uber-planen-testfahrten-ab-fruehjahr-2027-10731806&#34;&gt;Berliner Zeitung&lt;/a&gt;, &lt;a href=&#34;https://cnevpost.com/2026/12/23/pony-ai-verne-enter-germany-autonomous-rides-berlin-uber/&#34;&gt;CnEVPost&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-25.html?a=4&amp;amp;utm_source=rss#a4&#34;&gt;Daily Technews n° 065, vendredi 25 décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <author><name>Cyril Caritey</name></author>
+    <title>Sam Altman propose une agence fédérale américaine qui fixerait des plafonds aux capacités des modèles d&#39;IA les plus avancés</title>
+    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-25.html#a5</id>
+    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-25.html?a=5&amp;utm_source=rss#a5"/>
+    <published>2026-12-25T06:59:56+01:00</published>
+    <updated>2026-12-25T06:59:56+01:00</updated>
+    <category term="États-Unis"/>
+    <content type="html">
+&lt;p&gt;Le directeur général d&#39;OpenAI, Sam Altman, a proposé le 23 décembre, dans un message publié sur X, la création d&#39;une agence fédérale américaine chargée des risques de l&#39;IA. Selon TechCrunch, elle ne surveillerait que les quelques laboratoires qui développent les systèmes les plus avancés, et seulement les modèles capables de causer des dommages catastrophiques. Ces systèmes devraient respecter des limites de capacités communes et présenter un dossier de sécurité avant de les dépasser. Selon Heise, qui reprend la dpa, l&#39;agence pourrait inspecter le développement dans ces entreprises et participerait à l&#39;élaboration de normes internationales. Sam Altman écrit qu&#39;elle devra à terme limiter le niveau d&#39;intelligence de l&#39;IA par rapport à celui des humains, limites qui pourraient être relevées avec le temps. Le message ne mentionne ni parlementaire pour porter un texte, ni budget, ni calendrier, selon SiliconANGLE.&lt;/p&gt;
+&lt;p&gt;Sources&amp;nbsp;: &lt;a href=&#34;https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/&#34;&gt;TechCrunch&lt;/a&gt;, &lt;a href=&#34;https://www.heise.de/news/OpenAI-Chef-will-US-Behoerde-zur-KI-Regulierung-11571543.html&#34;&gt;Heise (dpa)&lt;/a&gt;, &lt;a href=&#34;https://siliconangle.com/2026/12/23/sam-altman-wants-the-us-government-to-create-a-federal-agency-to-regulate-ai-systems/&#34;&gt;SiliconANGLE&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-25.html?a=5&amp;amp;utm_source=rss#a5&#34;&gt;Daily Technews n° 065, vendredi 25 décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <author><name>Cyril Caritey</name></author>
+    <title>L&#39;outil open source du jour : Nu Html Checker, le validateur HTML du W3C, publie un correctif après l&#39;intrusion dans les serveurs de l&#39;organisation</title>
+    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-25.html#outil</id>
+    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-25.html?outil&amp;utm_source=rss#outil"/>
+    <published>2026-12-25T06:59:55+01:00</published>
+    <updated>2026-12-25T06:59:55+01:00</updated>
+    <category term="L&#39;outil open source du jour"/>
+    <content type="html">
+&lt;p&gt;Le Nu Html Checker, aussi appelé vnu, vérifie la conformité de documents HTML, CSS et SVG. Il s&#39;utilise en ligne de commande, comme bibliothèque Java ou comme service web&amp;nbsp;; c&#39;est le logiciel qui fait tourner le validateur public du W3C. Il est distribué en binaires pour Linux, Windows et macOS, en fichier Java, en image Docker et en paquets npm et Homebrew.&lt;/p&gt;
+&lt;p&gt;Le W3C a indiqué que l&#39;attaquant qui a pénétré ses serveurs les 19 et 20 décembre est entré par ce validateur. La faille, référencée GHSA-h42g-x9f9-rgvr et notée 9,8 sur 10, permettait d&#39;exécuter des commandes sur le serveur sans authentification au moyen de schémas fournis dans la requête. La version 26.12.22, publiée le 22 décembre, restreint les schémas acceptés&amp;nbsp;; le dépôt demande à quiconque exploite sa propre instance du service de mettre à jour.&lt;/p&gt;
+&lt;p&gt;Dépôt&amp;nbsp;: &lt;a href=&#34;https://github.com/validator/validator&#34;&gt;github.com/validator/validator&lt;/a&gt;, consulté le 25 décembre.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Licence&lt;/strong&gt;&amp;nbsp;: MIT, vérifiée dans le fichier LICENSE du dépôt (copyright Fondation Mozilla, 2007-2016), licence reconnue OSI&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Activité&lt;/strong&gt;&amp;nbsp;: 2&amp;nbsp;023 étoiles, 341 forks, 5&amp;nbsp;382 commits, 2 issues et 1 pull request ouvertes au 25 décembre&amp;nbsp;; dernière version 26.12.22.2 du 22 décembre 2026&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Qui&lt;/strong&gt;&amp;nbsp;: Premier commit en juillet 2005&amp;nbsp;; code sous copyright de la Fondation Mozilla pour le code de 2007 à 2016&amp;nbsp;; l&#39;essentiel des commits récents vient d&#39;un mainteneur qui signe avec une adresse du W3C&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;À savoir&lt;/strong&gt;&amp;nbsp;: Le projet ne publie plus de versions majeures numérotées&amp;nbsp;: seule la version nommée «&amp;nbsp;latest&amp;nbsp;» est recommandée pour la production. Les fichiers Java demandent Java 17 ou plus. Le 22 décembre, le validateur public du W3C et cinq autres services de vérification étaient toujours hors ligne, selon The Hacker News.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-25.html?outil&amp;amp;utm_source=rss#outil&#34;&gt;Daily Technews n° 065, vendredi 25 décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <author><name>Cyril Caritey</name></author>
     <title>L&#39;évaluateur indépendant METR conclut que la surveillance d&#39;Anthropic aurait peu de chances d&#39;arrêter des agents d&#39;IA décidés à la contourner</title>
@@ -770,94 +859,5 @@
 &lt;li&gt;&lt;strong&gt;À savoir&lt;/strong&gt;&amp;nbsp;: La série 24.10 n&#39;est plus corrigée depuis septembre 2026&amp;nbsp;; une dernière version 24.10.9, annoncée sans correctif pour toutes les failles connues, est prévue. Le projet cesse de tenir la liste des avis de sécurité de son wiki et prévient que toutes les failles corrigées ne reçoivent pas d&#39;identifiant CVE. La compatibilité dépend du modèle de routeur, à vérifier dans la base de matériel du projet.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-14.html?outil&amp;amp;utm_source=rss#outil&#34;&gt;Daily Technews n° 056, lundi 14 décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <author><name>Cyril Caritey</name></author>
-    <title>Cloudflare coupera son résolveur DNS 1.1.1.1 en Belgique le 2 janvier plutôt que d&#39;y bloquer des sites de streaming sportif illégal</title>
-    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-11.html#a1</id>
-    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-11.html?a=1&amp;utm_source=rss#a1"/>
-    <published>2026-12-11T07:00:00+01:00</published>
-    <updated>2026-12-11T07:00:00+01:00</updated>
-    <category term="Belgique"/>
-    <content type="html">
-&lt;p&gt;&lt;strong&gt;Cloudflare a annoncé le 10 décembre qu&#39;il cessera le 2 janvier 2027 de fournir son résolveur DNS public 1.1.1.1 aux internautes situés en Belgique. Le tribunal de l&#39;entreprise francophone de Bruxelles lui ordonne de bloquer par ce service des sites accusés de diffuser illégalement des compétitions sportives, sous peine d&#39;une astreinte de 100&amp;nbsp;000 euros par jour. L&#39;entreprise a fait appel, mais selon elle l&#39;appel ne sera pas jugé avant que les astreintes commencent à courir en janvier.&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Un résolveur DNS traduit les noms de domaine en adresses IP&amp;nbsp;: sans lui, un navigateur ou une application ne trouve pas le serveur à contacter. L&#39;ordonnance a été rendue en mars 2025 à la demande de DAZN et de The 12th Player, diffuseurs du championnat de Belgique de football, sans que Cloudflare soit entendu&amp;nbsp;; l&#39;entreprise dit en avoir été informée en avril 2025. Selon Cloudflare, elle vise aussi les résolveurs publics de Google et de Cisco. Selon Next, le service belge de lutte contre le piratage a pris une décision d&#39;exécution le 7 septembre 2026.&lt;/p&gt;
-&lt;p&gt;Selon le billet de Cloudflare, signé par Patrick Nemeroff, vice-président chargé des affaires juridiques, et Steve Goldsmith, vice-président chargé des produits, bloquer des sites par 1.1.1.1 demanderait des changements du service que l&#39;entreprise juge irréalisables. À partir du 2 janvier, les requêtes venues d&#39;adresses IP localisées en Belgique recevront une erreur au lieu d&#39;une réponse. La localisation des adresses IP étant imprécise, Cloudflare prévient que des internautes du nord de la France ou du sud des Pays-Bas peuvent être touchés. Les appareils dans lesquels l&#39;adresse 1.1.1.1 est inscrite en dur ne pourront plus trouver les sites, et certains devront être remplacés si leur fabricant ne publie pas de mise à jour. Les services Zero Trust et WARP de Cloudflare ne sont pas concernés.&lt;/p&gt;
-&lt;p&gt;Cloudflare ne peut pas prévenir les utilisateurs un par un, car le service ne conserve pas leur identité&amp;nbsp;; il indique que 1.1.1.1 sert en Belgique des abonnés des principaux fournisseurs d&#39;accès, des administrations, des hôpitaux, des universités, des opérateurs ferroviaires et énergétiques, des banques et des institutions européennes, sans donner de chiffre. Une page, one.one.one.one/help, permet de vérifier si un appareil utilise le résolveur. Selon The Register, Google a choisi de bloquer les domaines visés et son résolveur reste disponible&amp;nbsp;; Cisco avait retiré son service OpenDNS de Belgique, l&#39;avait rétabli, et a indiqué en septembre au tribunal qu&#39;il s&#39;attendait à le retirer de nouveau.&lt;/p&gt;
-&lt;p&gt;D&#39;autres résolveurs publics ont quitté des pays européens pour la même raison. La fondation suisse Quad9 a retiré son résolveur 9.9.9.9 de France le 24 novembre, selon Next, après une ordonnance obtenue par beIN Sports&amp;nbsp;; Cisco avait retiré OpenDNS de France en 2024 après une ordonnance obtenue par Canal+. Le 7 octobre, selon Next, le tribunal judiciaire de Paris a accepté que Cloudflare exécute une ordonnance de blocage par son réseau de diffusion de contenus plutôt que par son résolveur.&lt;/p&gt;
-&lt;p&gt;Sources&amp;nbsp;: &lt;a href=&#34;https://blog.cloudflare.com/1111-withdrawal-from-belgium/&#34;&gt;Cloudflare&lt;/a&gt;, &lt;a href=&#34;https://www.theregister.com/networks/2026/12/10/cloudflare-to-ditch-belgian-dns-service-rather-than-play-copyright-cop/5315913&#34;&gt;The Register&lt;/a&gt;, &lt;a href=&#34;https://next.ink/273515/cloudflare-annonce-le-retrait-de-son-resolveur-dns-1-1-1-1-de-belgique/&#34;&gt;Next&lt;/a&gt;, &lt;a href=&#34;https://www.techzine.eu/news/infrastructure/146494/cloudflare-withdraws-1-1-1-1-from-belgium-following-dns-blocking-order/&#34;&gt;Techzine&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-11.html?a=1&amp;amp;utm_source=rss#a1&#34;&gt;Daily Technews n° 055, vendredi 11 décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <author><name>Cyril Caritey</name></author>
-    <title>La CNIL met en demeure le ministère des Comptes publics après le vol de données fiscales et cadastrales de plus d&#39;un million de personnes</title>
-    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-11.html#a2</id>
-    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-11.html?a=2&amp;utm_source=rss#a2"/>
-    <published>2026-12-11T06:59:59+01:00</published>
-    <updated>2026-12-11T06:59:59+01:00</updated>
-    <category term="France"/>
-    <content type="html">
-&lt;p&gt;La Commission nationale de l&#39;informatique et des libertés (CNIL) a rendu publique le 10 décembre la mise en demeure adressée le 26 novembre au ministère de l&#39;Action et des Comptes publics, dont dépend la direction générale des finances publiques (DGFiP). Au cours de l&#39;été 2026, deux attaques visant l&#39;application de messagerie «&amp;nbsp;e-contacts&amp;nbsp;» et le serveur de données cadastrales destiné aux professionnels ont permis de voler les données fiscales et cadastrales de plus d&#39;un million de particuliers et de professionnels, selon la CNIL. La commission relève sept manquements&amp;nbsp;: aucune durée de conservation appliquée aux données d&#39;e-contacts, gardées sans limite depuis 2016 selon Next&amp;nbsp;; un accès à distance à deux portails sans authentification à plusieurs facteurs&amp;nbsp;; des agents autorisés à se connecter depuis leur ordinateur personnel, où un logiciel espion a volé leurs identifiants&amp;nbsp;; des droits d&#39;accès trop larges&amp;nbsp;; aucune séparation des données entre services locaux, ce qui a donné accès à des données de tout le pays&amp;nbsp;; des requêtes non journalisées, qui ont retardé la détection&amp;nbsp;; aucune alerte automatique sur les activités inhabituelles. Le ministère a six mois pour se mettre en conformité. À défaut, la présidente de la CNIL peut saisir la formation restreinte, qui peut prononcer une sanction.&lt;/p&gt;
-&lt;p&gt;Sources&amp;nbsp;: &lt;a href=&#34;https://cnil.fr/fr/mise-en-demeure-dgfip&#34;&gt;CNIL&lt;/a&gt;, &lt;a href=&#34;https://next.ink/273425/vol-de-donnees-la-cnil-met-en-demeure-la-dgfip-pour-ses-nombreux-manquements/&#34;&gt;Next&lt;/a&gt;, &lt;a href=&#34;https://www.lemondeinformatique.fr/actualites/lire-cyberattaques-contre-le-fisc-la-cnil-denonce-les-faiblesses-de-bercy.html&#34;&gt;Le Monde Informatique&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-11.html?a=2&amp;amp;utm_source=rss#a2&#34;&gt;Daily Technews n° 055, vendredi 11 décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <author><name>Cyril Caritey</name></author>
-    <title>La plateforme de commerce en ligne Lotte On déclare le vol des données d&#39;environ 7,14 millions de membres</title>
-    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-11.html#a3</id>
-    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-11.html?a=3&amp;utm_source=rss#a3"/>
-    <published>2026-12-11T06:59:58+01:00</published>
-    <updated>2026-12-11T06:59:58+01:00</updated>
-    <category term="Corée du Sud"/>
-    <content type="html">
-&lt;p&gt;Lotte On, site de commerce en ligne du groupe sud-coréen Lotte Shopping, a annoncé le 10 décembre un accès extérieur non autorisé à ses systèmes, détecté le 5 décembre vers 10 heures. Selon l&#39;entreprise, citée par le Korea Herald, ZDNet Korea et Newsis, environ 7,14 millions de membres sont concernés&amp;nbsp;: pour 3,36 millions, seul leur identifiant CI a été volé, un code unique qui relie les données d&#39;une personne d&#39;un service à l&#39;autre en Corée du Sud&amp;nbsp;; pour 3,78 millions, d&#39;autres informations ont aussi été volées, qui varient selon les clients. Les données exposées comprennent le numéro de membre, le nom, le numéro de téléphone mobile, le compte bancaire de remboursement et, selon ZDNet Korea, le code douanier personnel et le code d&#39;accès à l&#39;entrée de l&#39;immeuble. L&#39;entreprise dit avoir bloqué l&#39;accès, prévenu l&#39;Agence coréenne de l&#39;internet et de la sécurité (KISA) et, selon ZDNet Korea, la commission de protection des données personnelles et la police. Elle annonce un examen de ses interfaces de programmation et de ses vulnérabilités, et prévient les clients concernés un par un.&lt;/p&gt;
-&lt;p&gt;Sources&amp;nbsp;: &lt;a href=&#34;https://www.koreaherald.com/article/10965995&#34;&gt;Korea Herald&lt;/a&gt;, &lt;a href=&#34;https://zdnet.co.kr/view/?no=20261210162445&#34;&gt;ZDNet Korea&lt;/a&gt;, &lt;a href=&#34;https://newsis.com/view/NISX20261210_0003903945&#34;&gt;Newsis&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-11.html?a=3&amp;amp;utm_source=rss#a3&#34;&gt;Daily Technews n° 055, vendredi 11 décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <author><name>Cyril Caritey</name></author>
-    <title>Des attaquants exploitent une faille des passerelles de messagerie Cisco qui permet d&#39;exécuter des commandes avec les droits les plus élevés</title>
-    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-11.html#a4</id>
-    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-11.html?a=4&amp;utm_source=rss#a4"/>
-    <published>2026-12-11T06:59:57+01:00</published>
-    <updated>2026-12-11T06:59:57+01:00</updated>
-    <category term="Sécurité"/>
-    <content type="html">
-&lt;p&gt;Cisco a publié le 9 décembre un avis de sécurité sur la faille CVE-2026-131530 de Secure Email Gateway, sa passerelle qui filtre le courrier électronique entrant des entreprises. Le moteur antispam analyse mal les en-têtes des messages&amp;nbsp;: un attaquant sans authentification peut y cacher du code et, par une chaîne de défauts, exécuter des commandes avec les droits root. Le score de gravité de la faille est de 6,5 sur 10, mais Cisco classe l&#39;avis comme critique en raison de cette chaîne. Cisco indique avoir eu connaissance en décembre d&#39;une exploitation active&amp;nbsp;; l&#39;agence américaine de cybersécurité (CISA) a ajouté la faille le 9 décembre à son catalogue des vulnérabilités exploitées. Toutes les passerelles physiques et virtuelles dont le moteur antispam est antérieur à la version 3.13.3-118 sont touchées, quelle que soit leur configuration&amp;nbsp;; la mise à jour du moteur ne demande ni changement de version du système ni redémarrage, et il n&#39;existe pas de mesure de contournement. Selon Cisco, le service hébergé a déjà été corrigé&amp;nbsp;; selon The Register, l&#39;entreprise a contacté les clients du service hébergé dont les instances ont pu être compromises. Cisco dit avoir trouvé la faille lors d&#39;analyses de sécurité internes.&lt;/p&gt;
-&lt;p&gt;Sources&amp;nbsp;: &lt;a href=&#34;https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW&#34;&gt;Cisco&lt;/a&gt;, &lt;a href=&#34;https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog&#34;&gt;CISA&lt;/a&gt;, &lt;a href=&#34;https://www.theregister.com/patches/2026/12/10/cisco-secure-email-gateway-remote-code-execution-vuln-under-active-exploit-says-cisa/5315861&#34;&gt;The Register&lt;/a&gt;, &lt;a href=&#34;https://www.heise.de/news/Luecken-in-F5-BIG-IP-Cisco-Secure-Email-NET-und-WhatsApp-attackiert-11555654.html&#34;&gt;Heise&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-11.html?a=4&amp;amp;utm_source=rss#a4&#34;&gt;Daily Technews n° 055, vendredi 11 décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <author><name>Cyril Caritey</name></author>
-    <title>OpenAI publie la consommation d&#39;électricité et d&#39;eau d&#39;une requête à ChatGPT et Codex : 0,33 Wh en médiane, 2,9 Wh en moyenne</title>
-    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-11.html#a5</id>
-    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-11.html?a=5&amp;utm_source=rss#a5"/>
-    <published>2026-12-11T06:59:56+01:00</published>
-    <updated>2026-12-11T06:59:56+01:00</updated>
-    <category term="États-Unis"/>
-    <content type="html">
-&lt;p&gt;OpenAI a publié le 9 décembre une étude sur l&#39;électricité et l&#39;eau consommées pour répondre aux requêtes de ChatGPT et de Codex, mesurées en juillet 2026&amp;nbsp;; chiffres de l&#39;entreprise, non vérifiés par un tiers. Une requête consomme 0,33 Wh en médiane et 2,9 Wh en moyenne&amp;nbsp;; 90&amp;nbsp;% des requêtes consomment au plus 2,7 Wh. Selon OpenAI, la moyenne est tirée vers le haut par une petite part de tâches longues, comme une revue de code complète. La consommation d&#39;eau sur le site des centres de données est de 0,002 ml en médiane et 0,97 ml en moyenne&amp;nbsp;; en ajoutant l&#39;eau utilisée pour produire l&#39;électricité, calculée pour les seuls sites américains, elle atteint 0,91 ml en médiane et 11 ml en moyenne. Entre mars et juillet, la consommation moyenne d&#39;électricité par requête a baissé de 27&amp;nbsp;% et celle d&#39;eau sur site de 49&amp;nbsp;%, attribuées surtout à des améliorations logicielles. L&#39;étude porte sur des centres de données représentant un peu plus d&#39;un quart de la capacité d&#39;inférence d&#39;OpenAI et, selon heise, sur 0,1&amp;nbsp;% des requêtes de juillet&amp;nbsp;; elle exclut l&#39;entraînement des modèles, l&#39;usage par l&#39;interface de programmation, la construction des centres de données et la fabrication des puces. Heise et Next relèvent que les données brutes ne sont pas publiées, ce qui empêche une vérification indépendante. En 2025, Sam Altman avait avancé 0,34 Wh par requête à ChatGPT, sans publier de méthode.&lt;/p&gt;
-&lt;p&gt;Sources&amp;nbsp;: &lt;a href=&#34;https://openai.com/index/how-much-water-and-electricity-does-ai-use/&#34;&gt;OpenAI&lt;/a&gt;, &lt;a href=&#34;https://www.heise.de/news/OpenAI-Zehn-Prozent-der-KI-Anfragen-verbrauchen-mehr-als-die-Haelfte-des-Stroms-11555960.html&#34;&gt;Heise&lt;/a&gt;, &lt;a href=&#34;https://next.ink/273514/29-wh-et-1-ml-par-requete-chatgpt-on-plonge-dans-les-eaux-troubles-dopenai/&#34;&gt;Next&lt;/a&gt;, &lt;a href=&#34;https://www.lemondeinformatique.fr/donnees-ia/chatgpt-et-codex-openai-annonce-une-baisse-de-27-de-la-consommation-electrique-par-requete&#34;&gt;Le Monde Informatique&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-11.html?a=5&amp;amp;utm_source=rss#a5&#34;&gt;Daily Technews n° 055, vendredi 11 décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <author><name>Cyril Caritey</name></author>
-    <title>L&#39;outil open source du jour : TensorFlow, la bibliothèque d&#39;apprentissage automatique de Google, ne recevra plus que des correctifs</title>
-    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-11.html#outil</id>
-    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-11.html?outil&amp;utm_source=rss#outil"/>
-    <published>2026-12-11T06:59:55+01:00</published>
-    <updated>2026-12-11T06:59:55+01:00</updated>
-    <category term="L&#39;outil open source du jour"/>
-    <content type="html">
-&lt;p&gt;TensorFlow est une bibliothèque de calcul pour entraîner et faire fonctionner des réseaux de neurones, sur processeur, carte graphique ou puce TPU de Google, utilisable surtout en Python. Google l&#39;a publiée en open source en novembre 2015.&lt;/p&gt;
-&lt;p&gt;Avec la version 2.22, annoncée le 9 décembre, Google indique que l&#39;équipe consacrera désormais ses moyens «&amp;nbsp;exclusivement&amp;nbsp;» à la correction des défauts critiques et à la mise à jour des dépendances, avec des versions mineures publiées au besoin, par exemple pour les nouvelles versions de Python&amp;nbsp;; les correctifs critiques proposés par la communauté restent examinés. Pour les nouveaux travaux d&#39;IA générative, Google recommande Keras 3, JAX et TorchTPU, et invite les utilisateurs de TensorFlow Lite à passer à LiteRT. La version 2.22 ajoute la prise en charge de Python 3.14 et des paquets pour CUDA 13&amp;nbsp;; TensorBoard n&#39;est plus installé par défaut.&lt;/p&gt;
-&lt;p&gt;Dépôt&amp;nbsp;: &lt;a href=&#34;https://github.com/tensorflow/tensorflow&#34;&gt;github.com/tensorflow/tensorflow&lt;/a&gt;, consulté le 11 décembre.&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Licence&lt;/strong&gt;&amp;nbsp;: Apache 2.0, vérifiée dans le fichier LICENSE du dépôt, licence reconnue OSI&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Activité&lt;/strong&gt;&amp;nbsp;: 201&amp;nbsp;390 étoiles, 77&amp;nbsp;305 forks, 205&amp;nbsp;206 commits et 414 issues ouvertes au 11 décembre, environ 3&amp;nbsp;100 pull requests ouvertes (compteur arrondi par le service shields.io)&amp;nbsp;; dernière version 2.22.0, étiquetée dans le dépôt le 30 novembre 2026 et annoncée le 9 décembre&amp;nbsp;; commits et version relevés dans le dépôt Git, autres compteurs relevés par des services tiers, l&#39;API de GitHub refusant les requêtes de l&#39;outil de fabrication ce jour&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Qui&lt;/strong&gt;&amp;nbsp;: Google, qui développe le projet&amp;nbsp;; premier commit public le 6 novembre 2015&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;À savoir&lt;/strong&gt;&amp;nbsp;: Google ne dit pas jusqu&#39;à quand il maintiendra la bibliothèque. La branche principale du dépôt prépare une version 2.23 qui change le système de compilation et met à jour des dépendances. Selon The Register, Hugging Face a retiré en janvier la prise en charge de TensorFlow dans sa bibliothèque Transformers.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-11.html?outil&amp;amp;utm_source=rss#outil&#34;&gt;Daily Technews n° 055, vendredi 11 décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

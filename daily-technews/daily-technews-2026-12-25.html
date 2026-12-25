@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daily Technews, édition du 25 décembre 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@500;700&family=Abril+Fatface&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --paper: #E9E9E6;
+    --ink: #141414;
+    --muted: #5C5C59;
+    --hair: #B9B9B4;
+    --accent-rule: #141414;
+    --accent: #B3243F;
+    --band-bg: #141414;
+    --band-ink: #E9E9E6;
+    --mast: "Archivo Black", "Arial Black", Impact, sans-serif;
+    --grot: "Space Grotesk", "Helvetica Neue", Arial, sans-serif;
+    --didone: "Abril Fatface", "Bodoni 72", Didot, Georgia, serif;
+    --text: "Source Serif 4", Georgia, "Times New Roman", serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --paper: #161616; --ink: #ECECE8; --muted: #A3A39E; --hair: #3A3A37;
+      --accent-rule: #ECECE8; --accent: #F08CA0; --band-bg: #ECECE8; --band-ink: #161616;
+    }
+  }
+  :root[data-theme="dark"] {
+    --paper: #161616; --ink: #ECECE8; --muted: #A3A39E; --hair: #3A3A37;
+    --accent-rule: #ECECE8; --accent: #F08CA0; --band-bg: #ECECE8; --band-ink: #161616;
+  }
+
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--text); font-size: 1.1875rem; line-height: 1.62; }
+  .page { max-width: 1180px; margin: 0 auto; padding: 1rem 1.125rem 0; }
+
+  a { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+  a:hover { color: var(--accent); }
+  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+  /* Manchette */
+  .topline { display: flex; justify-content: flex-end; align-items: baseline; gap: 1rem; }
+  .issue { font-family: var(--didone); font-size: 1.75rem; line-height: 1; }
+  .price { font-family: var(--grot); font-weight: 700; font-size: 1.125rem; line-height: 1; margin: 0; }
+  .title {
+    font-family: var(--mast); font-weight: 400; text-transform: uppercase;
+    font-size: clamp(2.4rem, 13vw, 5.4rem); line-height: .88; letter-spacing: -.02em;
+    margin: .35rem 0 .6rem;
+  }
+  .title span { display: block; }
+  .dateline {
+    border-top: 2px solid var(--ink); padding: .55rem 0 0;
+    font-family: var(--text); font-size: .8125rem; letter-spacing: .14em; text-transform: uppercase;
+  }
+
+  /* Sommaire */
+  .contents {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 1rem 1.25rem;
+    margin: 1.1rem 0 0; padding: .9rem 0 1rem;
+    border-top: 1px solid var(--accent-rule); border-bottom: 1px solid var(--accent-rule);
+  }
+  .contents a { text-decoration: none; display: block; }
+  .contents .num { font-family: var(--grot); font-weight: 700; font-size: 1.0625rem; display: block; line-height: 1.1; }
+  .contents .what { font-family: var(--text); font-size: .875rem; line-height: 1.3; color: var(--muted); display: block; margin-top: .2rem; }
+  .contents a:hover .what { color: var(--accent); }
+
+  /* Rubriques et titres */
+  .zone, .tool-head {
+    font-family: var(--grot); font-weight: 500; font-size: .75rem; letter-spacing: .22em; text-transform: uppercase;
+    color: var(--muted); margin: 0 0 .6rem;
+  }
+  h2, h3 { font-family: var(--grot); font-weight: 700; letter-spacing: -.02em; margin: 0; }
+
+  main { display: block; }
+  .lead { padding: 1.6rem 0 1.8rem; border-bottom: 1px solid var(--ink); }
+  .lead h2 { font-size: clamp(2rem, 6.4vw, 3.1rem); line-height: 1.02; }
+  .lead .deck { font-size: 1.3125rem; line-height: 1.42; margin: .9rem 0 1.2rem; }
+  .lead .body p { margin: 0 0 1rem; }
+  .lead .body p:last-child { margin-bottom: 0; }
+
+  .meta { font-size: .9375rem; font-style: italic; color: var(--muted); margin: 1rem 0 0; line-height: 1.5; }
+
+  .briefs { display: block; }
+  .brief { padding: 1.5rem 0; border-bottom: 1px solid var(--hair); }
+  .brief h3 { font-size: 1.5rem; line-height: 1.08; margin-bottom: .65rem; }
+  .brief p:not(.zone):not(.meta) { margin: 0; font-size: 1.125rem; line-height: 1.6; }
+  .brief p.meta, .tool p.meta { font-size: .9375rem; line-height: 1.5; margin-top: 1rem; }
+
+  /* Outil */
+  .tool { padding: 1.6rem 0 2rem; }
+  .tool h2 { font-size: clamp(1.75rem, 5vw, 2.5rem); line-height: 1.04; margin-bottom: .8rem; }
+  .tool-grid { display: grid; grid-template-columns: 1fr; gap: 1.25rem; }
+  .tool p { margin: 0 0 .9rem; }
+  dl.facts { margin: 0; border-top: 1px solid var(--hair); }
+  dl.facts div { display: grid; grid-template-columns: 6.5rem 1fr; gap: .75rem; padding: .6rem 0; border-bottom: 1px solid var(--hair); }
+  dl.facts dt { font-family: var(--grot); font-weight: 700; font-size: 1rem; }
+  dl.facts dd { margin: 0; font-size: 1.0625rem; line-height: 1.45; }
+
+  /* Bandeau de pied */
+  .band { background: var(--band-bg); color: var(--band-ink); margin: 0 -1.125rem; padding: .7rem 1.125rem; font-family: var(--grot); font-size: .75rem; letter-spacing: .04em; }
+
+  @media (min-width: 900px) {
+    .page { padding: 1.5rem 2rem 0; }
+    .title span { display: inline; }
+    .title { font-size: clamp(4rem, 8.4vw, 6.2rem); }
+    .contents { grid-template-columns: repeat(6, 1fr); }
+    main { display: grid; grid-template-columns: repeat(12, 1fr); column-gap: 0; }
+    .briefs { display: contents; }
+    .lead { grid-column: 1 / 9; padding-right: 2rem; border-bottom: 0; }
+    .lead .body { column-count: 2; column-gap: 2rem; }
+    .lead .body p { break-inside: avoid; }
+    .brief { border-bottom: 0; }
+    .brief:nth-child(1) { grid-column: 9 / 13; border-left: 1px solid var(--hair); padding: 1.6rem 0 1.8rem 2rem; }
+    .brief:nth-child(n+2) { border-top: 1px solid var(--ink); padding: 1.6rem 1.75rem 1.8rem; border-left: 1px solid var(--hair); }
+    .brief:nth-child(2) { grid-column: 1 / 5; padding-left: 0; border-left: 0; }
+    .brief:nth-child(3) { grid-column: 5 / 9; }
+    .brief:nth-child(4) { grid-column: 9 / 13; padding-right: 0; }
+    .tool { grid-column: 1 / 13; border-top: 1px solid var(--ink); }
+    .tool-grid { grid-template-columns: 1.15fr 1fr; gap: 2.5rem; }
+    .band { margin: 0 -2rem; padding: .7rem 2rem; }
+  }
+</style>
+<style>code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.88em;background:rgba(0,0,0,.06);padding:0 .25em;border-radius:3px}</style>
+<style id="suite">
+  .title { margin-top: 0; }
+  .dateline { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: .25rem 1rem; }
+  .dateline .price { font: inherit; }
+  .dateline .price::before { content: "•"; margin: 0 .7em; }
+  /* Séparations entre articles en gris */
+  .lead { border-bottom-color: var(--hair); }
+  @media (min-width: 900px) {
+    .brief:nth-child(n+2), .tool { border-top-color: var(--hair); }
+  }
+  .dateline .issue { letter-spacing: 0; }
+  .suite { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 1.5rem; border-top: 1px solid var(--accent-rule); margin-top: .5rem; padding: .9rem 0 1.1rem; font-family: var(--grot); font-weight: 500; font-size: .9375rem; }
+  .suite a { text-decoration: none; }
+  .suite .num { font-family: var(--didone); font-weight: 400; }
+</style>
+<link rel="icon" type="image/png" href="icone.png">
+<link rel="apple-touch-icon" href="icone.png">
+<script defer src="https://basktide-umami.vercel.app/script.js" data-website-id="91da3e1b-784a-4d76-a1b7-6745da3ff092" data-domains="ccak1.github.io"></script>
+</head>
+<body>
+<div class="page">
+
+  <header>
+  <h1 class="title"><span>Daily </span><span>Technews</span></h1>
+  <div class="dateline"><span>Vendredi 25 décembre 2026<span class="price">2,43&nbsp;€</span></span><span class="issue" aria-label="Numéro 65">065</span></div>
+</header>
+<nav class="contents" aria-label="Sommaire">
+  <a href="#a1"><span class="num">1</span><span class="what">Un tribunal d'Amsterdam interdit la vente des lunettes connectées de Meta aux Pays-Bas</span></a>
+  <a href="#a2"><span class="num">2</span><span class="what">L'Australie coupe une partie de ses services publics en ligne pendant les fêtes</span></a>
+  <a href="#a3"><span class="num">3</span><span class="what">KFC Japon signale une fuite qui peut toucher jusqu'à 17,45 millions de membres</span></a>
+  <a href="#a4"><span class="num">4</span><span class="what">Verne, Pony.ai et Uber préparent des essais de robotaxis à Berlin</span></a>
+  <a href="#a5"><span class="num">5</span><span class="what">Sam Altman propose une agence fédérale qui plafonnerait les capacités des modèles d'IA</span></a>
+  <a href="#outil"><span class="num">+</span><span class="what">L'outil open source&nbsp;: Nu Html Checker</span></a>
+</nav>
+<main>
+  <article class="lead" id="a1">
+    <p class="zone">Pays-Bas</p>
+    <h2>Un tribunal d'Amsterdam interdit à Meta de vendre ses lunettes connectées aux Pays-Bas et d'utiliser les images des résidents néerlandais</h2>
+    <p class="deck">Le tribunal d'Amsterdam a ordonné le 24 décembre à Meta de cesser immédiatement la vente aux Pays-Bas de ses lunettes équipées d'une fonction d'enregistrement. La décision, rendue en référé, interdit aussi à l'entreprise de traiter les enregistrements de personnes résidant aux Pays-Bas, y compris pour entraîner des modèles d'IA. Meta annonce faire appel.</p>
+    <div class="body">
+      <p>L'action a été engagée en octobre par l'association de consommateurs Consumentenbond et par les fondations Offlimits et The Firewall, selon Reuters et Heise. Le tribunal fixe une astreinte de 100&nbsp;000 euros par jour de non-respect à partir du 18 janvier 2027, plafonnée à 10 millions d'euros. La décision ne vaut que pour les Pays-Bas. Le fabricant des montures, Luxottica, n'est pas visé&nbsp;: selon Heise, le tribunal estime que les plaignants n'ont pas suffisamment établi la faute qui lui serait reprochée.</p>
+      <p>Selon Heise, le tribunal retient que Meta Ireland est responsable du traitement des images captées par les lunettes et que ce traitement enfreint le RGPD, notamment le principe de protection des données dès la conception et par défaut. Les personnes filmées n'ont en général pas donné de consentement valable, et Meta n'a invoqué aucune base légale, selon le compte rendu de Heise.</p>
+      <p>Le tribunal juge suffisamment plausible que les lunettes servent à filmer d'autres personnes à leur insu, selon TechCrunch. Il cite des cas de centaines de femmes filmées en secret dont les images ont circulé dans des groupes Telegram de plus de 30&nbsp;000 membres. Selon Reuters, il estime que la conception discrète des lunettes et un voyant d'enregistrement pas assez fiable facilitent ces enregistrements.</p>
+      <p>Meta soutenait que les acheteurs sont responsables de l'usage qu'ils font des lunettes et qu'une interdiction de vente serait disproportionnée&nbsp;; le tribunal a rejeté le premier argument. Un porte-parole de Meta a déclaré à TechCrunch que la décision repose sur une «&nbsp;évaluation erronée&nbsp;». Le litige peut encore être tranché sur le fond.</p>
+    </div>
+    <p class="meta">Sources&nbsp;: <a href="https://www.koreaherald.com/article/10980135">Reuters (via The Korea Herald)</a>, <a href="https://www.heise.de/news/Niederlande-Verkaufsverbot-fuer-Meta-Brillen-Verarbeitungsverbot-fuer-Bilddaten-11571571.html">Heise</a>, <a href="https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/">TechCrunch</a></p>
+  </article>
+
+  <section class="briefs" aria-label="Les autres infos du jour">
+    <article class="brief" id="a2">
+      <p class="zone">Australie</p>
+      <h3>L'administration australienne coupe une partie de ses services en ligne pendant les fêtes pour réduire le risque de cyberattaque</h3>
+      <p>Plusieurs administrations fédérales australiennes ont suspendu des services en ligne à partir du 23 décembre, sur avis de l'Australian Signals Directorate (ASD), l'agence chargée de la cybersécurité. Le régulateur des sociétés ASIC a fermé ses registres, portails et services de transaction du 23 décembre à 17 heures jusqu'au 4 janvier à 9 heures&nbsp;; il indique qu'il ne poursuivra pas les retards de déclaration causés par l'interruption, selon Bloomberg. Le fisc (ATO) coupe certains services du 24 décembre au 4 janvier, dont le registre des entreprises, et affirme que ses systèmes n'ont subi aucune intrusion. Le Trésor, le ministère des Finances et celui de l'Emploi ont suspendu d'autres portails. Les administrations invoquent la baisse des effectifs pendant les congés. Selon SBS, la directrice de l'ASD, Abigail Bradshaw, a présenté le 22 décembre au cabinet national 1&nbsp;089 signalements d'incidents entre le 1er juillet et le 21 décembre, contre 639 sur la même période un an plus tôt.</p>
+      <p class="meta">Sources&nbsp;: <a href="https://sbs.com.au/news/article/government-services-to-go-offline-over-christmas-amid-heightened-cyber-attack-risk/qvylkmb56">SBS News</a>, <a href="https://www.thestar.com.my/tech/tech-news/2026/12/23/australia-suspends-several-web-services-to-reduce-cyber-risk">Bloomberg (via The Star)</a>, <a href="https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/">BleepingComputer</a></p>
+    </article>
+    <article class="brief" id="a3">
+      <p class="zone">Japon</p>
+      <h3>KFC Japon signale une intrusion chez un prestataire d'analyse de données qui expose jusqu'à 17,45 millions de membres de son application</h3>
+      <p>Nippon KFC, qui exploite les restaurants KFC au Japon, a annoncé le 23 décembre qu'un service d'analyse de données dans le cloud, opéré par un prestataire extérieur, avait subi un accès non autorisé le 18 décembre, selon ITmedia et NHK. Une extraction de données personnelles de clients a été constatée le 19 décembre. Les informations concernées sont les noms, numéros de téléphone, dates de naissance, numéros de membre, ainsi que les numéros et codes PIN des cartes prépayées KFC&nbsp;; pour une partie des clients s'ajoutent l'adresse électronique et les identifiants des programmes de fidélité Ponta et V. Le chiffre de 17,45 millions correspond à l'ensemble des membres de l'application inclus dans l'enquête, pas au nombre de personnes dont les données ont été volées, qui n'est pas établi, selon ITmedia. L'entreprise indique ne détenir ni numéros de carte bancaire ni mots de passe. Elle a suspendu certaines fonctions des cartes prépayées et enquête sur des données de salariés qui pourraient aussi être touchées.</p>
+      <p class="meta">Sources&nbsp;: <a href="https://news.web.nhk/newsweb/na/nd-20261223de96521">NHK</a>, <a href="https://www.itmedia.co.jp/news/article/2612/24/2000004360/">ITmedia</a>, <a href="https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/">BleepingComputer</a></p>
+    </article>
+    <article class="brief" id="a4">
+      <p class="zone">Allemagne</p>
+      <h3>Verne, Pony.ai et Uber préparent des essais de robotaxis à Berlin à partir du printemps 2027</h3>
+      <p>La société croate Verne, le chinois Pony.ai et Uber ont annoncé le 23 décembre, avec le Sénat de Berlin, des essais de voitures autonomes dans la capitale allemande. Verne exploitera la flotte, équipée du système de conduite de septième génération de Pony.ai, et les trajets pourront être réservés dans les applications de Verne et d'Uber, selon CnEVPost. L'Office fédéral des véhicules à moteur (KBA) a accordé à Verne une autorisation d'essais de niveau 4, valable dans toute l'Allemagne, et l'entreprise a commencé à cartographier les rues de Berlin. Les essais, d'abord sans clients payants, doivent commencer au printemps 2027 dans le centre, puis dans des parties de Charlottenburg-Wilmersdorf, Friedrichshain-Kreuzberg et Tempelhof-Schöneberg, selon la Berliner Zeitung. Verne vise un service payant sans conducteur d'ici fin 2027&nbsp;; il lui faudra pour cela une autorisation d'exploitation du KBA et l'approbation de la zone desservie. Berlin est la troisième ville européenne du partenariat, après Zagreb, où le service commercial fonctionne depuis avril 2026, et Manchester.</p>
+      <p class="meta">Sources&nbsp;: <a href="https://www.heise.de/news/Fahrerlose-Taxis-Verne-und-Uber-planen-Tests-in-Berlin-11570689.html">Heise (dpa)</a>, <a href="https://www.berliner-zeitung.de/article/robotaxis-in-berlin-verne-ponyai-und-uber-planen-testfahrten-ab-fruehjahr-2027-10731806">Berliner Zeitung</a>, <a href="https://cnevpost.com/2026/12/23/pony-ai-verne-enter-germany-autonomous-rides-berlin-uber/">CnEVPost</a></p>
+    </article>
+    <article class="brief" id="a5">
+      <p class="zone">États-Unis</p>
+      <h3>Sam Altman propose une agence fédérale américaine qui fixerait des plafonds aux capacités des modèles d'IA les plus avancés</h3>
+      <p>Le directeur général d'OpenAI, Sam Altman, a proposé le 23 décembre, dans un message publié sur X, la création d'une agence fédérale américaine chargée des risques de l'IA. Selon TechCrunch, elle ne surveillerait que les quelques laboratoires qui développent les systèmes les plus avancés, et seulement les modèles capables de causer des dommages catastrophiques. Ces systèmes devraient respecter des limites de capacités communes et présenter un dossier de sécurité avant de les dépasser. Selon Heise, qui reprend la dpa, l'agence pourrait inspecter le développement dans ces entreprises et participerait à l'élaboration de normes internationales. Sam Altman écrit qu'elle devra à terme limiter le niveau d'intelligence de l'IA par rapport à celui des humains, limites qui pourraient être relevées avec le temps. Le message ne mentionne ni parlementaire pour porter un texte, ni budget, ni calendrier, selon SiliconANGLE.</p>
+      <p class="meta">Sources&nbsp;: <a href="https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/">TechCrunch</a>, <a href="https://www.heise.de/news/OpenAI-Chef-will-US-Behoerde-zur-KI-Regulierung-11571543.html">Heise (dpa)</a>, <a href="https://siliconangle.com/2026/12/23/sam-altman-wants-the-us-government-to-create-a-federal-agency-to-regulate-ai-systems/">SiliconANGLE</a></p>
+    </article>
+  </section>
+
+  <section class="tool" id="outil" aria-labelledby="tool-title">
+    <p class="tool-head">L'outil open source du jour</p>
+    <h2 id="tool-title">Nu Html Checker, le validateur HTML du W3C, publie un correctif après l'intrusion dans les serveurs de l'organisation</h2>
+    <div class="tool-grid">
+      <div>
+        <p>Le Nu Html Checker, aussi appelé vnu, vérifie la conformité de documents HTML, CSS et SVG. Il s'utilise en ligne de commande, comme bibliothèque Java ou comme service web&nbsp;; c'est le logiciel qui fait tourner le validateur public du W3C. Il est distribué en binaires pour Linux, Windows et macOS, en fichier Java, en image Docker et en paquets npm et Homebrew.</p>
+        <p>Le W3C a indiqué que l'attaquant qui a pénétré ses serveurs les 19 et 20 décembre est entré par ce validateur. La faille, référencée GHSA-h42g-x9f9-rgvr et notée 9,8 sur 10, permettait d'exécuter des commandes sur le serveur sans authentification au moyen de schémas fournis dans la requête. La version 26.12.22, publiée le 22 décembre, restreint les schémas acceptés&nbsp;; le dépôt demande à quiconque exploite sa propre instance du service de mettre à jour.</p>
+        <p class="meta">Dépôt&nbsp;: <a href="https://github.com/validator/validator">github.com/validator/validator</a>, consulté le 25 décembre.</p>
+      </div>
+      <dl class="facts">
+        <div><dt>Licence</dt><dd>MIT, vérifiée dans le fichier LICENSE du dépôt (copyright Fondation Mozilla, 2007-2016), licence reconnue OSI</dd></div>
+        <div><dt>Activité</dt><dd>2&nbsp;023 étoiles, 341 forks, 5&nbsp;382 commits, 2 issues et 1 pull request ouvertes au 25 décembre&nbsp;; dernière version 26.12.22.2 du 22 décembre 2026</dd></div>
+        <div><dt>Qui</dt><dd>Premier commit en juillet 2005&nbsp;; code sous copyright de la Fondation Mozilla pour le code de 2007 à 2016&nbsp;; l'essentiel des commits récents vient d'un mainteneur qui signe avec une adresse du W3C</dd></div>
+        <div><dt>À savoir</dt><dd>Le projet ne publie plus de versions majeures numérotées&nbsp;: seule la version nommée «&nbsp;latest&nbsp;» est recommandée pour la production. Les fichiers Java demandent Java 17 ou plus. Le 22 décembre, le validateur public du W3C et cinq autres services de vérification étaient toujours hors ligne, selon The Hacker News.</dd></div>
+      </dl>
+    </div>
+  </section>
+</main>
+<nav class="suite" aria-label="Autres numéros">
+  <a href="daily-technews-2026-12-24.html" rel="prev">Numéro précédent&nbsp;: <span class="num">064</span></a>
+  <a href="archives.html">Tous les numéros</a>
+</nav>
+</div>
+</body>
+</html>

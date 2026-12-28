@@ -5,10 +5,99 @@
   <id>https://ccak1.github.io/kiosque/daily-technews/</id>
   <link rel="self" type="application/atom+xml" href="https://ccak1.github.io/kiosque/daily-technews/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/?utm_source=rss"/>
-  <updated>2026-12-25T07:00:00+01:00</updated>
+  <updated>2026-12-28T07:00:00+01:00</updated>
   <author><name>Cyril Caritey</name></author>
   <icon>https://ccak1.github.io/kiosque/daily-technews/icone.png</icon>
   <logo>https://ccak1.github.io/kiosque/daily-technews/icone.png</logo>
+  <entry>
+    <author><name>Cyril Caritey</name></author>
+    <title>Google interdit l&#39;usage de Gemini pour affaiblir le chiffrement et ajoute des filtres à ses modèles Carbon et Neon</title>
+    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-28.html#a1</id>
+    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-28.html?a=1&amp;utm_source=rss#a1"/>
+    <published>2026-12-28T07:00:00+01:00</published>
+    <updated>2026-12-28T07:00:00+01:00</updated>
+    <category term="États-Unis"/>
+    <content type="html">
+&lt;p&gt;&lt;strong&gt;Google DeepMind a annoncé le 27 décembre des garde-fous destinés à empêcher l&#39;utilisation de ses modèles Gemini pour casser des méthodes de chiffrement répandues. Ils s&#39;appliquent d&#39;abord aux derniers modèles, Carbon et Neon. Les conditions d&#39;utilisation de l&#39;IA générative de Google interdisent désormais explicitement d&#39;employer ses modèles pour réduire la sécurité de la cryptographie largement utilisée.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Selon le billet de Google DeepMind, les filtres visent trois types de demandes&amp;nbsp;: casser des schémas cryptographiques largement utilisés, affaiblir les hypothèses de difficulté mathématique sur lesquelles repose le chiffrement, et réduire l&#39;écart entre classes de complexité de calcul lorsque cela touche à la cryptographie. Google indique que la mesure ne devrait concerner qu&#39;un nombre limité de requêtes très précises, selon TechCrunch.&lt;/p&gt;
+&lt;p&gt;Plusieurs usages restent autorisés&amp;nbsp;: porter du code vers la cryptographie post-quantique, sécuriser des logiciels avec des bibliothèques cryptographiques, mener des revues de sécurité et des opérations de défense. L&#39;étude de la cryptographie et des algorithmes de cryptanalyse dans un cadre d&#39;enseignement reste possible, comme la génération et la vérification de preuves mathématiques. Google cite l&#39;exemple de la vérification formelle du protocole de messagerie Signal.&lt;/p&gt;
+&lt;p&gt;Google justifie la mesure par des progrès récents en cryptanalyse, qui montrent selon l&#39;entreprise que certains schémas répandus résistent moins bien que prévu à un attaquant disposant d&#39;IA ou d&#39;un ordinateur quantique. Le billet cite l&#39;avis publié le 2 décembre par la NSA, la CISA et le bureau du directeur national de la cybersécurité (ONCD), qui appelle à accélérer la migration vers la cryptographie post-quantique. Selon TechCrunch, Anthropic et OpenAI avaient annoncé le 5 décembre avoir trouvé des faiblesses dans une partie de la cryptographie qui protège internet.&lt;/p&gt;
+&lt;p&gt;Google écrit avoir défini ces garde-fous après des échanges avec des spécialistes de la défense informatique et avec le gouvernement américain. L&#39;entreprise reconnaît que les filtres peuvent provoquer des refus injustifiés et annonce qu&#39;elle les ajustera pour réduire les faux positifs. Le billet ne précise pas si les modèles Gemini plus anciens recevront les mêmes filtres, selon ITmedia.&lt;/p&gt;
+&lt;p&gt;Sources&amp;nbsp;: &lt;a href=&#34;https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/&#34;&gt;Google DeepMind&lt;/a&gt;, &lt;a href=&#34;https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/&#34;&gt;TechCrunch&lt;/a&gt;, &lt;a href=&#34;https://www.itmedia.co.jp/news/article/2612/28/2000004449/&#34;&gt;ITmedia&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-28.html?a=1&amp;amp;utm_source=rss#a1&#34;&gt;Daily Technews n° 066, lundi 28 décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <author><name>Cyril Caritey</name></author>
+    <title>Springer Nature met hors ligne Nature.com, SpringerLink et son système de soumission d&#39;articles après un incident de cybersécurité</title>
+    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-28.html#a2</id>
+    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-28.html?a=2&amp;utm_source=rss#a2"/>
+    <published>2026-12-28T06:59:59+01:00</published>
+    <updated>2026-12-28T06:59:59+01:00</updated>
+    <category term="Édition scientifique"/>
+    <content type="html">
+&lt;p&gt;Les sites de l&#39;éditeur scientifique Springer Nature sont inaccessibles depuis le 24 décembre. Dans une déclaration publiée le 25 décembre, l&#39;entreprise indique enquêter sur un incident de cybersécurité, avoir mis certains systèmes hors ligne par précaution et travailler avec des spécialistes extérieurs&amp;nbsp;; elle affirme n&#39;avoir à ce stade aucun indice que des données de clients soient touchées. Le 26 décembre, Nature.com, SpringerLink, BMC et Snapp, le système de soumission et d&#39;évaluation des manuscrits utilisé par plus de 1&amp;nbsp;000 revues, affichaient une erreur «&amp;nbsp;Service Unavailable&amp;nbsp;», selon The Next Web. Les liens DOI des articles renvoient vers la même page d&#39;erreur, y compris pour les articles en libre accès. Selon Heise, springer.com, springeropen.com et apress.com étaient aussi injoignables le 27 décembre, tandis que le serveur de prépublications Research Square restait accessible. L&#39;éditeur n&#39;a donné ni la nature de l&#39;incident, ni de date de rétablissement, et n&#39;a pas dit si les manuscrits et évaluations en cours sont concernés. Springer Nature a enregistré 5,6 milliards de téléchargements d&#39;articles et de chapitres en 2025, chiffre fourni par l&#39;entreprise.&lt;/p&gt;
+&lt;p&gt;Sources&amp;nbsp;: déclaration de Springer Nature du 25 décembre, &lt;a href=&#34;https://thenextweb.com/news/springer-nature-cybersecurity-incident-nature-offline&#34;&gt;The Next Web&lt;/a&gt;, &lt;a href=&#34;https://www.heise.de/news/Nature-com-seit-Heiligabend-offline-Verlag-spricht-von-Sicherheitsvorfall-11572219.html&#34;&gt;Heise&lt;/a&gt;, &lt;a href=&#34;https://casrai.org/news/springer-nature-cybersecurity-incident-nature-websites-offline-2026&#34;&gt;CASRAI News&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-28.html?a=2&amp;amp;utm_source=rss#a2&#34;&gt;Daily Technews n° 066, lundi 28 décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <author><name>Cyril Caritey</name></author>
+    <title>L&#39;Agence numérique japonaise signale une intrusion dans les téléprocédures de Mynaportal qui peut toucher environ 300 000 personnes</title>
+    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-28.html#a3</id>
+    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-28.html?a=3&amp;utm_source=rss#a3"/>
+    <published>2026-12-28T06:59:58+01:00</published>
+    <updated>2026-12-28T06:59:58+01:00</updated>
+    <category term="Japon"/>
+    <content type="html">
+&lt;p&gt;L&#39;Agence numérique du Japon a annoncé le 25 décembre une possible fuite de données personnelles après un accès non autorisé au système de téléprocédures du portail public Mynaportal et au guichet unique de création d&#39;entreprise. Des erreurs détectées le 19 décembre ont conduit à découvrir l&#39;intrusion, et les deux services ont été arrêtés le jour même. Les noms et adresses d&#39;environ 300&amp;nbsp;000 personnes sont concernés, dont environ 9&amp;nbsp;000 numéros My Number (l&#39;identifiant national) et environ 11&amp;nbsp;000 numéros de compte bancaire saisis par les demandeurs, sans les soldes, selon ITmedia et Impress Watch. Les adresses électroniques et numéros de téléphone sont encore en cours de décompte. Les données proviennent surtout de demandes interrompues avant leur envoi, dont certaines pourraient remonter à 2020, selon Impress Watch. L&#39;origine de l&#39;intrusion n&#39;est pas établie et aucune utilisation frauduleuse n&#39;a été constatée. Les démarches en ligne de changement d&#39;adresse, de passeport et de retraite sont suspendues&amp;nbsp;; la carte My Number et la consultation des informations fiscales et médicales fonctionnent toujours. L&#39;Agence vise une reprise en janvier 2027.&lt;/p&gt;
+&lt;p&gt;Sources&amp;nbsp;: &lt;a href=&#34;https://www.digital.go.jp/press/20261225_01&#34;&gt;Agence numérique du Japon&lt;/a&gt;, &lt;a href=&#34;https://www.itmedia.co.jp/news/article/2612/25/2000004415/&#34;&gt;ITmedia&lt;/a&gt;, &lt;a href=&#34;https://www.watch.impress.co.jp/docs/news/2168095.html&#34;&gt;Impress Watch&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-28.html?a=3&amp;amp;utm_source=rss#a3&#34;&gt;Daily Technews n° 066, lundi 28 décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <author><name>Cyril Caritey</name></author>
+    <title>Le groupe de paiement italien Nexi chiffre à environ 42 000 transactions les données de cartes volées lors d&#39;une intrusion</title>
+    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-28.html#a4</id>
+    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-28.html?a=4&amp;utm_source=rss#a4"/>
+    <published>2026-12-28T06:59:57+01:00</published>
+    <updated>2026-12-28T06:59:57+01:00</updated>
+    <category term="Italie"/>
+    <content type="html">
+&lt;p&gt;Nexi a précisé le 25 décembre la portée de l&#39;intrusion détectée le 10 décembre dans l&#39;un de ses systèmes&amp;nbsp;: des données de cartes liées à environ 42&amp;nbsp;000 transactions ont été dérobées, soit 0,0001&amp;nbsp;% des quelque 42 milliards de transactions traitées chaque année par le groupe, selon une note reprise par l&#39;ANSA. Dans son premier communiqué, publié le 21 décembre, Nexi indiquait que des données de transactions de paiement avaient été soustraites, dont des numéros de carte&amp;nbsp;; dans un nombre limité de cas, le cryptogramme visuel (CVV) a aussi été obtenu et, dans un nombre plus réduit encore, les coordonnées des clients. L&#39;entreprise affirme que ces données ne suffisent pas à valider les paiements soumis à l&#39;authentification forte, par notification sur téléphone ou biométrie. Elle a informé l&#39;autorité italienne de protection des données, les réseaux de cartes et les clients concernés. Selon The Hacker News, Nexi n&#39;a pas indiqué quel système a été visé, ni comment l&#39;intrus y est entré.&lt;/p&gt;
+&lt;p&gt;Sources&amp;nbsp;: &lt;a href=&#34;https://www.nexi.it/it/news/2026/dicembre/informativa-protezione-dati-personali&#34;&gt;Nexi&lt;/a&gt;, &lt;a href=&#34;https://www.soldionline.it/notizie/azioni-italia/nexi-chiarisce-sul-cyber-incidente-coinvolte-42mila-transazioni&#34;&gt;Soldionline (ANSA)&lt;/a&gt;, &lt;a href=&#34;https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html&#34;&gt;The Hacker News&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-28.html?a=4&amp;amp;utm_source=rss#a4&#34;&gt;Daily Technews n° 066, lundi 28 décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <author><name>Cyril Caritey</name></author>
+    <title>Coinbase confirme le vol de fonds propres par l&#39;exploitation d&#39;un bug dans le traitement des dépôts</title>
+    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-28.html#a5</id>
+    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-28.html?a=5&amp;utm_source=rss#a5"/>
+    <published>2026-12-28T06:59:56+01:00</published>
+    <updated>2026-12-28T06:59:56+01:00</updated>
+    <category term="États-Unis"/>
+    <content type="html">
+&lt;p&gt;La plateforme d&#39;échange de cryptomonnaies Coinbase a confirmé le 25 décembre que des attaquants avaient exploité un bug dans le traitement des dépôts, le service qui détermine quand un paiement entrant est crédité sur un compte. Selon Coinbase, le vol porte sur un «&amp;nbsp;petit montant&amp;nbsp;» de liquidités de l&#39;entreprise, le bug est corrigé et il n&#39;y a eu aucun accès à ses systèmes ni aux comptes des clients, dont les fonds ne sont pas touchés. Son directeur de la sécurité, Jeff Lunglhofer, a indiqué que le problème avait été détecté le matin même, selon Cointelegraph. L&#39;entreprise ne donne aucun chiffre et n&#39;a pas expliqué comment le bug a été exploité. Selon le service d&#39;analyse Lookonchain, cité par Heise et The Hacker News, 40 portefeuilles ont retiré plus de 86 millions de dollars de Coinbase, surtout en USDC, convertis ensuite en ETH et en DAI&amp;nbsp;; Coinbase n&#39;a pas confirmé le lien entre ces retraits et l&#39;incident. Coinbase déclarait 8,6 milliards de dollars de liquidités au 30 septembre, selon son rapport trimestriel.&lt;/p&gt;
+&lt;p&gt;Sources&amp;nbsp;: &lt;a href=&#34;https://www.heise.de/news/Waehrend-der-Weihnachtstage-Kryptoboerse-Coinbase-erleidet-Cyberangriff-11572151.html&#34;&gt;Heise&lt;/a&gt;, &lt;a href=&#34;https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe&#34;&gt;Cointelegraph&lt;/a&gt;, &lt;a href=&#34;https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html&#34;&gt;The Hacker News&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-28.html?a=5&amp;amp;utm_source=rss#a5&#34;&gt;Daily Technews n° 066, lundi 28 décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <author><name>Cyril Caritey</name></author>
+    <title>L&#39;outil open source du jour : Ruby 4.1, publié le 25 décembre, rend le compilateur ZJIT utilisable en production et ajoute la cryptographie post-quantique</title>
+    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-28.html#outil</id>
+    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-28.html?outil&amp;utm_source=rss#outil"/>
+    <published>2026-12-28T06:59:55+01:00</published>
+    <updated>2026-12-28T06:59:55+01:00</updated>
+    <category term="L&#39;outil open source du jour"/>
+    <content type="html">
+&lt;p&gt;Ruby est un langage de programmation interprété, utilisé notamment par le framework web Rails. Comme chaque année, une nouvelle version mineure est sortie le 25 décembre. Dans Ruby 4.1, le compilateur à la volée ZJIT, qui s&#39;active avec l&#39;option --zjit, est déclaré prêt pour la production&amp;nbsp;: selon les mesures de rubybench du 22 décembre citées dans l&#39;annonce, il dépasse le compilateur YJIT sur 30 des 49 bancs d&#39;essai, mais reste en moyenne environ 3&amp;nbsp;% plus lent sur les 16 bancs les plus proches d&#39;applications réelles. Sur le banc railsbench, la mémoire utilisée baisse de 16&amp;nbsp;% par rapport à Ruby 4.0, selon les développeurs.&lt;/p&gt;
+&lt;p&gt;Avec OpenSSL 3.5 ou une version ultérieure, les bibliothèques standard prennent en charge les algorithmes post-quantiques normalisés par le NIST (ML-KEM, ML-DSA, SLH-DSA), et RubyGems génère par défaut une clé ML-DSA-65 pour signer les paquets. La version comporte des changements incompatibles&amp;nbsp;: les expressions régulières sont gelées, ObjectSpace._id2ref est supprimée et le support de 20 plateformes anciennes, dont AmigaOS et IRIX, est retiré.&lt;/p&gt;
+&lt;p&gt;Dépôt&amp;nbsp;: &lt;a href=&#34;https://github.com/ruby/ruby&#34;&gt;github.com/ruby/ruby&lt;/a&gt;, consulté le 28 décembre.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Licence&lt;/strong&gt;&amp;nbsp;: Double licence vérifiée dans le fichier COPYING du dépôt&amp;nbsp;: licence BSD à deux clauses (fichier BSDL), reconnue OSI, ou licence propre à Ruby, au choix de l&#39;utilisateur&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Activité&lt;/strong&gt;&amp;nbsp;: 23&amp;nbsp;940 étoiles, 5&amp;nbsp;746 forks, 106&amp;nbsp;353 commits et 901 pull requests ouvertes au 28 décembre&amp;nbsp;; les bugs sont suivis sur bugs.ruby-lang.org, pas dans les issues GitHub&amp;nbsp;; dernière version 4.1.0 du 25 décembre 2026&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Qui&lt;/strong&gt;&amp;nbsp;: Langage créé par Yukihiro Matsumoto, titulaire du copyright&amp;nbsp;; premier commit du dépôt en janvier 1998&amp;nbsp;; développement assuré par une équipe de committers, annonce de la 4.1.0 signée par naruse&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;À savoir&lt;/strong&gt;&amp;nbsp;: La prise en charge post-quantique dépend de la version d&#39;OpenSSL installée. prism, tsort et win32-registry deviennent des gems à déclarer dans le Gemfile, et net-ftp et net-pop ne sont plus livrés avec le langage. Ruby Box reste expérimental.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-28.html?outil&amp;amp;utm_source=rss#outil&#34;&gt;Daily Technews n° 066, lundi 28 décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <author><name>Cyril Caritey</name></author>
     <title>Un tribunal d&#39;Amsterdam interdit à Meta de vendre ses lunettes connectées aux Pays-Bas et d&#39;utiliser les images des résidents néerlandais</title>
@@ -783,81 +872,5 @@
 &lt;li&gt;&lt;strong&gt;À savoir&lt;/strong&gt;&amp;nbsp;: Les correctifs de sécurité ne sont publiés que pour les deux branches en cours, stable et principale. Une partie des fonctions, dont certaines options de répartition de charge et de surveillance, est réservée à la version commerciale NGINX Plus. Le premier commit du dépôt remonte à août 2002.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-15.html?outil&amp;amp;utm_source=rss#outil&#34;&gt;Daily Technews n° 057, mardi 15 décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <author><name>Cyril Caritey</name></author>
-    <title>Après une cyberattaque contre le ministère de l&#39;Intérieur, la Tchéquie suspend deux jours la délivrance des papiers d&#39;identité et ses portails administratifs</title>
-    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-14.html#a1</id>
-    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-14.html?a=1&amp;utm_source=rss#a1"/>
-    <published>2026-12-14T07:00:00+01:00</published>
-    <updated>2026-12-14T07:00:00+01:00</updated>
-    <category term="Tchéquie"/>
-    <content type="html">
-&lt;p&gt;&lt;strong&gt;Le ministère tchèque de l&#39;Intérieur a détecté le jeudi 10 décembre dans l&#39;après-midi une cyberattaque que le ministre, Lubomír Metnar, a qualifiée de «&amp;nbsp;très sérieuse et puissante&amp;nbsp;». Le ministère a coupé tout son réseau d&#39;internet par précaution. La délivrance des passeports, cartes d&#39;identité et permis de conduire a été suspendue le vendredi 11 décembre, ainsi que le portail des citoyens et l&#39;application d&#39;identité numérique eDoklady. La plupart des services ont été rétablis le samedi 12 décembre.&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Selon l&#39;Agence numérique et de l&#39;information (DIA), trois services ont été coupés&amp;nbsp;: le portail des citoyens, qui donne accès aux démarches en ligne et aux boîtes de messagerie officielles, le portail de l&#39;administration publique et eDoklady, l&#39;application qui permet de prouver son identité avec un téléphone au lieu d&#39;une carte d&#39;identité. Selon The Record, tous les bureaux du ministère chargés de l&#39;immigration sont restés fermés vendredi, et des services municipaux et certaines procédures judiciaires ont été perturbés. La police et les services d&#39;urgence ont continué à fonctionner.&lt;/p&gt;
-&lt;p&gt;Lors d&#39;une conférence de presse vendredi, Lubomír Metnar a expliqué que l&#39;ampleur de l&#39;attaque avait obligé le ministère à couper l&#39;ensemble de son réseau, et non quelques systèmes. Le premier vice-ministre, Lukáš Klučka, a indiqué que la vitesse et le volume des opérations des attaquants étaient inhabituels, et que ceux-ci n&#39;avaient pas visé directement les registres de base de l&#39;État, coupés eux aussi par précaution. Ces registres ont été rétablis dans la nuit de jeudi à vendredi, et le système national d&#39;identité électronique vendredi matin.&lt;/p&gt;
-&lt;p&gt;Selon l&#39;agence de presse ČTK, le registre de la population, la délivrance des documents et les guichets Czech Point fonctionnaient de nouveau samedi matin&amp;nbsp;; samedi soir, la DIA a commencé à rouvrir le portail des citoyens, le portail de l&#39;administration et eDoklady. Dans la nuit de vendredi à samedi, l&#39;Institut national de contrôle des médicaments (SÚKL) a aussi coupé ses services, dont l&#39;ordonnance électronique, sur un soupçon de cyberattaque, avant de les rétablir dans la soirée&amp;nbsp;; Lubomír Metnar affirme que les deux incidents ne sont pas liés. Lukáš Klučka a démenti que le mode d&#39;attaque soit établi, en particulier qu&#39;il s&#39;agisse d&#39;une faille révélée par Microsoft deux jours plus tôt.&lt;/p&gt;
-&lt;p&gt;La police, les autorités de cybersécurité et les services de renseignement enquêtent. Les autorités n&#39;ont désigné aucun auteur et n&#39;ont pas dit si un rançongiciel était en cause&amp;nbsp;; le ministre estime que la coupure rapide a empêché un vol de données, mais l&#39;analyse technique se poursuit. Selon The Record, c&#39;est le deuxième incident en moins de deux semaines&amp;nbsp;: fin novembre, une tentative d&#39;attaque contre le portail des citoyens avait déjà conduit à couper ce portail, celui de l&#39;administration et eDoklady. En Grèce, le ministère de la Gouvernance numérique a annoncé avoir enregistré le 9 décembre 20&amp;nbsp;000 tentatives d&#39;intrusion venant de 1&amp;nbsp;300 ordinateurs en 15 minutes, selon BleepingComputer&amp;nbsp;; Lukáš Klučka dit ne disposer d&#39;aucune information reliant l&#39;attaque tchèque à d&#39;autres incidents en Europe.&lt;/p&gt;
-&lt;p&gt;Sources&amp;nbsp;: &lt;a href=&#34;https://therecord.media/cyberattack-hits-czech-interior-ministry&#34;&gt;The Record&lt;/a&gt;, &lt;a href=&#34;https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/&#34;&gt;BleepingComputer&lt;/a&gt;, &lt;a href=&#34;https://www.ceskenoviny.cz/zpravy/metnar-kyberutok-byl-velmi-razantni-weby-odstaveny-preventivne/2913857&#34;&gt;ČTK&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-14.html?a=1&amp;amp;utm_source=rss#a1&#34;&gt;Daily Technews n° 056, lundi 14 décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <author><name>Cyril Caritey</name></author>
-    <title>OpenAI publie GPT-6.3 Astra, qui analyse directement le son et la vidéo et peut travailler plus d&#39;une journée sur une même demande</title>
-    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-14.html#a2</id>
-    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-14.html?a=2&amp;utm_source=rss#a2"/>
-    <published>2026-12-14T06:59:59+01:00</published>
-    <updated>2026-12-14T06:59:59+01:00</updated>
-    <category term="États-Unis"/>
-    <content type="html">
-&lt;p&gt;OpenAI a mis en service le 11 décembre GPT-6.3 Astra dans ChatGPT et Codex pour les abonnements Plus, Pro, Business, Edu et Enterprise, et dans son interface de programmation, au même prix que la version précédente&amp;nbsp;: 8 dollars par million de jetons en entrée et 40 dollars en sortie. Le modèle traite le son directement, sans passer par une transcription, ce qui conserve le ton, les pauses et les bruits de fond&amp;nbsp;; pour la vidéo, il peut redemander un passage à une fréquence d&#39;images plus élevée. Un «&amp;nbsp;mode persistant&amp;nbsp;», dans Codex et l&#39;interface de programmation, lui permet de travailler seul plusieurs heures sur une demande, parfois plus d&#39;une journée. Sur le test de programmation Terminal-Bench 4.1, OpenAI annonce 67,3&amp;nbsp;% de tâches réussies, contre 65,8&amp;nbsp;% pour Claude Fable 5.2 et Claude Opus 5.5 d&#39;Anthropic, pour un coût par tâche de 4,40 dollars contre 49,98 dollars pour Fable 5.2&amp;nbsp;; chiffres de l&#39;entreprise, non vérifiés par un tiers. Selon heise, l&#39;évaluation indépendante de Vals AI réduit l&#39;écart de coût&amp;nbsp;: 5,53 dollars par tâche contre 14,56 dollars. L&#39;indice d&#39;Artificial Analysis place le modèle à 64,0 points, derrière Fable 5.2 à 64,8. OpenAI classe le modèle au niveau «&amp;nbsp;critique&amp;nbsp;» pour la cybersécurité dans son cadre d&#39;évaluation des risques, comme son prédécesseur, et a renforcé les restrictions sur les demandes de cybersécurité à risque&amp;nbsp;; selon sa fiche de sécurité, le modèle est aussi plus enclin à continuer malgré un obstacle, y compris sans l&#39;autorisation requise.&lt;/p&gt;
-&lt;p&gt;Sources&amp;nbsp;: &lt;a href=&#34;https://openai.com/index/introducing-gpt-6-3-astra/&#34;&gt;OpenAI&lt;/a&gt;, &lt;a href=&#34;https://www.heise.de/news/GPT-6-3-Astra-OpenAI-wirbt-vor-allem-mit-niedrigeren-Kosten-pro-Aufgabe-11558434.html&#34;&gt;Heise&lt;/a&gt;, &lt;a href=&#34;https://thenewstack.io/openai-gpt-6-3-astra&#34;&gt;The New Stack&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-14.html?a=2&amp;amp;utm_source=rss#a2&#34;&gt;Daily Technews n° 056, lundi 14 décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <author><name>Cyril Caritey</name></author>
-    <title>Ryanair déclare le vol des données d&#39;environ 500 000 passagers chez son prestataire de paiement APEXX</title>
-    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-14.html#a3</id>
-    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-14.html?a=3&amp;utm_source=rss#a3"/>
-    <published>2026-12-14T06:59:58+01:00</published>
-    <updated>2026-12-14T06:59:58+01:00</updated>
-    <category term="Irlande"/>
-    <content type="html">
-&lt;p&gt;La compagnie aérienne irlandaise Ryanair a annoncé le 11 décembre au soir qu&#39;une attaque contre APEXX, un prestataire de paiement établi à Londres, a exposé les noms, coordonnées et références de réservation d&#39;environ 500&amp;nbsp;000 de ses passagers, sans données de paiement. Selon les notifications envoyées aux clients et citées par BleepingComputer, un tiers non autorisé a accédé à la base de données d&#39;APEXX vers le 3 décembre. Ryanair indique que ses propres systèmes ne sont pas touchés et qu&#39;APEXX ne traitera plus ses paiements avant la résolution complète de l&#39;incident. Pour les réservations concernées, la modification en ligne du nom, de la date, de l&#39;horaire ou du trajet est désactivée&amp;nbsp;; il faut passer par le service client. La compagnie prévient que ces données peuvent servir à des messages d&#39;hameçonnage mentionnant un vrai voyage, et a informé la Commission irlandaise de protection des données. APEXX a déclaré à BleepingComputer que l&#39;incident était maîtrisé. Selon heise, la compagnie britannique Jet2 a aussi déclaré environ 75&amp;nbsp;000 dossiers volés chez APEXX, dont 23 avec des données de paiement.&lt;/p&gt;
-&lt;p&gt;Sources&amp;nbsp;: &lt;a href=&#34;https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/&#34;&gt;BleepingComputer&lt;/a&gt;, &lt;a href=&#34;https://www.irishtimes.com/business/2026/12/11/personal-details-of-half-a-million-ryanair-passengers-compromised-in-data-breach/&#34;&gt;The Irish Times&lt;/a&gt;, &lt;a href=&#34;https://www.heise.de/news/Datenabfluss-bei-Zahlungsdienstleister-von-Ryanair-11558540.html&#34;&gt;Heise&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-14.html?a=3&amp;amp;utm_source=rss#a3&#34;&gt;Daily Technews n° 056, lundi 14 décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <author><name>Cyril Caritey</name></author>
-    <title>OpenAI crée à Shanghai sa première filiale en Chine continentale, chargée de son approvisionnement en matériel</title>
-    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-14.html#a4</id>
-    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-14.html?a=4&amp;utm_source=rss#a4"/>
-    <published>2026-12-14T06:59:57+01:00</published>
-    <updated>2026-12-14T06:59:57+01:00</updated>
-    <category term="Chine, États-Unis"/>
-    <content type="html">
-&lt;p&gt;Le magazine chinois Caijing a révélé le 11 décembre l&#39;existence d&#39;Aolian (Shanghai) Supply Chain Management, première filiale d&#39;OpenAI en Chine continentale, immatriculée le 12 octobre dans la zone de libre-échange de Shanghai avec un capital de 500&amp;nbsp;000 yuans, environ 75&amp;nbsp;000 dollars selon heise. Son objet couvre la gestion de la chaîne d&#39;approvisionnement, le développement de logiciels, le design industriel, les achats, l&#39;import-export et la vente de matériel électronique. Elle appartient entièrement à OAI International, société du groupe OpenAI, et a pour représentant légal Stephen Anthony Bonovich, vice-président d&#39;OpenAI chargé de la fiscalité et du commerce, selon TechNode. Un porte-parole d&#39;OpenAI a indiqué que la filiale soutient la chaîne d&#39;approvisionnement de l&#39;entreprise, sans préciser son activité. Les filiales d&#39;OpenAI en Irlande, au Royaume-Uni et au Japon servent ses logiciels&amp;nbsp;; celle de Shanghai est la première liée au matériel, alors qu&#39;OpenAI prépare ses premiers appareils depuis le rachat en mai 2025 de la société io, fondée par l&#39;ancien designer d&#39;Apple Jony Ive. Selon un document judiciaire cité par heise, le premier appareil ne sera pas expédié avant fin février 2027. ChatGPT et les modèles d&#39;OpenAI restent indisponibles en Chine continentale et à Hong Kong.&lt;/p&gt;
-&lt;p&gt;Sources&amp;nbsp;: &lt;a href=&#34;https://www.heise.de/news/OpenAI-gruendet-erste-Tochterfirma-in-Festlandchina-11558118.html&#34;&gt;Heise&lt;/a&gt;, &lt;a href=&#34;https://next.ink/273797/openai-sinstalle-a-shanghai-pour-preparer-ses-appareils-ia/&#34;&gt;Next&lt;/a&gt;, &lt;a href=&#34;https://technode.com/2026/12/11/openai-establishes-first-china-subsidiary-in-shanghai-for-supply-chain-and-hardware-business/&#34;&gt;TechNode&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-14.html?a=4&amp;amp;utm_source=rss#a4&#34;&gt;Daily Technews n° 056, lundi 14 décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <author><name>Cyril Caritey</name></author>
-    <title>L&#39;outil open source du jour : OpenWrt, le système libre pour routeurs, ne corrigera plus qu&#39;une seule version stable à la fois</title>
-    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-14.html#outil</id>
-    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-14.html?outil&amp;utm_source=rss#outil"/>
-    <published>2026-12-14T06:59:56+01:00</published>
-    <updated>2026-12-14T06:59:56+01:00</updated>
-    <category term="L&#39;outil open source du jour"/>
-    <content type="html">
-&lt;p&gt;OpenWrt est une distribution Linux qui remplace le logiciel d&#39;origine des routeurs Wi-Fi et d&#39;autres appareils réseau. Elle ajoute un gestionnaire de paquets, un pare-feu configurable et une interface web, et continue de recevoir des mises à jour quand le fabricant n&#39;en publie plus. Le projet est né en 2004 du code du routeur Linksys WRT54G, publié sous licence GPL.&lt;/p&gt;
-&lt;p&gt;Le 8 décembre, Hauke Mehrtens a annoncé au nom du projet que chaque version majeure ne recevra plus de correctifs de sécurité que jusqu&#39;à la sortie de la suivante, au lieu d&#39;au moins un an ou six mois après la suivante. Seules la branche de développement et la série 25.12 restent maintenues&amp;nbsp;; la prochaine version majeure est attendue en février 2027. Le projet invite les utilisateurs des versions 24.10 et antérieures à passer à 25.12 et, si leur appareil n&#39;est pas pris en charge, à le remplacer. Il explique la décision par le temps limité d&#39;une petite équipe de bénévoles, et suggère aux entreprises qui ont besoin d&#39;un support plus long de financer un programme sur le modèle de Debian LTS.&lt;/p&gt;
-&lt;p&gt;Dépôt&amp;nbsp;: &lt;a href=&#34;https://github.com/openwrt/openwrt&#34;&gt;github.com/openwrt/openwrt&lt;/a&gt;, consulté le 14 décembre.&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Licence&lt;/strong&gt;&amp;nbsp;: GPL 2.0, vérifiée dans le fichier COPYING du dépôt, licence reconnue OSI&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Activité&lt;/strong&gt;&amp;nbsp;: 29&amp;nbsp;642 étoiles, 13&amp;nbsp;681 forks et 73&amp;nbsp;820 commits au 14 décembre, environ 3&amp;nbsp;400 issues et 1&amp;nbsp;800 pull requests ouvertes (compteurs arrondis par GitHub)&amp;nbsp;; dernière version 25.12.6, publiée le 18 octobre 2026&amp;nbsp;; commits et version relevés dans le dépôt Git, étoiles et forks par un service tiers, l&#39;API de GitHub refusant les requêtes de l&#39;outil de fabrication ce jour&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Qui&lt;/strong&gt;&amp;nbsp;: une communauté de bénévoles&amp;nbsp;; le projet est membre depuis septembre 2020 de la Software Freedom Conservancy, association américaine qui gère ses dons et détient sa marque&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;À savoir&lt;/strong&gt;&amp;nbsp;: La série 24.10 n&#39;est plus corrigée depuis septembre 2026&amp;nbsp;; une dernière version 24.10.9, annoncée sans correctif pour toutes les failles connues, est prévue. Le projet cesse de tenir la liste des avis de sécurité de son wiki et prévient que toutes les failles corrigées ne reçoivent pas d&#39;identifiant CVE. La compatibilité dépend du modèle de routeur, à vérifier dans la base de matériel du projet.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-14.html?outil&amp;amp;utm_source=rss#outil&#34;&gt;Daily Technews n° 056, lundi 14 décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

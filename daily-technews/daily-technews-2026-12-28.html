@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daily Technews, édition du 28 décembre 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@500;700&family=Abril+Fatface&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --paper: #E9E9E6;
+    --ink: #141414;
+    --muted: #5C5C59;
+    --hair: #B9B9B4;
+    --accent-rule: #141414;
+    --accent: #B3243F;
+    --band-bg: #141414;
+    --band-ink: #E9E9E6;
+    --mast: "Archivo Black", "Arial Black", Impact, sans-serif;
+    --grot: "Space Grotesk", "Helvetica Neue", Arial, sans-serif;
+    --didone: "Abril Fatface", "Bodoni 72", Didot, Georgia, serif;
+    --text: "Source Serif 4", Georgia, "Times New Roman", serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --paper: #161616; --ink: #ECECE8; --muted: #A3A39E; --hair: #3A3A37;
+      --accent-rule: #ECECE8; --accent: #F08CA0; --band-bg: #ECECE8; --band-ink: #161616;
+    }
+  }
+  :root[data-theme="dark"] {
+    --paper: #161616; --ink: #ECECE8; --muted: #A3A39E; --hair: #3A3A37;
+    --accent-rule: #ECECE8; --accent: #F08CA0; --band-bg: #ECECE8; --band-ink: #161616;
+  }
+
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--text); font-size: 1.1875rem; line-height: 1.62; }
+  .page { max-width: 1180px; margin: 0 auto; padding: 1rem 1.125rem 0; }
+
+  a { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+  a:hover { color: var(--accent); }
+  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+  /* Manchette */
+  .topline { display: flex; justify-content: flex-end; align-items: baseline; gap: 1rem; }
+  .issue { font-family: var(--didone); font-size: 1.75rem; line-height: 1; }
+  .price { font-family: var(--grot); font-weight: 700; font-size: 1.125rem; line-height: 1; margin: 0; }
+  .title {
+    font-family: var(--mast); font-weight: 400; text-transform: uppercase;
+    font-size: clamp(2.4rem, 13vw, 5.4rem); line-height: .88; letter-spacing: -.02em;
+    margin: .35rem 0 .6rem;
+  }
+  .title span { display: block; }
+  .dateline {
+    border-top: 2px solid var(--ink); padding: .55rem 0 0;
+    font-family: var(--text); font-size: .8125rem; letter-spacing: .14em; text-transform: uppercase;
+  }
+
+  /* Sommaire */
+  .contents {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 1rem 1.25rem;
+    margin: 1.1rem 0 0; padding: .9rem 0 1rem;
+    border-top: 1px solid var(--accent-rule); border-bottom: 1px solid var(--accent-rule);
+  }
+  .contents a { text-decoration: none; display: block; }
+  .contents .num { font-family: var(--grot); font-weight: 700; font-size: 1.0625rem; display: block; line-height: 1.1; }
+  .contents .what { font-family: var(--text); font-size: .875rem; line-height: 1.3; color: var(--muted); display: block; margin-top: .2rem; }
+  .contents a:hover .what { color: var(--accent); }
+
+  /* Rubriques et titres */
+  .zone, .tool-head {
+    font-family: var(--grot); font-weight: 500; font-size: .75rem; letter-spacing: .22em; text-transform: uppercase;
+    color: var(--muted); margin: 0 0 .6rem;
+  }
+  h2, h3 { font-family: var(--grot); font-weight: 700; letter-spacing: -.02em; margin: 0; }
+
+  main { display: block; }
+  .lead { padding: 1.6rem 0 1.8rem; border-bottom: 1px solid var(--ink); }
+  .lead h2 { font-size: clamp(2rem, 6.4vw, 3.1rem); line-height: 1.02; }
+  .lead .deck { font-size: 1.3125rem; line-height: 1.42; margin: .9rem 0 1.2rem; }
+  .lead .body p { margin: 0 0 1rem; }
+  .lead .body p:last-child { margin-bottom: 0; }
+
+  .meta { font-size: .9375rem; font-style: italic; color: var(--muted); margin: 1rem 0 0; line-height: 1.5; }
+
+  .briefs { display: block; }
+  .brief { padding: 1.5rem 0; border-bottom: 1px solid var(--hair); }
+  .brief h3 { font-size: 1.5rem; line-height: 1.08; margin-bottom: .65rem; }
+  .brief p:not(.zone):not(.meta) { margin: 0; font-size: 1.125rem; line-height: 1.6; }
+  .brief p.meta, .tool p.meta { font-size: .9375rem; line-height: 1.5; margin-top: 1rem; }
+
+  /* Outil */
+  .tool { padding: 1.6rem 0 2rem; }
+  .tool h2 { font-size: clamp(1.75rem, 5vw, 2.5rem); line-height: 1.04; margin-bottom: .8rem; }
+  .tool-grid { display: grid; grid-template-columns: 1fr; gap: 1.25rem; }
+  .tool p { margin: 0 0 .9rem; }
+  dl.facts { margin: 0; border-top: 1px solid var(--hair); }
+  dl.facts div { display: grid; grid-template-columns: 6.5rem 1fr; gap: .75rem; padding: .6rem 0; border-bottom: 1px solid var(--hair); }
+  dl.facts dt { font-family: var(--grot); font-weight: 700; font-size: 1rem; }
+  dl.facts dd { margin: 0; font-size: 1.0625rem; line-height: 1.45; }
+
+  /* Bandeau de pied */
+  .band { background: var(--band-bg); color: var(--band-ink); margin: 0 -1.125rem; padding: .7rem 1.125rem; font-family: var(--grot); font-size: .75rem; letter-spacing: .04em; }
+
+  @media (min-width: 900px) {
+    .page { padding: 1.5rem 2rem 0; }
+    .title span { display: inline; }
+    .title { font-size: clamp(4rem, 8.4vw, 6.2rem); }
+    .contents { grid-template-columns: repeat(6, 1fr); }
+    main { display: grid; grid-template-columns: repeat(12, 1fr); column-gap: 0; }
+    .briefs { display: contents; }
+    .lead { grid-column: 1 / 9; padding-right: 2rem; border-bottom: 0; }
+    .lead .body { column-count: 2; column-gap: 2rem; }
+    .lead .body p { break-inside: avoid; }
+    .brief { border-bottom: 0; }
+    .brief:nth-child(1) { grid-column: 9 / 13; border-left: 1px solid var(--hair); padding: 1.6rem 0 1.8rem 2rem; }
+    .brief:nth-child(n+2) { border-top: 1px solid var(--ink); padding: 1.6rem 1.75rem 1.8rem; border-left: 1px solid var(--hair); }
+    .brief:nth-child(2) { grid-column: 1 / 5; padding-left: 0; border-left: 0; }
+    .brief:nth-child(3) { grid-column: 5 / 9; }
+    .brief:nth-child(4) { grid-column: 9 / 13; padding-right: 0; }
+    .tool { grid-column: 1 / 13; border-top: 1px solid var(--ink); }
+    .tool-grid { grid-template-columns: 1.15fr 1fr; gap: 2.5rem; }
+    .band { margin: 0 -2rem; padding: .7rem 2rem; }
+  }
+</style>
+<style>code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.88em;background:rgba(0,0,0,.06);padding:0 .25em;border-radius:3px}</style>
+<style id="suite">
+  .title { margin-top: 0; }
+  .dateline { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: .25rem 1rem; }
+  .dateline .price { font: inherit; }
+  .dateline .price::before { content: "•"; margin: 0 .7em; }
+  /* Séparations entre articles en gris */
+  .lead { border-bottom-color: var(--hair); }
+  @media (min-width: 900px) {
+    .brief:nth-child(n+2), .tool { border-top-color: var(--hair); }
+  }
+  .dateline .issue { letter-spacing: 0; }
+  .suite { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 1.5rem; border-top: 1px solid var(--accent-rule); margin-top: .5rem; padding: .9rem 0 1.1rem; font-family: var(--grot); font-weight: 500; font-size: .9375rem; }
+  .suite a { text-decoration: none; }
+  .suite .num { font-family: var(--didone); font-weight: 400; }
+</style>
+<link rel="icon" type="image/png" href="icone.png">
+<link rel="apple-touch-icon" href="icone.png">
+<script defer src="https://basktide-umami.vercel.app/script.js" data-website-id="91da3e1b-784a-4d76-a1b7-6745da3ff092" data-domains="ccak1.github.io"></script>
+</head>
+<body>
+<div class="page">
+
+  <header>
+  <h1 class="title"><span>Daily </span><span>Technews</span></h1>
+  <div class="dateline"><span>Lundi 28 décembre 2026<span class="price">3,57&nbsp;€</span></span><span class="issue" aria-label="Numéro 66">066</span></div>
+</header>
+<nav class="contents" aria-label="Sommaire">
+  <a href="#a1"><span class="num">1</span><span class="what">Google interdit l'usage de Gemini pour affaiblir le chiffrement</span></a>
+  <a href="#a2"><span class="num">2</span><span class="what">Springer Nature coupe Nature.com et SpringerLink après un incident de cybersécurité</span></a>
+  <a href="#a3"><span class="num">3</span><span class="what">Intrusion dans les téléprocédures de Mynaportal&nbsp;: environ 300&nbsp;000 personnes concernées</span></a>
+  <a href="#a4"><span class="num">4</span><span class="what">Nexi chiffre à environ 42&nbsp;000 transactions les données de cartes volées</span></a>
+  <a href="#a5"><span class="num">5</span><span class="what">Coinbase confirme un vol de fonds propres par un bug de traitement des dépôts</span></a>
+  <a href="#outil"><span class="num">+</span><span class="what">L'outil open source&nbsp;: Ruby 4.1</span></a>
+</nav>
+<main>
+  <article class="lead" id="a1">
+    <p class="zone">États-Unis</p>
+    <h2>Google interdit l'usage de Gemini pour affaiblir le chiffrement et ajoute des filtres à ses modèles Carbon et Neon</h2>
+    <p class="deck">Google DeepMind a annoncé le 27 décembre des garde-fous destinés à empêcher l'utilisation de ses modèles Gemini pour casser des méthodes de chiffrement répandues. Ils s'appliquent d'abord aux derniers modèles, Carbon et Neon. Les conditions d'utilisation de l'IA générative de Google interdisent désormais explicitement d'employer ses modèles pour réduire la sécurité de la cryptographie largement utilisée.</p>
+    <div class="body">
+      <p>Selon le billet de Google DeepMind, les filtres visent trois types de demandes&nbsp;: casser des schémas cryptographiques largement utilisés, affaiblir les hypothèses de difficulté mathématique sur lesquelles repose le chiffrement, et réduire l'écart entre classes de complexité de calcul lorsque cela touche à la cryptographie. Google indique que la mesure ne devrait concerner qu'un nombre limité de requêtes très précises, selon TechCrunch.</p>
+      <p>Plusieurs usages restent autorisés&nbsp;: porter du code vers la cryptographie post-quantique, sécuriser des logiciels avec des bibliothèques cryptographiques, mener des revues de sécurité et des opérations de défense. L'étude de la cryptographie et des algorithmes de cryptanalyse dans un cadre d'enseignement reste possible, comme la génération et la vérification de preuves mathématiques. Google cite l'exemple de la vérification formelle du protocole de messagerie Signal.</p>
+      <p>Google justifie la mesure par des progrès récents en cryptanalyse, qui montrent selon l'entreprise que certains schémas répandus résistent moins bien que prévu à un attaquant disposant d'IA ou d'un ordinateur quantique. Le billet cite l'avis publié le 2 décembre par la NSA, la CISA et le bureau du directeur national de la cybersécurité (ONCD), qui appelle à accélérer la migration vers la cryptographie post-quantique. Selon TechCrunch, Anthropic et OpenAI avaient annoncé le 5 décembre avoir trouvé des faiblesses dans une partie de la cryptographie qui protège internet.</p>
+      <p>Google écrit avoir défini ces garde-fous après des échanges avec des spécialistes de la défense informatique et avec le gouvernement américain. L'entreprise reconnaît que les filtres peuvent provoquer des refus injustifiés et annonce qu'elle les ajustera pour réduire les faux positifs. Le billet ne précise pas si les modèles Gemini plus anciens recevront les mêmes filtres, selon ITmedia.</p>
+    </div>
+    <p class="meta">Sources&nbsp;: <a href="https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/">Google DeepMind</a>, <a href="https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/">TechCrunch</a>, <a href="https://www.itmedia.co.jp/news/article/2612/28/2000004449/">ITmedia</a></p>
+  </article>
+
+  <section class="briefs" aria-label="Les autres infos du jour">
+    <article class="brief" id="a2">
+      <p class="zone">Édition scientifique</p>
+      <h3>Springer Nature met hors ligne Nature.com, SpringerLink et son système de soumission d'articles après un incident de cybersécurité</h3>
+      <p>Les sites de l'éditeur scientifique Springer Nature sont inaccessibles depuis le 24 décembre. Dans une déclaration publiée le 25 décembre, l'entreprise indique enquêter sur un incident de cybersécurité, avoir mis certains systèmes hors ligne par précaution et travailler avec des spécialistes extérieurs&nbsp;; elle affirme n'avoir à ce stade aucun indice que des données de clients soient touchées. Le 26 décembre, Nature.com, SpringerLink, BMC et Snapp, le système de soumission et d'évaluation des manuscrits utilisé par plus de 1&nbsp;000 revues, affichaient une erreur «&nbsp;Service Unavailable&nbsp;», selon The Next Web. Les liens DOI des articles renvoient vers la même page d'erreur, y compris pour les articles en libre accès. Selon Heise, springer.com, springeropen.com et apress.com étaient aussi injoignables le 27 décembre, tandis que le serveur de prépublications Research Square restait accessible. L'éditeur n'a donné ni la nature de l'incident, ni de date de rétablissement, et n'a pas dit si les manuscrits et évaluations en cours sont concernés. Springer Nature a enregistré 5,6 milliards de téléchargements d'articles et de chapitres en 2025, chiffre fourni par l'entreprise.</p>
+      <p class="meta">Sources&nbsp;: déclaration de Springer Nature du 25 décembre, <a href="https://thenextweb.com/news/springer-nature-cybersecurity-incident-nature-offline">The Next Web</a>, <a href="https://www.heise.de/news/Nature-com-seit-Heiligabend-offline-Verlag-spricht-von-Sicherheitsvorfall-11572219.html">Heise</a>, <a href="https://casrai.org/news/springer-nature-cybersecurity-incident-nature-websites-offline-2026">CASRAI News</a></p>
+    </article>
+    <article class="brief" id="a3">
+      <p class="zone">Japon</p>
+      <h3>L'Agence numérique japonaise signale une intrusion dans les téléprocédures de Mynaportal qui peut toucher environ 300&nbsp;000 personnes</h3>
+      <p>L'Agence numérique du Japon a annoncé le 25 décembre une possible fuite de données personnelles après un accès non autorisé au système de téléprocédures du portail public Mynaportal et au guichet unique de création d'entreprise. Des erreurs détectées le 19 décembre ont conduit à découvrir l'intrusion, et les deux services ont été arrêtés le jour même. Les noms et adresses d'environ 300&nbsp;000 personnes sont concernés, dont environ 9&nbsp;000 numéros My Number (l'identifiant national) et environ 11&nbsp;000 numéros de compte bancaire saisis par les demandeurs, sans les soldes, selon ITmedia et Impress Watch. Les adresses électroniques et numéros de téléphone sont encore en cours de décompte. Les données proviennent surtout de demandes interrompues avant leur envoi, dont certaines pourraient remonter à 2020, selon Impress Watch. L'origine de l'intrusion n'est pas établie et aucune utilisation frauduleuse n'a été constatée. Les démarches en ligne de changement d'adresse, de passeport et de retraite sont suspendues&nbsp;; la carte My Number et la consultation des informations fiscales et médicales fonctionnent toujours. L'Agence vise une reprise en janvier 2027.</p>
+      <p class="meta">Sources&nbsp;: <a href="https://www.digital.go.jp/press/20261225_01">Agence numérique du Japon</a>, <a href="https://www.itmedia.co.jp/news/article/2612/25/2000004415/">ITmedia</a>, <a href="https://www.watch.impress.co.jp/docs/news/2168095.html">Impress Watch</a></p>
+    </article>
+    <article class="brief" id="a4">
+      <p class="zone">Italie</p>
+      <h3>Le groupe de paiement italien Nexi chiffre à environ 42&nbsp;000 transactions les données de cartes volées lors d'une intrusion</h3>
+      <p>Nexi a précisé le 25 décembre la portée de l'intrusion détectée le 10 décembre dans l'un de ses systèmes&nbsp;: des données de cartes liées à environ 42&nbsp;000 transactions ont été dérobées, soit 0,0001&nbsp;% des quelque 42 milliards de transactions traitées chaque année par le groupe, selon une note reprise par l'ANSA. Dans son premier communiqué, publié le 21 décembre, Nexi indiquait que des données de transactions de paiement avaient été soustraites, dont des numéros de carte&nbsp;; dans un nombre limité de cas, le cryptogramme visuel (CVV) a aussi été obtenu et, dans un nombre plus réduit encore, les coordonnées des clients. L'entreprise affirme que ces données ne suffisent pas à valider les paiements soumis à l'authentification forte, par notification sur téléphone ou biométrie. Elle a informé l'autorité italienne de protection des données, les réseaux de cartes et les clients concernés. Selon The Hacker News, Nexi n'a pas indiqué quel système a été visé, ni comment l'intrus y est entré.</p>
+      <p class="meta">Sources&nbsp;: <a href="https://www.nexi.it/it/news/2026/dicembre/informativa-protezione-dati-personali">Nexi</a>, <a href="https://www.soldionline.it/notizie/azioni-italia/nexi-chiarisce-sul-cyber-incidente-coinvolte-42mila-transazioni">Soldionline (ANSA)</a>, <a href="https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html">The Hacker News</a></p>
+    </article>
+    <article class="brief" id="a5">
+      <p class="zone">États-Unis</p>
+      <h3>Coinbase confirme le vol de fonds propres par l'exploitation d'un bug dans le traitement des dépôts</h3>
+      <p>La plateforme d'échange de cryptomonnaies Coinbase a confirmé le 25 décembre que des attaquants avaient exploité un bug dans le traitement des dépôts, le service qui détermine quand un paiement entrant est crédité sur un compte. Selon Coinbase, le vol porte sur un «&nbsp;petit montant&nbsp;» de liquidités de l'entreprise, le bug est corrigé et il n'y a eu aucun accès à ses systèmes ni aux comptes des clients, dont les fonds ne sont pas touchés. Son directeur de la sécurité, Jeff Lunglhofer, a indiqué que le problème avait été détecté le matin même, selon Cointelegraph. L'entreprise ne donne aucun chiffre et n'a pas expliqué comment le bug a été exploité. Selon le service d'analyse Lookonchain, cité par Heise et The Hacker News, 40 portefeuilles ont retiré plus de 86 millions de dollars de Coinbase, surtout en USDC, convertis ensuite en ETH et en DAI&nbsp;; Coinbase n'a pas confirmé le lien entre ces retraits et l'incident. Coinbase déclarait 8,6 milliards de dollars de liquidités au 30 septembre, selon son rapport trimestriel.</p>
+      <p class="meta">Sources&nbsp;: <a href="https://www.heise.de/news/Waehrend-der-Weihnachtstage-Kryptoboerse-Coinbase-erleidet-Cyberangriff-11572151.html">Heise</a>, <a href="https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe">Cointelegraph</a>, <a href="https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html">The Hacker News</a></p>
+    </article>
+  </section>
+
+  <section class="tool" id="outil" aria-labelledby="tool-title">
+    <p class="tool-head">L'outil open source du jour</p>
+    <h2 id="tool-title">Ruby 4.1, publié le 25 décembre, rend le compilateur ZJIT utilisable en production et ajoute la cryptographie post-quantique</h2>
+    <div class="tool-grid">
+      <div>
+        <p>Ruby est un langage de programmation interprété, utilisé notamment par le framework web Rails. Comme chaque année, une nouvelle version mineure est sortie le 25 décembre. Dans Ruby 4.1, le compilateur à la volée ZJIT, qui s'active avec l'option --zjit, est déclaré prêt pour la production&nbsp;: selon les mesures de rubybench du 22 décembre citées dans l'annonce, il dépasse le compilateur YJIT sur 30 des 49 bancs d'essai, mais reste en moyenne environ 3&nbsp;% plus lent sur les 16 bancs les plus proches d'applications réelles. Sur le banc railsbench, la mémoire utilisée baisse de 16&nbsp;% par rapport à Ruby 4.0, selon les développeurs.</p>
+        <p>Avec OpenSSL 3.5 ou une version ultérieure, les bibliothèques standard prennent en charge les algorithmes post-quantiques normalisés par le NIST (ML-KEM, ML-DSA, SLH-DSA), et RubyGems génère par défaut une clé ML-DSA-65 pour signer les paquets. La version comporte des changements incompatibles&nbsp;: les expressions régulières sont gelées, ObjectSpace._id2ref est supprimée et le support de 20 plateformes anciennes, dont AmigaOS et IRIX, est retiré.</p>
+        <p class="meta">Dépôt&nbsp;: <a href="https://github.com/ruby/ruby">github.com/ruby/ruby</a>, consulté le 28 décembre.</p>
+      </div>
+      <dl class="facts">
+        <div><dt>Licence</dt><dd>Double licence vérifiée dans le fichier COPYING du dépôt&nbsp;: licence BSD à deux clauses (fichier BSDL), reconnue OSI, ou licence propre à Ruby, au choix de l'utilisateur</dd></div>
+        <div><dt>Activité</dt><dd>23&nbsp;940 étoiles, 5&nbsp;746 forks, 106&nbsp;353 commits et 901 pull requests ouvertes au 28 décembre&nbsp;; les bugs sont suivis sur bugs.ruby-lang.org, pas dans les issues GitHub&nbsp;; dernière version 4.1.0 du 25 décembre 2026</dd></div>
+        <div><dt>Qui</dt><dd>Langage créé par Yukihiro Matsumoto, titulaire du copyright&nbsp;; premier commit du dépôt en janvier 1998&nbsp;; développement assuré par une équipe de committers, annonce de la 4.1.0 signée par naruse</dd></div>
+        <div><dt>À savoir</dt><dd>La prise en charge post-quantique dépend de la version d'OpenSSL installée. prism, tsort et win32-registry deviennent des gems à déclarer dans le Gemfile, et net-ftp et net-pop ne sont plus livrés avec le langage. Ruby Box reste expérimental.</dd></div>
+      </dl>
+    </div>
+  </section>
+</main>
+<nav class="suite" aria-label="Autres numéros">
+  <a href="daily-technews-2026-12-25.html" rel="prev">Numéro précédent&nbsp;: <span class="num">065</span></a>
+  <a href="archives.html">Tous les numéros</a>
+</nav>
+</div>
+</body>
+</html>

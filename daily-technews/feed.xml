@@ -5,10 +5,86 @@
   <id>https://ccak1.github.io/kiosque/daily-technews/</id>
   <link rel="self" type="application/atom+xml" href="https://ccak1.github.io/kiosque/daily-technews/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/?utm_source=rss"/>
-  <updated>2026-12-28T07:00:00+01:00</updated>
+  <updated>2026-12-29T07:00:00+01:00</updated>
   <author><name>Cyril Caritey</name></author>
   <icon>https://ccak1.github.io/kiosque/daily-technews/icone.png</icon>
   <logo>https://ccak1.github.io/kiosque/daily-technews/icone.png</logo>
+  <entry>
+    <author><name>Cyril Caritey</name></author>
+    <title>SK hynix lance la production en série de la mémoire HBM4E pour accélérateurs d&#39;IA, en commençant par des piles de 8 couches</title>
+    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-29.html#a1</id>
+    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-29.html?a=1&amp;utm_source=rss#a1"/>
+    <published>2026-12-29T07:00:00+01:00</published>
+    <updated>2026-12-29T07:00:00+01:00</updated>
+    <category term="Corée du Sud"/>
+    <content type="html">
+&lt;p&gt;&lt;strong&gt;Le fabricant sud-coréen SK hynix a annoncé le 27 décembre avoir terminé le développement de la HBM4E, la génération suivante de mémoire à large bande passante, et commencé sa production en série. Le premier produit est une pile de 8 couches de 32 Go. L&#39;entreprise se présente comme le premier fabricant à produire cette génération en série&amp;nbsp;; aucune date de livraison en volume n&#39;est donnée.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;La HBM (High Bandwidth Memory) empile des puces de mémoire vive DRAM les unes sur les autres et les place à côté du processeur graphique, dans le même boîtier, pour alimenter en données les accélérateurs qui entraînent et font tourner les modèles d&#39;IA. La pile annoncée superpose 8 puces DRAM de 32 gigabits, gravées dans le procédé 1c de SK hynix (classe 10 nm), sur une puce de base gravée en 12 nm. L&#39;assemblage utilise le procédé MR-MUF de l&#39;entreprise, qui remplit en une seule fois l&#39;espace entre les puces empilées avec un matériau de moulage.&lt;/p&gt;
+&lt;p&gt;Selon SK hynix, la pile dépasse 16 gigabits par seconde par broche et consomme plus de 20&amp;nbsp;% d&#39;énergie en moins que la HBM4 à performance égale. Ces chiffres sont fournis par l&#39;entreprise et n&#39;ont pas été vérifiés par un tiers.&lt;/p&gt;
+&lt;p&gt;SK hynix avait livré en juin des échantillons d&#39;une version à 12 couches et 48 Go. L&#39;entreprise indique avoir préparé la version à 8 couches en parallèle et avancé son calendrier parce que la demande de ses clients s&#39;est déplacée vers cette configuration&amp;nbsp;; la version à 12 couches reste prévue. Les premières unités produites sont destinées à la qualification chez plusieurs clients, que l&#39;entreprise ne nomme pas.&lt;/p&gt;
+&lt;p&gt;Pour M.S. Song, analyste du cabinet Omdia cité par le Korea JoongAng Daily, cette première production sert surtout à fournir des échantillons commerciaux, et les volumes dépendront du calendrier d&#39;une version ultérieure de la plateforme Vera Rubin Ultra de Nvidia. Le Kyunghyang Shinmun relie l&#39;annonce à la concurrence de Samsung Electronics, que le cabinet Counterpoint voit réduire, voire combler, l&#39;écart avec SK hynix sur les livraisons de HBM en 2027.&lt;/p&gt;
+&lt;p&gt;Sources&amp;nbsp;: &lt;a href=&#34;https://news.skhynix.com/en/mass-production-hbm4e/&#34;&gt;SK hynix&lt;/a&gt;, &lt;a href=&#34;https://www.koreajoongangdaily.com/business/sk-hynix-begins-hbm4e-mass-productionnbsp/13041265&#34;&gt;Korea JoongAng Daily&lt;/a&gt;, &lt;a href=&#34;https://www.khan.co.kr/en/article/202612271044007/&#34;&gt;Kyunghyang Shinmun&lt;/a&gt;, &lt;a href=&#34;https://wccftech.com/sk-hynix-hbm4e-memory-enters-mass-production-8-hi-16-gbps/&#34;&gt;Wccftech&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-29.html?a=1&amp;amp;utm_source=rss#a1&#34;&gt;Daily Technews n° 067, mardi 29 décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <author><name>Cyril Caritey</name></author>
+    <title>Vodafone prévient moins de 25 000 clients britanniques d&#39;un accès non autorisé à une partie de ses systèmes numériques</title>
+    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-29.html#a2</id>
+    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-29.html?a=2&amp;utm_source=rss#a2"/>
+    <published>2026-12-29T06:59:59+01:00</published>
+    <updated>2026-12-29T06:59:59+01:00</updated>
+    <category term="Royaume-Uni"/>
+    <content type="html">
+&lt;p&gt;Vodafone a détecté le 22 décembre un accès non autorisé à «&amp;nbsp;des parties limitées&amp;nbsp;» de son environnement numérique au Royaume-Uni et a mis hors ligne les systèmes concernés, selon la déclaration de l&#39;opérateur reprise par l&#39;agence PA. Les clients touchés, moins de 25&amp;nbsp;000 selon le chiffre donné par Vodafone à BleepingComputer, ont été prévenus par courriel le dimanche 27 décembre. L&#39;opérateur indique que les informations consultées varient d&#39;un client à l&#39;autre, que l&#39;incident a été signalé à l&#39;ICO, l&#39;autorité britannique de protection des données, et que les appels et SMS n&#39;ont pas été touchés. D&#39;après le message reçu par un client et publié par BleepingComputer, les données peuvent comprendre les coordonnées, une partie des numéros de carte bancaire, les numéros de compte bancaire et codes guichet, et les achats récents d&#39;appareils, mais ni les codes PIN, ni les identifiants bancaires, ni les mots de passe. Vodafone n&#39;a pas dit comment les attaquants sont entrés ni si des données ont été copiées.&lt;/p&gt;
+&lt;p&gt;Sources&amp;nbsp;: &lt;a href=&#34;https://www.irishnews.com/news/uk/vodafone-says-some-customer-information-accessed-in-cyber-attack-HB57SPBNY5N4DJUWHY2CCMLPCE/&#34;&gt;PA, via The Irish News&lt;/a&gt;, &lt;a href=&#34;https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/&#34;&gt;BleepingComputer&lt;/a&gt;, &lt;a href=&#34;https://thenextweb.com/news/vodafone-uk-data-breach-bank-details-customers&#34;&gt;The Next Web&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-29.html?a=2&amp;amp;utm_source=rss#a2&#34;&gt;Daily Technews n° 067, mardi 29 décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <author><name>Cyril Caritey</name></author>
+    <title>Donald Trump refuse de signer la loi américaine sur les exportations de puces d&#39;IA, qui entrera en vigueur le 1er janvier sans sa signature</title>
+    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-29.html#a3</id>
+    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-29.html?a=3&amp;utm_source=rss#a3"/>
+    <published>2026-12-29T06:59:58+01:00</published>
+    <updated>2026-12-29T06:59:58+01:00</updated>
+    <category term="États-Unis, Chine"/>
+    <content type="html">
+&lt;p&gt;Le président américain a annoncé le 27 décembre sur Truth Social qu&#39;il ne signerait pas l&#39;Export Controls Modernization Act of 2026, adopté par 331 voix contre 0 à la Chambre des représentants le 21 décembre et sans opposition au Sénat. Il écrit que le texte «&amp;nbsp;n&#39;est pas nécessaire&amp;nbsp;» et «&amp;nbsp;nuit gravement&amp;nbsp;» à la relation avec la Chine, mais qu&#39;il le laissera avancer. Faute de signature ou de veto dans les 10 jours suivant sa transmission, hors dimanches, le texte deviendra loi le 1er janvier. Le 24 décembre, il avait déclaré qu&#39;il le signerait. La loi impose que les puces exportées intègrent une vérification de leur localisation ou un autre moyen de détecter leur détournement, oblige l&#39;administration à informer le Congrès de chaque autorisation de vente de certaines puces à la Chine, interdit la vente des puces Blackwell de Nvidia à la Chine et relève l&#39;amende civile maximale pour violation des contrôles à l&#39;exportation de 300&amp;nbsp;000 à 1,2 million de dollars. Le ministère chinois du Commerce a déclaré que le texte freinerait le développement technologique.&lt;/p&gt;
+&lt;p&gt;Sources&amp;nbsp;: &lt;a href=&#34;https://www.inquirer.com/news/nation-world/trump-reject-bipartisan-bill-chip-security-foreign-adversaries-lutnick-20261227.html&#34;&gt;Associated Press, via The Philadelphia Inquirer&lt;/a&gt;, &lt;a href=&#34;https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html&#34;&gt;CNBC&lt;/a&gt;, &lt;a href=&#34;https://www.techtarget.com/news/senate-passes-sweeping-expansion-of-ai-chip-export-controls/886481/&#34;&gt;TechTarget&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-29.html?a=3&amp;amp;utm_source=rss#a3&#34;&gt;Daily Technews n° 067, mardi 29 décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <author><name>Cyril Caritey</name></author>
+    <title>Le pirate qui a visé Samsung Electronics est entré par le dépôt de code d&#39;un sous-traitant et a exposé 1 625 données personnelles d&#39;employés</title>
+    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-29.html#a4</id>
+    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-29.html?a=4&amp;utm_source=rss#a4"/>
+    <published>2026-12-29T06:59:57+01:00</published>
+    <updated>2026-12-29T06:59:57+01:00</updated>
+    <category term="Corée du Sud"/>
+    <content type="html">
+&lt;p&gt;Selon des documents de la Commission sud-coréenne de protection des informations personnelles obtenus par le bureau du député Kim Hyeong-yeon (Parti de la reconstruction de la Corée) et rapportés le 27 décembre par le Kyunghyang Shinmun, l&#39;intrusion signalée par Samsung Electronics début décembre a commencé chez un fournisseur extérieur. Le pirate a pénétré le dépôt de code source de ce sous-traitant, y a volé un certificat permettant d&#39;accéder aux systèmes internes de Samsung, puis a téléchargé des fichiers sur une plateforme de partage de documents du cloud de l&#39;entreprise. 1&amp;nbsp;625 données personnelles ont été exposées, dont 975 numéros de téléphone portable et 642 numéros professionnels d&#39;employés et de dirigeants, 145 d&#39;entre eux avec le nom de la personne. La Commission a ouvert une enquête le 23 décembre. Samsung a remplacé le certificat, restreint les accès extérieurs et impose désormais que les clés d&#39;accès soient générées et conservées en interne. Ni le sous-traitant ni l&#39;attaquant n&#39;ont été nommés, et les articles ne font état d&#39;aucune donnée de clients ni de technologie de puces dérobée.&lt;/p&gt;
+&lt;p&gt;Sources&amp;nbsp;: &lt;a href=&#34;https://www.khan.co.kr/en/article/202612271759017/&#34;&gt;Kyunghyang Shinmun&lt;/a&gt;, &lt;a href=&#34;https://www.digitaltrends.com/computing/samsung-got-hacked-via-vendors/&#34;&gt;Digital Trends&lt;/a&gt;, &lt;a href=&#34;https://androidheadlines.com/2026/12/samsung-cloud-breach-stolen-vendor-certificate.html&#34;&gt;Android Headlines&lt;/a&gt;, &lt;a href=&#34;https://www.koreaherald.com/article/10981800&#34;&gt;The Korea Herald&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-29.html?a=4&amp;amp;utm_source=rss#a4&#34;&gt;Daily Technews n° 067, mardi 29 décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <author><name>Cyril Caritey</name></author>
+    <title>L&#39;outil open source du jour : Patchy 1.62, éditeur d&#39;images libre centré sur la compatibilité avec les fichiers Photoshop, publié le 26 décembre</title>
+    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-29.html#outil</id>
+    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-29.html?outil&amp;utm_source=rss#outil"/>
+    <published>2026-12-29T06:59:56+01:00</published>
+    <updated>2026-12-29T06:59:56+01:00</updated>
+    <category term="L&#39;outil open source du jour"/>
+    <content type="html">
+&lt;p&gt;Patchy est un éditeur d&#39;images pour Windows, macOS, Linux et navigateur web (WebAssembly), conçu pour le graphisme de jeux vidéo et le pixel art. Il ouvre et enregistre les fichiers PSD de Photoshop en gardant modifiables les textes, vecteurs, masques, styles de calque et objets dynamiques, et importe aussi les fichiers d&#39;Affinity, Krita, GIMP et Paint.NET. Selon un banc d&#39;essai publié par son auteur le 10 novembre, Patchy a ouvert les 309 fichiers du jeu de test psd-tools et obtenu la meilleure correspondance de rendu avec Photoshop des six logiciels testés, résultat qui n&#39;a pas été vérifié par un tiers.&lt;/p&gt;
+&lt;p&gt;La version 1.62, étiquetée le 26 décembre et annoncée le 27, rattrape en une étape les mouvements de stylet ou de souris trop rapides pour être affichés, sans perdre de points ni les valeurs de pression et d&#39;inclinaison, fait s&#39;aligner la transformation libre sur le canevas, les calques, les repères et la grille, et permet de ne conserver aucun historique des fichiers récents. Le logiciel comprend un connecteur MCP local qui laisse un agent d&#39;IA piloter l&#39;éditeur.&lt;/p&gt;
+&lt;p&gt;Dépôt&amp;nbsp;: &lt;a href=&#34;https://github.com/SethRobinson/Patchy&#34;&gt;github.com/SethRobinson/Patchy&lt;/a&gt;, consulté le 29 décembre.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Licence&lt;/strong&gt;&amp;nbsp;: Code de l&#39;application sous licence MIT, vérifiée dans le fichier LICENSE du dépôt, reconnue OSI&amp;nbsp;; le dépôt et les paquets contiennent aussi du code, des images, des polices et des modèles sous d&#39;autres licences, listés dans NOTICE-THIRD-PARTY.md&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Activité&lt;/strong&gt;&amp;nbsp;: 5&amp;nbsp;069 commits au 29 décembre, relevés dans le dépôt&amp;nbsp;; environ 1&amp;nbsp;400 étoiles (compteur arrondi à «&amp;nbsp;1.4k&amp;nbsp;» par GitHub) et 84 forks selon la page du dépôt indexée le 28 décembre&amp;nbsp;; issues et pull requests ouvertes non relevées, l&#39;API GitHub étant inaccessible depuis la session&amp;nbsp;; dernière version 1.62 du 26 décembre 2026&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Qui&lt;/strong&gt;&amp;nbsp;: Seth A. Robinson, développeur de jeux vidéo (Robinson Technologies), auteur et titulaire du copyright&amp;nbsp;; premier commit en mai 2026&amp;nbsp;; le README remercie des contributeurs extérieurs pour des suggestions, des rapports de bugs et du code&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;À savoir&lt;/strong&gt;&amp;nbsp;: Projet de moins d&#39;un an porté par une seule personne, qui indique l&#39;avoir développé avec une aide importante d&#39;outils d&#39;IA. L&#39;édition se fait en RVB (le CMJN sert seulement à l&#39;épreuvage et à l&#39;export) et sans accélération par la carte graphique. La version navigateur s&#39;arrête à 16 bits par couche et n&#39;a ni les filtres G&#39;MIC ni le connecteur MCP. Patchy reprend les raccourcis de Photoshop sans en être un clone, et certaines fonctions sont volontairement limitées pour éviter des brevets, selon la documentation.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-29.html?outil&amp;amp;utm_source=rss#outil&#34;&gt;Daily Technews n° 067, mardi 29 décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <author><name>Cyril Caritey</name></author>
     <title>Google interdit l&#39;usage de Gemini pour affaiblir le chiffrement et ajoute des filtres à ses modèles Carbon et Neon</title>
@@ -796,81 +872,5 @@
 &lt;li&gt;&lt;strong&gt;À savoir&lt;/strong&gt;&amp;nbsp;: Le dépôt GitHub est un miroir&amp;nbsp;: le dépôt de référence est hébergé sur git.freebsd.org. Les versions sont prises en charge sur amd64, aarch64, armv7, powerpc64, powerpc64le et riscv64. Les logiciels écrits pour Linux ne tournent pas tous nativement et passent parfois par une couche de compatibilité. Le premier commit du dépôt remonte à juin 1993.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-16.html?outil&amp;amp;utm_source=rss#outil&#34;&gt;Daily Technews n° 058, mercredi 16 décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <author><name>Cyril Caritey</name></author>
-    <title>Une opération de police internationale contre le groupe de rançongiciel Akira met hors ligne plus de 300 serveurs et saisit 3 millions de dollars en cryptomonnaie</title>
-    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-15.html#a1</id>
-    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-15.html?a=1&amp;utm_source=rss#a1"/>
-    <published>2026-12-15T07:00:00+01:00</published>
-    <updated>2026-12-15T07:00:00+01:00</updated>
-    <category term="Europe, États-Unis"/>
-    <content type="html">
-&lt;p&gt;&lt;strong&gt;Le ministère américain de la Justice a annoncé le 14 décembre une opération menée avec douze autres pays, Europol et Eurojust contre Akira, un groupe de rançongiciel actif depuis 2023. Les actions, conduites le 9 décembre, ont abouti à une arrestation en Roumanie, à la mise hors ligne de plus de 300 serveurs et domaines et à la saisie de plus de 3 millions de dollars en cryptomonnaie. L&#39;opération porte le nom de Dystopia.&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Un rançongiciel chiffre les systèmes d&#39;une organisation après en avoir copié les données, puis ses auteurs réclament un paiement en cryptomonnaie contre la restauration des fichiers et la promesse de ne rien publier. Selon le ministère de la Justice, Akira est responsable d&#39;au moins 1&amp;nbsp;830 attaques confirmées aux États-Unis, contre des districts scolaires, des hôpitaux, des établissements financiers et des infrastructures critiques. Le FBI estime que les victimes américaines ont versé environ 400 millions de dollars de rançons. Selon Europol, cité par The Record, le groupe a visé plus de 12&amp;nbsp;000 organisations dans le monde depuis ses débuts, et moins de 20&amp;nbsp;% des victimes identifiées sur ses serveurs avaient porté plainte.&lt;/p&gt;
-&lt;p&gt;D&#39;après les documents judiciaires américains, Akira est une organisation basée en Russie et dirigée par d&#39;anciens responsables du groupe Conti&amp;nbsp;; ses demandes de rançon ont aussi été signées Conti, Karakurt, Royal, TommyLeaks ou SchoolBoys. Le groupe fonctionnait avec des équipes spécialisées et un réseau de sociétés en Russie, en Europe et aux États-Unis pour dissimuler ses opérations. Selon Europol, ses membres étaient recrutés, contrôlés et affectés à un rôle précis, et les revenus étaient mis en commun pour financer de nouvelles infrastructures. Un négociateur du groupe, Deniss Zolotarjovs, a été condamné aux États-Unis à 102 mois de prison.&lt;/p&gt;
-&lt;p&gt;La personne arrêtée en Roumanie n&#39;a pas été nommée. Selon The Record, il s&#39;agit d&#39;un Ukrainien qui fournissait depuis la Roumanie à Akira un hébergement dit «&amp;nbsp;bulletproof&amp;nbsp;», qui ignore les plaintes et les demandes des autorités&amp;nbsp;; des policiers britanniques et d&#39;Europol ont participé aux opérations sur place. Selon The Register, les enquêteurs ont aussi copié plus de 750 serveurs pour analyse et adressé plus de 600 signalements à des hébergeurs. Le FBI a commencé en novembre 2025 à prévenir plus de 1&amp;nbsp;650 victimes potentielles, dont plus de 1&amp;nbsp;000 aux États-Unis, ce qui a permis à plusieurs dizaines d&#39;entre elles d&#39;éviter le chiffrement de leurs systèmes. Les 3 millions de dollars saisis proviennent de rançons déjà payées.&lt;/p&gt;
-&lt;p&gt;L&#39;enquête américaine est partie d&#39;une attaque contre une entreprise de l&#39;Idaho. Ont participé les polices et parquets de Finlande, France, Allemagne, Italie, Japon, Pays-Bas, Pologne, Roumanie, Singapour, Suède, Suisse et Royaume-Uni. Selon The Register, les sociétés de sécurité Bitdefender, Intel 471, Group-IB et Qintel ont apporté leur aide.&lt;/p&gt;
-&lt;p&gt;Sources&amp;nbsp;: &lt;a href=&#34;https://www.justice.gov/opa/pr/us-and-foreign-partners-disrupt-one-worlds-largest-ransomware-networks&#34;&gt;ministère américain de la Justice&lt;/a&gt;, &lt;a href=&#34;https://therecord.media/akira-ransomware-takedown&#34;&gt;The Record&lt;/a&gt;, &lt;a href=&#34;https://www.theregister.com/cyber-crime/2026/12/14/cops-seize-3m-in-ransoms-disrupt-300-servers-and-domains-in-akira-crackdown-dubbed-operation-dystopia/5316494&#34;&gt;The Register&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-15.html?a=1&amp;amp;utm_source=rss#a1&#34;&gt;Daily Technews n° 057, mardi 15 décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <author><name>Cyril Caritey</name></author>
-    <title>DeepSeek publie une mise à jour de son modèle V4.1-Flash, entraînée sur des puces Nvidia et Huawei Ascend 950DT</title>
-    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-15.html#a2</id>
-    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-15.html?a=2&amp;utm_source=rss#a2"/>
-    <published>2026-12-15T06:59:59+01:00</published>
-    <updated>2026-12-15T06:59:59+01:00</updated>
-    <category term="Chine"/>
-    <content type="html">
-&lt;p&gt;DeepSeek a mis en service le 14 décembre DeepSeek-V4.1-Flash-1214 sur son site, son application et son interface de programmation, sans changement de prix. Ses notes de version indiquent que le modèle a été «&amp;nbsp;entraîné conjointement sur des GPU Nvidia et Ascend 950DT&amp;nbsp;», les accélérateurs de Huawei&amp;nbsp;; l&#39;entreprise ne précise ni quelles puces Nvidia elle a utilisées, ni la part de chaque fabricant dans l&#39;entraînement. Selon The Register, l&#39;Ascend 950DT offre jusqu&#39;à 2 pétaflops de calcul en précision FP4 et 144 Go de mémoire, et Huawei permet d&#39;en relier jusqu&#39;à 8&amp;nbsp;192&amp;nbsp;; les modèles V3 et R1 de DeepSeek, début 2025, avaient été entraînés sur 2&amp;nbsp;048 puces Nvidia H800. Selon The Decoder, la principale nouveauté est la capacité du modèle à appeler plusieurs outils en même temps au lieu de l&#39;un après l&#39;autre, pour réduire les étapes intermédiaires&amp;nbsp;; les poids sont publiés sur Hugging Face sous licence MIT. DeepSeek annonce 61,1 points sur le test de programmation Terminal Bench 4.1 et 83,3 sur un sous-ensemble de 82 tâches du test d&#39;usage de l&#39;ordinateur OSWorld V2.1&amp;nbsp;; chiffres de l&#39;entreprise, non vérifiés par un tiers. Selon The Decoder, DeepSeek reconnaît que le modèle reste derrière les modèles propriétaires comparables.&lt;/p&gt;
-&lt;p&gt;Sources&amp;nbsp;: &lt;a href=&#34;https://api-docs.deepseek.com/updates/&#34;&gt;DeepSeek&lt;/a&gt;, &lt;a href=&#34;https://www.theregister.com/ai-and-ml/2026/12/14/deepseek-hasnt-kicked-its-nvidia-habit-yet-but-its-spreading-the-wealth-to-huawei-npus/5316510&#34;&gt;The Register&lt;/a&gt;, &lt;a href=&#34;https://the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with-parallel-tool-calls-and-expanded-computer-control/&#34;&gt;The Decoder&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-15.html?a=2&amp;amp;utm_source=rss#a2&#34;&gt;Daily Technews n° 057, mardi 15 décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <author><name>Cyril Caritey</name></author>
-    <title>OpenAI lance Skydive, qui pilote un Mac à partir d&#39;un flux vidéo continu de l&#39;écran</title>
-    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-15.html#a3</id>
-    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-15.html?a=3&amp;utm_source=rss#a3"/>
-    <published>2026-12-15T06:59:58+01:00</published>
-    <updated>2026-12-15T06:59:58+01:00</updated>
-    <category term="États-Unis"/>
-    <content type="html">
-&lt;p&gt;OpenAI a présenté le 14 décembre Skydive, un mode de ChatGPT qui commande l&#39;ordinateur en temps réel sur instruction vocale ou écrite&amp;nbsp;: il lit l&#39;écran, déplace le pointeur, clique, tape du texte et passe d&#39;une application à l&#39;autre, et l&#39;utilisateur peut reprendre la main à tout moment. Jusqu&#39;ici, le modèle demandait une capture d&#39;écran, l&#39;analysait, agissait puis demandait une nouvelle capture&amp;nbsp;; Skydive reçoit à la place un flux vidéo continu du bureau, y compris pendant ses actions, et la voix lui parvient directement sous forme de jetons audio. OpenAI affirme que les images, vidéos et sons transmis ne sont ni stockés ni conservés. L&#39;entreprise annonce un fonctionnement plus de 10 fois plus rapide que la fonction précédente et environ deux minutes par tâche sur le test OSWorld 2.1, contre 11&amp;nbsp;; chiffres de l&#39;entreprise, non vérifiés par un tiers. Selon The Decoder, des contrôles de sécurité évaluent chaque action prévue en temps réel et doivent l&#39;arrêter avant son exécution s&#39;ils détectent un risque. Skydive est disponible dans l&#39;application ChatGPT pour macOS pour les abonnés Business Premium dans le monde et pour les abonnés Pro hors de l&#39;Espace économique européen, de la Suisse et du Royaume-Uni&amp;nbsp;; OpenAI annonce une version Windows et l&#39;ouverture à ces pays européens sans date. The Register relève qu&#39;OpenAI sait quel compte est associé aux données transmises, et indique que l&#39;entreprise n&#39;a pas répondu à ses questions sur ce point.&lt;/p&gt;
-&lt;p&gt;Sources&amp;nbsp;: &lt;a href=&#34;https://openai.com/index/meet-skydive/&#34;&gt;OpenAI&lt;/a&gt;, &lt;a href=&#34;https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/&#34;&gt;The Decoder&lt;/a&gt;, &lt;a href=&#34;https://www.theregister.com/ai-and-ml/2026/12/15/pack-a-parachute-openai-skydive-aims-to-get-you-jumping-into-agentic-pc-ops/5316574&#34;&gt;The Register&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-15.html?a=3&amp;amp;utm_source=rss#a3&#34;&gt;Daily Technews n° 057, mardi 15 décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <author><name>Cyril Caritey</name></author>
-    <title>Une enquête d&#39;Amnesty International désigne l&#39;américain Kryptos Logic comme fournisseur de failles au fabricant du logiciel espion Predator</title>
-    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-15.html#a4</id>
-    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-15.html?a=4&amp;utm_source=rss#a4"/>
-    <published>2026-12-15T06:59:57+01:00</published>
-    <updated>2026-12-15T06:59:57+01:00</updated>
-    <category term="États-Unis, Royaume-Uni"/>
-    <content type="html">
-&lt;p&gt;Amnesty International et Lighthouse Reports ont publié le 14 décembre l&#39;enquête «&amp;nbsp;Hidden Exploits&amp;nbsp;», menée avec Inside Story, Haaretz et Mother Jones. Elle désigne Kryptos Logic, société américaine de cybersécurité connue pour avoir contribué à stopper le rançongiciel WannaCry en 2017, comme un fournisseur clé de failles «&amp;nbsp;zero-day&amp;nbsp;», des vulnérabilités inconnues des éditeurs, à Intellexa, la société qui commercialise le logiciel espion Predator pour iOS et Android. Selon Amnesty, ces livraisons ont continué après l&#39;inscription d&#39;Intellexa sur la liste noire du département américain du Commerce en juillet 2023, et des failles fournies par Kryptos Logic ont servi contre des journalistes en Grèce et en Angola et un militant politique égyptien. Amnesty relève des recoupements de code entre la chaîne d&#39;attaque «&amp;nbsp;Smack&amp;nbsp;» livrée par Kryptos Logic et DarkSword, un outil d&#39;attaque d&#39;iPhone repéré par Google en mars 2026 puis publié sur GitHub. L&#39;enquête indique aussi qu&#39;une société britannique, Claritas Insight Services, a proposé à Intellexa début 2024 «&amp;nbsp;ToughBrass&amp;nbsp;», une faille permettant d&#39;infecter les utilisateurs de Snapchat sur iOS et Android, qu&#39;Amnesty pense développée par un tiers. Kryptos Logic déclare avoir cessé de travailler avec Intellexa après les sanctions du Trésor américain de mars 2024 et conteste les termes de «&amp;nbsp;logiciel malveillant&amp;nbsp;» et d&#39;«&amp;nbsp;outils de piratage&amp;nbsp;» employés par l&#39;enquête&amp;nbsp;; elle n&#39;a pas répondu aux questions de The Register.&lt;/p&gt;
-&lt;p&gt;Sources&amp;nbsp;: &lt;a href=&#34;https://www.amnesty.org/en/latest/news/2026/12/spyware-supply-chain-abuses/&#34;&gt;Amnesty International&lt;/a&gt;, &lt;a href=&#34;https://www.lighthousereports.com/investigation/hidden-exploits/&#34;&gt;Lighthouse Reports&lt;/a&gt;, &lt;a href=&#34;https://www.theregister.com/security/2026/12/14/without-them-predator-was-useless-researchers-finger-us-vendor-as-spyware-strains-0-day-source/5316424&#34;&gt;The Register&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-15.html?a=4&amp;amp;utm_source=rss#a4&#34;&gt;Daily Technews n° 057, mardi 15 décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <author><name>Cyril Caritey</name></author>
-    <title>L&#39;outil open source du jour : nginx corrige six failles dans ses versions 1.30.9 et 1.31.11</title>
-    <id>https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-15.html#outil</id>
-    <link rel="alternate" type="text/html" href="https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-15.html?outil&amp;utm_source=rss#outil"/>
-    <published>2026-12-15T06:59:56+01:00</published>
-    <updated>2026-12-15T06:59:56+01:00</updated>
-    <category term="L&#39;outil open source du jour"/>
-    <content type="html">
-&lt;p&gt;nginx est un serveur web qui sert aussi de proxy inverse, de cache, de répartiteur de charge et de proxy TCP, UDP et courriel. Il place devant une application un point d&#39;entrée unique qui reçoit les connexions, gère le chiffrement TLS et répartit les requêtes entre plusieurs serveurs. Igor Sysoev l&#39;a écrit à partir de 2002 et l&#39;a publié sous licence BSD.&lt;/p&gt;
-&lt;p&gt;Le 9 décembre, le projet a publié les versions 1.30.9, branche stable, et 1.31.11, branche principale, qui corrigent six vulnérabilités&amp;nbsp;: deux utilisations de mémoire libérée, l&#39;une à l&#39;abandon du corps d&#39;une requête et l&#39;autre en HTTP/3 avec OCSP, deux dépassements de tampon, avec la directive underscores_in_headers et dans le module mp4, un plantage sur les connexions TLS 1.3 maintenues ouvertes et une fuite de mémoire par la variable&amp;nbsp;$document_root. Le 10 décembre, le projet a publié njs 1.0.3, son module de scripts en JavaScript. Une séance de questions-réponses en ligne sur la sécurité de nginx est prévue le 16 décembre.&lt;/p&gt;
-&lt;p&gt;Dépôt&amp;nbsp;: &lt;a href=&#34;https://github.com/nginx/nginx&#34;&gt;github.com/nginx/nginx&lt;/a&gt;, consulté le 15 décembre.&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Licence&lt;/strong&gt;&amp;nbsp;: BSD à 2 clauses, vérifiée dans le fichier LICENSE du dépôt, licence reconnue OSI&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Activité&lt;/strong&gt;&amp;nbsp;: 34&amp;nbsp;503 étoiles, 8&amp;nbsp;567 forks, 8&amp;nbsp;842 commits, 176 issues et 375 pull requests ouvertes au 15 décembre&amp;nbsp;; dernière version 1.30.9, publiée le 9 décembre 2026&amp;nbsp;; commits et version relevés dans le dépôt Git, étoiles, forks, issues et pull requests par des services tiers, l&#39;API de GitHub refusant les requêtes de l&#39;outil de fabrication ce jour&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Qui&lt;/strong&gt;&amp;nbsp;: F5, entreprise américaine propriétaire du projet, qui vend aussi des distributions et un support commerciaux&amp;nbsp;; le code est développé sur GitHub&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;À savoir&lt;/strong&gt;&amp;nbsp;: Les correctifs de sécurité ne sont publiés que pour les deux branches en cours, stable et principale. Une partie des fonctions, dont certaines options de répartition de charge et de surveillance, est réservée à la version commerciale NGINX Plus. Le premier commit du dépôt remonte à août 2002.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;a href=&#34;https://ccak1.github.io/kiosque/daily-technews/daily-technews-2026-12-15.html?outil&amp;amp;utm_source=rss#outil&#34;&gt;Daily Technews n° 057, mardi 15 décembre 2026&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

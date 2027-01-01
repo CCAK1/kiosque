@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daily Technews, édition du 1er janvier 2027</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@500;700&family=Abril+Fatface&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --paper: #E9E9E6;
+    --ink: #141414;
+    --muted: #5C5C59;
+    --hair: #B9B9B4;
+    --accent-rule: #141414;
+    --accent: #B3243F;
+    --band-bg: #141414;
+    --band-ink: #E9E9E6;
+    --mast: "Archivo Black", "Arial Black", Impact, sans-serif;
+    --grot: "Space Grotesk", "Helvetica Neue", Arial, sans-serif;
+    --didone: "Abril Fatface", "Bodoni 72", Didot, Georgia, serif;
+    --text: "Source Serif 4", Georgia, "Times New Roman", serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --paper: #161616; --ink: #ECECE8; --muted: #A3A39E; --hair: #3A3A37;
+      --accent-rule: #ECECE8; --accent: #F08CA0; --band-bg: #ECECE8; --band-ink: #161616;
+    }
+  }
+  :root[data-theme="dark"] {
+    --paper: #161616; --ink: #ECECE8; --muted: #A3A39E; --hair: #3A3A37;
+    --accent-rule: #ECECE8; --accent: #F08CA0; --band-bg: #ECECE8; --band-ink: #161616;
+  }
+
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--text); font-size: 1.1875rem; line-height: 1.62; }
+  .page { max-width: 1180px; margin: 0 auto; padding: 1rem 1.125rem 0; }
+
+  a { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+  a:hover { color: var(--accent); }
+  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+  /* Manchette */
+  .topline { display: flex; justify-content: flex-end; align-items: baseline; gap: 1rem; }
+  .issue { font-family: var(--didone); font-size: 1.75rem; line-height: 1; }
+  .price { font-family: var(--grot); font-weight: 700; font-size: 1.125rem; line-height: 1; margin: 0; }
+  .title {
+    font-family: var(--mast); font-weight: 400; text-transform: uppercase;
+    font-size: clamp(2.4rem, 13vw, 5.4rem); line-height: .88; letter-spacing: -.02em;
+    margin: .35rem 0 .6rem;
+  }
+  .title span { display: block; }
+  .dateline {
+    border-top: 2px solid var(--ink); padding: .55rem 0 0;
+    font-family: var(--text); font-size: .8125rem; letter-spacing: .14em; text-transform: uppercase;
+  }
+
+  /* Sommaire */
+  .contents {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 1rem 1.25rem;
+    margin: 1.1rem 0 0; padding: .9rem 0 1rem;
+    border-top: 1px solid var(--accent-rule); border-bottom: 1px solid var(--accent-rule);
+  }
+  .contents a { text-decoration: none; display: block; }
+  .contents .num { font-family: var(--grot); font-weight: 700; font-size: 1.0625rem; display: block; line-height: 1.1; }
+  .contents .what { font-family: var(--text); font-size: .875rem; line-height: 1.3; color: var(--muted); display: block; margin-top: .2rem; }
+  .contents a:hover .what { color: var(--accent); }
+
+  /* Rubriques et titres */
+  .zone, .tool-head {
+    font-family: var(--grot); font-weight: 500; font-size: .75rem; letter-spacing: .22em; text-transform: uppercase;
+    color: var(--muted); margin: 0 0 .6rem;
+  }
+  h2, h3 { font-family: var(--grot); font-weight: 700; letter-spacing: -.02em; margin: 0; }
+
+  main { display: block; }
+  .lead { padding: 1.6rem 0 1.8rem; border-bottom: 1px solid var(--ink); }
+  .lead h2 { font-size: clamp(2rem, 6.4vw, 3.1rem); line-height: 1.02; }
+  .lead .deck { font-size: 1.3125rem; line-height: 1.42; margin: .9rem 0 1.2rem; }
+  .lead .body p { margin: 0 0 1rem; }
+  .lead .body p:last-child { margin-bottom: 0; }
+
+  .meta { font-size: .9375rem; font-style: italic; color: var(--muted); margin: 1rem 0 0; line-height: 1.5; }
+
+  .briefs { display: block; }
+  .brief { padding: 1.5rem 0; border-bottom: 1px solid var(--hair); }
+  .brief h3 { font-size: 1.5rem; line-height: 1.08; margin-bottom: .65rem; }
+  .brief p:not(.zone):not(.meta) { margin: 0; font-size: 1.125rem; line-height: 1.6; }
+  .brief p.meta, .tool p.meta { font-size: .9375rem; line-height: 1.5; margin-top: 1rem; }
+
+  /* Outil */
+  .tool { padding: 1.6rem 0 2rem; }
+  .tool h2 { font-size: clamp(1.75rem, 5vw, 2.5rem); line-height: 1.04; margin-bottom: .8rem; }
+  .tool-grid { display: grid; grid-template-columns: 1fr; gap: 1.25rem; }
+  .tool p { margin: 0 0 .9rem; }
+  dl.facts { margin: 0; border-top: 1px solid var(--hair); }
+  dl.facts div { display: grid; grid-template-columns: 6.5rem 1fr; gap: .75rem; padding: .6rem 0; border-bottom: 1px solid var(--hair); }
+  dl.facts dt { font-family: var(--grot); font-weight: 700; font-size: 1rem; }
+  dl.facts dd { margin: 0; font-size: 1.0625rem; line-height: 1.45; }
+
+  /* Bandeau de pied */
+  .band { background: var(--band-bg); color: var(--band-ink); margin: 0 -1.125rem; padding: .7rem 1.125rem; font-family: var(--grot); font-size: .75rem; letter-spacing: .04em; }
+
+  @media (min-width: 900px) {
+    .page { padding: 1.5rem 2rem 0; }
+    .title span { display: inline; }
+    .title { font-size: clamp(4rem, 8.4vw, 6.2rem); }
+    .contents { grid-template-columns: repeat(6, 1fr); }
+    main { display: grid; grid-template-columns: repeat(12, 1fr); column-gap: 0; }
+    .briefs { display: contents; }
+    .lead { grid-column: 1 / 9; padding-right: 2rem; border-bottom: 0; }
+    .lead .body { column-count: 2; column-gap: 2rem; }
+    .lead .body p { break-inside: avoid; }
+    .brief { border-bottom: 0; }
+    .brief:nth-child(1) { grid-column: 9 / 13; border-left: 1px solid var(--hair); padding: 1.6rem 0 1.8rem 2rem; }
+    .brief:nth-child(n+2) { border-top: 1px solid var(--ink); padding: 1.6rem 1.75rem 1.8rem; border-left: 1px solid var(--hair); }
+    .brief:nth-child(2) { grid-column: 1 / 5; padding-left: 0; border-left: 0; }
+    .brief:nth-child(3) { grid-column: 5 / 9; }
+    .brief:nth-child(4) { grid-column: 9 / 13; padding-right: 0; }
+    .tool { grid-column: 1 / 13; border-top: 1px solid var(--ink); }
+    .tool-grid { grid-template-columns: 1.15fr 1fr; gap: 2.5rem; }
+    .band { margin: 0 -2rem; padding: .7rem 2rem; }
+  }
+</style>
+<style>code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.88em;background:rgba(0,0,0,.06);padding:0 .25em;border-radius:3px}</style>
+<style id="suite">
+  .title { margin-top: 0; }
+  .dateline { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: .25rem 1rem; }
+  .dateline .price { font: inherit; }
+  .dateline .price::before { content: "•"; margin: 0 .7em; }
+  /* Séparations entre articles en gris */
+  .lead { border-bottom-color: var(--hair); }
+  @media (min-width: 900px) {
+    .brief:nth-child(n+2), .tool { border-top-color: var(--hair); }
+  }
+  .dateline .issue { letter-spacing: 0; }
+  .suite { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 1.5rem; border-top: 1px solid var(--accent-rule); margin-top: .5rem; padding: .9rem 0 1.1rem; font-family: var(--grot); font-weight: 500; font-size: .9375rem; }
+  .suite a { text-decoration: none; }
+  .suite .num { font-family: var(--didone); font-weight: 400; }
+</style>
+<link rel="icon" type="image/png" href="icone.png">
+<link rel="apple-touch-icon" href="icone.png">
+<script defer src="https://basktide-umami.vercel.app/script.js" data-website-id="91da3e1b-784a-4d76-a1b7-6745da3ff092" data-domains="ccak1.github.io"></script>
+</head>
+<body>
+<div class="page">
+
+  <header>
+  <h1 class="title"><span>Daily </span><span>Technews</span></h1>
+  <div class="dateline"><span>Vendredi 1er janvier 2027<span class="price">3,54&nbsp;€</span></span><span class="issue" aria-label="Numéro 70">070</span></div>
+</header>
+<nav class="contents" aria-label="Sommaire">
+  <a href="#a1"><span class="num">1</span><span class="what">Le code d'attaque contre les iPhone non mis à jour repéré sur plus de 25&nbsp;000 sites web</span></a>
+  <a href="#a2"><span class="num">2</span><span class="what">La Corée du Sud autorise ses centres d'appels publics à raccrocher face aux agents d'IA</span></a>
+  <a href="#a3"><span class="num">3</span><span class="what">SpaceX dépose LunarLink, un réseau de 605 satellites autour de la Lune</span></a>
+  <a href="#a4"><span class="num">4</span><span class="what">Meta renonce à contester l'amende italienne de 25 millions d'euros sur les élections de 2022</span></a>
+  <a href="#a5"><span class="num">5</span><span class="what">Le navigateur Ladybird publie sa première version pour Windows</span></a>
+  <a href="#outil"><span class="num">+</span><span class="what">L'outil open source&nbsp;: MariaDB</span></a>
+</nav>
+<main>
+  <article class="lead" id="a1">
+    <p class="zone">Sécurité</p>
+    <h2>Le code d'attaque contre les iPhone non mis à jour repéré sur plus de 25&nbsp;000 sites web, WhatsApp va bloquer les versions d'iOS vulnérables</h2>
+    <p class="deck">La société de veille ReconX a publié le 30 décembre un rapport selon lequel le logiciel malveillant DarkSword, ou du code qui y mène, se trouve sur plus de 25&nbsp;000 sites web, dont plus de 500 appartiennent à des banques, des administrations, des écoles, des hôpitaux, des entreprises et des médias. Sur un iPhone resté sur une ancienne version d'iOS, ouvrir l'une de ces pages peut suffire à l'infecter. Le 29 décembre, le chercheur iVerify avait dit avoir repéré des milliers d'iPhone infectés dans plus de 90 pays et territoires. WhatsApp annonce qu'il cessera de fonctionner en janvier sur les iPhone dont la version d'iOS est vulnérable.</p>
+    <div class="body">
+      <p>ReconX comptait plus de 2&nbsp;000 sites touchés le 30 décembre à 13 h 23 UTC, plus de 16&nbsp;000 le 31 décembre à 15 h 05 et plus de 25&nbsp;000 deux heures et demie plus tard&nbsp;; au moins 10&nbsp;000 sont des sites de paris, pour adultes, de piratage ou de cryptomonnaies. DarkSword vise iOS 18.4 à 18.7.2, et un outil plus ancien, Coruna, iOS 13 à 17.2.1. Google avait décrit les deux outils en mars 2026, le code de DarkSword a été publié sur Internet le 23 mars, et Apple a diffusé iOS 18.7.7 contre ces attaques le 1er avril. Selon ReconX, le script d'attaque épargne les iPhone dont la langue principale est le russe ou l'une de onze autres langues de la région, dont l'ukrainien et le kazakh.</p>
+      <p>Le rapport d'iVerify porte sur P7, un programme qui vole les mots de passe enregistrés, les données de portefeuilles de cryptomonnaies et les messages WeChat. Il lit la liste de ses serveurs de commande dans les pixels de logos de Nike, Facebook et Telegram déposés sur 25 espaces de stockage chez Amazon, Alibaba et Tencent, ce qui permet à l'opérateur de changer de serveurs en remplaçant une image. iVerify les a signalés le 22 décembre&nbsp;; Amazon a désactivé ses six espaces, les 19 autres étaient encore en ligne à la publication. Parmi les pays touchés, The Hacker News cite la France, l'Allemagne, le Mexique, le Nigeria et le Vietnam. iVerify recommande iOS 27.3.1, ou iOS 18.7.13 sur les iPhone qui ne peuvent pas passer à iOS 27.</p>
+      <p>Dans sa page d'aide mise à jour en décembre, WhatsApp écrit que ses équipes de sécurité ont détecté un logiciel malveillant qui infecte les iPhone vulnérables sous d'anciennes versions d'iOS. L'application déconnecte les comptes qui présentent des signes de compromission jusqu'à la mise à jour du téléphone, et la restriction de janvier s'appliquera aussi à la création de comptes, selon Le Monde Informatique. WhatsApp ne donne ni date précise ni version minimale d'iOS, et précise que la faille ne vient pas de son application.</p>
+      <p>ReconX ignore comment le code est arrivé sur ces sites, combien d'iPhone sont infectés aujourd'hui et qui mène les attaques. Des notes trouvées dans le logiciel indiquent que ses auteurs travaillent sur iOS 26&nbsp;: elles enregistrent un succès sur la version 26.0.0 et une voie d'attaque distincte pour la 26.6, sans qu'on sache si elle fonctionne hors des tests des attaquants.</p>
+    </div>
+    <p class="meta">Sources&nbsp;: <a href="https://reconx.io/research/darksword-iphone-hack-infected-websites">ReconX</a>, <a href="https://www.iverify.com/blog/iphone-stealer-hides-server-list-nike-facebook-telegram-logos">iVerify</a>, <a href="https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html">The Hacker News</a>, <a href="https://www.lemondeinformatique.fr/cybersecurite-conformite/whatsapp-bloquera-des-janvier-2027-l-acces-a-sa-messagerie-sur-les-iphone-vulnerables">Le Monde Informatique</a></p>
+  </article>
+
+  <section class="briefs" aria-label="Les autres infos du jour">
+    <article class="brief" id="a2">
+      <p class="zone">Corée du Sud</p>
+      <h3>La Corée du Sud autorise les agents de ses centres d'appels publics à raccrocher face aux agents d'IA qui ne se présentent pas</h3>
+      <p>Cinq administrations sud-coréennes, dont les ministères de l'Intérieur et du Travail, ont publié le 30 décembre des directives d'urgence pour les employés des centres d'appels publics qui reçoivent des appels passés par des agents d'IA au nom d'usagers&nbsp;; elles s'appliquent au plus tard début janvier, selon The Korea Herald. Un employé peut mettre fin à l'appel si l'agent ne dit pas qu'il est une IA, qui il représente et pourquoi il appelle, s'il insulte, menace ou harcèle malgré des avertissements, ou à partir du troisième appel sur le même sujet pour le même usager, après avoir rappelé les réponses déjà données. Les questions qui touchent aux données personnelles ou à la vérification d'identité doivent en principe être traitées avec l'usager lui-même. Les appels d'urgence qui engagent la vie ou la sécurité sont exclus, et les personnes handicapées qui se servent d'un assistant d'IA pour communiquer doivent être prises en charge. Les administrations ne peuvent pas sanctionner un employé pour un appel interrompu à bon droit, ni compter ces interruptions dans son évaluation&nbsp;; les enregistrements peuvent être conservés pour protéger les employés, pas pour les surveiller. Les développeurs sont invités à faire se présenter leurs agents, à limiter la fréquence, la durée et les appels de nuit. Le gouvernement prévoit de traiter en 2027 le statut juridique des agents d'IA et la question de leur responsabilité.</p>
+      <p class="meta">Sources&nbsp;: <a href="https://www.koreaherald.com/article/10984488">The Korea Herald</a>, <a href="https://www.koreajoongangdaily.com/korea/korea-crafts-guidelines-to-protect-public-call-center-workers-from-disruptive-ai-callers/13047436">Korea JoongAng Daily</a>, <a href="https://next.ink/276406/en-coree-les-employes-des-centres-dappel-pourront-raccrocher-au-nez-des-agents-ia/">Next</a></p>
+    </article>
+    <article class="brief" id="a3">
+      <p class="zone">États-Unis</p>
+      <h3>SpaceX demande à la FCC l'autorisation de LunarLink, un réseau de 605 satellites pour les communications autour de la Lune</h3>
+      <p>SpaceX a déposé auprès de la FCC, l'autorité américaine des télécommunications, une demande pour LunarLink, un réseau destiné à relier l'espace entre la Terre et la Lune, la surface lunaire et la Terre&nbsp;; le dépôt, numéroté SAT-LOA-20261228-00510, a été rendu public le 30 décembre. Il prévoit 288 satellites en orbite lunaire, entre 300 et 1&nbsp;800 km d'altitude, pour couvrir la surface, et 317 dans l'espace cislunaire, dont 48 sur une orbite elliptique Terre-Lune de neuf jours, selon The Register. Jusqu'à dix satellites pourraient descendre sous 300 km pour fournir des images de la surface en quasi temps réel, et le réseau offrirait aussi des services de positionnement, de navigation et de synchronisation. Chaque satellite pèserait 2&nbsp;500 kg pour une durée de vie prévue de cinq ans, et Starship assurerait les lancements. Les satellites communiqueraient entre eux par laser, mais une partie des liaisons et le contrôle passent par la radio, note heise, qui rappelle que l'UIT protège la face cachée de la Lune, site le plus calme du système solaire pour la radioastronomie, avec des exceptions. SpaceX ne donne pas de calendrier et dit vouloir se coordonner avec la Nasa, la National Science Foundation et le ministère de la Défense. Le dépôt ne mentionne pas LunaNet, le cadre d'interopérabilité des réseaux lunaires de l'ESA, de la Nasa et de l'agence japonaise JAXA, relève Next.</p>
+      <p class="meta">Sources&nbsp;: <a href="https://www.theregister.com/science/2026/12/30/spacex-unveils-plans-to-sling-satellites-at-the-moon/5318627">The Register</a>, <a href="https://www.heise.de/news/SpaceX-bedroht-mit-Mond-Internet-die-ruhigste-Funkzone-des-Sonnensystems-11573617.html">Heise</a>, <a href="https://next.ink/276189/spacex-veut-lancer-un-reseau-de-satellites-pour-les-communications-lunaires-lunarlink/">Next</a></p>
+    </article>
+    <article class="brief" id="a4">
+      <p class="zone">Italie</p>
+      <h3>Meta renonce à contester l'amende de 25 millions d'euros du gendarme italien des données pour sa campagne «&nbsp;Election Day Information&nbsp;» de 2022</h3>
+      <p>L'amende de 25 millions d'euros infligée à Meta par le Garante, l'autorité italienne de protection des données, est devenue exécutoire&nbsp;: le tribunal de Rome a constaté l'extinction de la procédure d'opposition après que Meta a renoncé à son recours, aucun avocat de l'entreprise ne s'étant présenté aux audiences, selon Punto Informatico, qui l'a rapporté le 30 décembre. La décision n° 609 du 20 juin 2024 porte sur «&nbsp;Election Day Information&nbsp;», une fonction lancée sur Facebook et Instagram le 20 septembre 2022, cinq jours avant les élections législatives italiennes, qui a collecté le nom, la position, l'âge, le sexe, l'appareil et les interactions des utilisateurs. Le Garante a jugé que ce traitement n'avait pas de base légale adéquate et violait les principes de licéité et de loyauté du RGPD, et a reproché à Meta des réponses «&nbsp;génériques et trompeuses&nbsp;» pendant l'enquête. Meta soutenait que l'autorité irlandaise, compétente pour son siège européen, aurait dû traiter le dossier&nbsp;; selon la note du Garante citée par l'agence Dire, l'autorité irlandaise a confirmé la légitimité de l'intervention italienne. La somme sera recouvrée par l'État italien.</p>
+      <p class="meta">Sources&nbsp;: <a href="https://www.punto-informatico.it/raccolta-dati-confermata-sanzione-25-milioni-meta/">Punto Informatico</a>, <a href="https://www.dire.it/30-12-2026/1304051-meta-si-arrende-e-paga-25-milioni-allitalia-cosera-election-day-information-e-perche-il-garante-lha-bocciata/">Dire</a>, <a href="https://www.heise.de/news/Meta-muss-Italien-25-Millionen-Euro-Strafe-zahlen-11573549.html">Heise (dpa)</a></p>
+    </article>
+    <article class="brief" id="a5">
+      <p class="zone">Logiciel libre</p>
+      <h3>Le navigateur Ladybird, qui n'utilise ni le moteur de Chrome ni celui de Firefox, publie sa première version pour Windows</h3>
+      <p>Le projet Ladybird a publié le 30 décembre la version 2026.53.0 de son navigateur, la première pour Windows, qui rejoint Linux et macOS parmi les plateformes prises en charge et se met à jour elle-même, selon les notes de version. Le navigateur utilise son propre moteur, issu du système SerenityOS et écrit surtout en C++, et reste en alpha&nbsp;: le projet ne fait «&nbsp;aucune promesse&nbsp;» sur la sécurité, rappelle The Register. La version Windows affiche les pages avec Direct3D, décode la vidéo sur le processeur graphique et exécute le contenu web dans un bac à sable&nbsp;; elle ne vise que les PC x64, sans version native pour les processeurs Arm, selon The Register et Comss.ru. Le projet dit l'avoir avancée à la demande des utilisateurs, alors que les versions alpha pour macOS et Linux sont sorties en novembre. La même version permet aux sites de demander le partage d'un écran ou d'une fenêtre, sans le son pour l'instant, et étend les fonctions offertes aux extensions, dont le blocage et la modification de requêtes.</p>
+      <p class="meta">Sources&nbsp;: <a href="https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.53.0">Ladybird (notes de version)</a>, <a href="https://www.theregister.com/software/2026/12/31/ladybird-browser-flies-onto-windows/5318719">The Register</a>, <a href="https://www.comss.ru/page.php?id=23786">Comss.ru</a></p>
+    </article>
+  </section>
+
+  <section class="tool" id="outil" aria-labelledby="tool-title">
+    <p class="tool-head">L'outil open source du jour</p>
+    <h2 id="tool-title">MariaDB, base de données relationnelle issue de MySQL, accepte les contributions écrites avec l'IA à condition de les déclarer dans le commit</h2>
+    <div class="tool-grid">
+      <div>
+        <p>MariaDB Server est une base de données relationnelle qui se pilote en SQL, créée en 2009 comme branche de MySQL après le rachat de Sun par Oracle. Elle stocke des tables, gère les transactions et la réplication entre serveurs, et sert de base par défaut à la plateforme Commerce d'Adobe, selon The Register.</p>
+        <p>La MariaDB Foundation a publié une politique de contribution qui accepte le code écrit avec l'aide d'outils d'IA, aux mêmes conditions et avec la même relecture que le reste, présentée le 30 décembre par sa directrice générale, Anna Widenius, dans The Register. Le contributeur doit le signaler par une ligne «&nbsp;Assisted-by&nbsp;» dans le message de commit, qui nomme l'outil et le modèle, selon la convention du noyau Linux&nbsp;; une aide mineure, comme la complétion d'un nom de variable, en est dispensée. Il doit pouvoir expliquer et déboguer le code, en répondre comme s'il l'avait écrit, et vérifier qu'il ne reprend pas de code tiers sous une licence incompatible&nbsp;: une contribution que son auteur ne sait pas expliquer est refusée. Selon Anna Widenius, l'IA a fait monter le nombre de contributions externes.</p>
+        <p class="meta">Dépôt&nbsp;: <a href="https://github.com/MariaDB/server">github.com/MariaDB/server</a>, consulté le 1er janvier&nbsp;; politique sur mariadb.org/governance/governance-ai-policy.</p>
+      </div>
+      <dl class="facts">
+        <div><dt>Licence</dt><dd>GNU GPL version 2, vérifiée dans le fichier COPYING du dépôt, reconnue OSI</dd></div>
+        <div><dt>Activité</dt><dd>8&nbsp;862 étoiles, 2&nbsp;330 forks, 206&nbsp;958 commits et 876 pull requests ouvertes au 1er janvier&nbsp;; dernière release mariadb-13.2.1 le 21 novembre 2026. Les tickets sont suivis hors de GitHub, qui n'en affiche aucun</dd></div>
+        <div><dt>Qui</dt><dd>La MariaDB Foundation, organisation à but non lucratif, gère le projet&nbsp;; l'entreprise MariaDB plc, reprise par le fonds K1 Investment Management en septembre 2024 selon The Register, en vend une édition commerciale et le support. Premier commit du dépôt en juillet 2000, hérité de MySQL</dd></div>
+        <div><dt>À savoir</dt><dd>Les contributeurs signent le MariaDB Contributor Agreement, qui les fait certifier qu'ils ont le droit de céder leur code, parties écrites avec l'IA comprises. MariaDB n'est plus un remplaçant exact de MySQL&nbsp;: les deux bases ont divergé sur plusieurs fonctions depuis 2009</dd></div>
+      </dl>
+    </div>
+  </section>
+</main>
+<nav class="suite" aria-label="Autres numéros">
+  <a href="daily-technews-2026-12-31.html" rel="prev">Numéro précédent&nbsp;: <span class="num">069</span></a>
+  <a href="archives.html">Tous les numéros</a>
+</nav>
+</div>
+</body>
+</html>
